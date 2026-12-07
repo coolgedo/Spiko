@@ -5,47 +5,217 @@
   "title": "My Graduation Day",
   "cover": "🎓",
   "paragraphs": [
-    ["Today is my graduation day.", "I wake up at six.", "I am happy, but I am nervous too.", "I put on my new suit and look in the mirror.", "I smile."],
-    ["My mother makes breakfast, but I can't eat.", "My sister laughs at me.", "My father wears his old wedding suit.", "It is a little small now!"],
-    ["We take a taxi to the university.", "The traffic is terrible.", "I check the time again and again."],
-    ["At the ceremony, I wait for my name.", "My hands are cold.", "Then I hear it: \"Adam Fares!\"", "I walk to the stage and take my certificate.", "My family claps and cheers.", "I feel proud."],
-    ["In the evening, we celebrate at a restaurant.", "My uncle asks me, \"Where are you working now?\"", "I don't have an answer."],
-    ["At night, I can't sleep.", "I open my laptop and search for jobs.", "Every job wants good English.", "So I make a decision: I will practice English every day."]
+    [
+      "Today is my graduation day.",
+      "After a sleepless night, I'm awake at six.",
+      "My cap and gown are on the chair.",
+      "I try on the gown and smile.",
+      "Four years at university, and I'm finally an accounting graduate with a real degree.",
+      "Well, almost."
+    ],
+    [
+      "Mom is calling me from the kitchen.",
+      "Am I ready?",
+      "Nearly.",
+      "My speech is in my pocket.",
+      "It's only one page.",
+      "I've read it twenty times, but I'm still nervous."
+    ],
+    [
+      "The campus looks different today.",
+      "There are flowers and balloons everywhere, and a big sign: Welcome, Class of 2026!",
+      "My classmates are taking photos.",
+      "My friend Sara fixes my cap.",
+      "I look like a penguin, and we can't stop laughing.",
+      "One more photo!",
+      "So many memories are in this place: the library, the cafe, the long nights before exams."
+    ],
+    [
+      "The ceremony starts.",
+      "I find my seat.",
+      "I can see my family in the crowd.",
+      "Mom has flowers, and Dad has a small gift behind his back."
+    ],
+    [
+      "Then I hear my name.",
+      "I walk to the front.",
+      "On the stage, my legs are shaking.",
+      "I'm so nervous, and my heart is racing.",
+      "I look at the audience.",
+      "Hundreds of faces.",
+      "My mind goes blank."
+    ],
+    [
+      "Then I see my mom.",
+      "She is crying tears of joy and waving with both hands.",
+      "I put my speech back in my pocket and speak from my heart.",
+      "First, the truth: I forgot my speech.",
+      "They laugh, and I laugh too.",
+      "But I didn't forget the people who gave me support: my family, my professors and my friends.",
+      "My major was accounting, but they taught me more than numbers.",
+      "I'm proud of this degree, but it's their success too.",
+      "I had one goal, and they helped me reach this dream."
+    ],
+    [
+      "The applause is loud.",
+      "I receive my diploma.",
+      "I hold my diploma and smile.",
+      "Congratulations, graduate!",
+      "That's me!"
+    ],
+    [
+      "After the ceremony, Mom gives me a tight hug.",
+      "She is so proud of me, and I can see it in her eyes.",
+      "Dad gives me the gift.",
+      "It's a pen, for my first day at work."
+    ],
+    [
+      "Tonight, we celebrate my graduation.",
+      "Tomorrow, my future starts."
+    ],
+    [
+      "But first, let me tell you how I got here."
+    ]
   ],
   "audio": null,
   "phrases": [
-    { "phrase": "wake up", "meaning": "stop sleeping", "ex": "I wake up at seven every day." },
-    { "phrase": "put on", "meaning": "start wearing clothes", "ex": "I put on my jacket." },
-    { "phrase": "look in the mirror", "meaning": "see yourself in a mirror", "ex": "She looks in the mirror before work." },
-    { "phrase": "take a taxi", "meaning": "go somewhere by taxi", "ex": "We take a taxi to the airport." },
-    { "phrase": "again and again", "meaning": "many times", "ex": "He calls me again and again." },
-    { "phrase": "feel proud", "meaning": "feel very happy about something good", "ex": "I feel proud of my son." },
-    { "phrase": "search for jobs", "meaning": "look for work", "ex": "She searches for jobs online." },
-    { "phrase": "make a decision", "meaning": "decide something", "ex": "I made a big decision today." }
+    {
+      "phrase": "cap and gown",
+      "meaning": "the hat and long robe for graduation",
+      "ex": "Students wear a cap and gown."
+    },
+    {
+      "phrase": "try on",
+      "meaning": "wear something to see how it looks",
+      "ex": "I try on a new jacket."
+    },
+    {
+      "phrase": "take photos",
+      "meaning": "make pictures with a camera or phone",
+      "ex": "We take photos at the party."
+    },
+    {
+      "phrase": "my heart is racing",
+      "meaning": "my heart is beating very fast",
+      "ex": "Before the exam, my heart is racing."
+    },
+    {
+      "phrase": "my mind goes blank",
+      "meaning": "I suddenly can't remember anything",
+      "ex": "When he asks me, my mind goes blank."
+    },
+    {
+      "phrase": "tears of joy",
+      "meaning": "crying because you are very happy",
+      "ex": "She has tears of joy in her eyes."
+    },
+    {
+      "phrase": "speak from my heart",
+      "meaning": "say what I really feel",
+      "ex": "Today I want to speak from my heart."
+    },
+    {
+      "phrase": "a tight hug",
+      "meaning": "holding someone close and strongly",
+      "ex": "My son gives me a tight hug."
+    }
   ],
   "choice": [
-    { "q": "How does Adam feel in the morning?", "options": ["angry", "happy and nervous", "tired and sad"], "answer": 1 },
-    { "q": "Why can't he eat breakfast?", "options": ["the food is cold", "he is nervous", "he is late"], "answer": 1 },
-    { "q": "How do they go to the university?", "options": ["by bus", "by car", "by taxi"], "answer": 2 },
-    { "q": "What does the uncle ask?", "options": ["\"Where is your certificate?\"", "\"Where are you working now?\"", "\"Are you hungry?\""], "answer": 1 },
-    { "q": "\"Make a decision\" means…", "options": ["decide something", "make a cake", "make a mistake"], "answer": 0 }
+    {
+      "q": "When do I wake up?",
+      "options": [
+        "at five",
+        "at six",
+        "at eight"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Where is my speech?",
+      "options": [
+        "in my pocket",
+        "on the chair",
+        "in the car"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What happens on the stage?",
+      "options": [
+        "I fall down",
+        "my mind goes blank",
+        "I lose my cap"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is Dad's gift?",
+      "options": [
+        "a watch",
+        "a pen",
+        "a book"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "\"Tears of joy\" means…",
+      "options": [
+        "crying because you are happy",
+        "crying because you are sad",
+        "laughing at someone"
+      ],
+      "answer": 0
+    }
   ],
   "questions": [
-    { "q": "What does Adam do after he wakes up?", "a": "He puts on his new suit and looks in the mirror." },
-    { "q": "What is funny about his father?", "a": "He wears his old wedding suit, and it is a little small." },
-    { "q": "How does Adam feel on the stage?", "a": "He feels proud." },
-    { "q": "Why can't Adam sleep at night?", "a": "Because he doesn't have a job, and every job wants good English." },
-    { "q": "What decision does Adam make?", "a": "He decides to practice English every day." }
+    {
+      "q": "Why am I awake at six?",
+      "a": "Because it is my graduation day, and I had a sleepless night."
+    },
+    {
+      "q": "What do I see on the campus?",
+      "a": "I see flowers, balloons and a big welcome sign."
+    },
+    {
+      "q": "What happens on the stage?",
+      "a": "My mind goes blank, so I speak from my heart."
+    },
+    {
+      "q": "Who gave me support?",
+      "a": "My family, my professors and my friends gave me support."
+    },
+    {
+      "q": "Why does Dad give me a pen?",
+      "a": "The pen is for my first day at work."
+    }
   ],
   "yourTurn": {
-    "prompt": "Tell me about an important day in your life. Use these phrases: wake up, put on, feel proud, make a decision.",
-    "use": ["wake up", "put on", "feel proud", "make a decision"],
-    "example": "My wedding day was very important. I woke up early. I put on my new suit and looked in the mirror. I felt nervous, but I also felt proud. That day, I made a decision: to be a good husband."
+    "prompt": "Tell me about an important day in your life. Use these phrases: try on, take photos, my heart is racing, a tight hug.",
+    "use": [
+      "try on",
+      "take photos",
+      "my heart is racing",
+      "a tight hug"
+    ],
+    "example": "My wedding day was very important. I tried on my new suit. My heart was racing. We took photos with the family, and my mother gave me a tight hug."
   },
   "notice": {
     "title": "He / she / it + -s",
     "rule": "With he / she / it, add -s.",
-    "pairs": [["I wake up", "he wake{s} up"], ["I feel", "she feel{s}"]],
-    "fromStory": ["I wake up at six. → Adam wake{s} up at six.", "I feel proud. → He feel{s} proud.", "My family clap{s} and cheer{s}."]
+    "pairs": [
+      [
+        "I walk",
+        "he walk{s}"
+      ],
+      [
+        "I see",
+        "she see{s}"
+      ]
+    ],
+    "fromStory": [
+      "I find my seat. → He find{s} his seat.",
+      "I hear my name. → She hear{s} her name.",
+      "My future start{s} tomorrow."
+    ]
   }
 }

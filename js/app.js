@@ -537,7 +537,7 @@ async function openWord(raw, story) {
                Part B: open questions by voice ("We heard", feedback, Repeat after me)
    ===================================================================== */
 const STOP_WORDS = new Set("a an the is are was were am be to of in on at and or but so he she it they i you we his her their my your our its this that there then do does did not no yes because example".split(" "));
-const NO_SR_NOTE = "المتصفح ده مش بيدعم التعرف على الصوت، جرّب Chrome. تقدر تكمل بالدوس على الإجابات.";
+const NO_SR_NOTE = "This browser can't recognize speech. Try Chrome. You can still continue by tapping the answers.";
 
 function normWords(text) {
   return (String(text).toLowerCase().replace(/[’]/g, "'").match(/[a-z]+(?:'[a-z]+)?/g) || [])
@@ -582,7 +582,7 @@ function heardHTML(text, hits) {
 }
 
 function noSpeechNote() {
-  return `<p class="ar-note" dir="rtl" lang="ar">${esc(NO_SR_NOTE)}</p>`;
+  return `<p class="ar-note" dir="ltr" lang="en">${esc(NO_SR_NOTE)}</p>`;
 }
 
 function qHeader(story, part, i, total) {
