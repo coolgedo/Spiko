@@ -1,0 +1,774 @@
+﻿episode,word,level_guess,in_spiko_dictionary,note
+H01 Reception,hospital,A1,NEW,
+H01 Reception,doctor,A1,yes,
+H01 Reception,nurse,A1,yes,
+H01 Reception,patient,A1,NEW,
+H01 Reception,name,A1,yes,
+H01 Reception,phone,A1,yes,
+H01 Reception,number,A1,yes,
+H01 Reception,form,A1,NEW,
+H01 Reception,wait,A1,yes,
+H01 Reception,sit,A1,NEW,
+H01 Reception,room,A1,yes,
+H01 Reception,floor,A1,NEW,
+H01 Reception,door,A1,yes,
+H01 Reception,today,A1,yes,
+H01 Reception,tomorrow,A1,yes,
+H01 Reception,morning,A1,yes,
+H01 Reception,afternoon,A1,NEW,
+H01 Reception,help,A1,yes,
+H01 Reception,please,A1,yes,
+H01 Reception,sorry,A1,yes,
+H01 Reception,welcome,A1,yes,
+H01 Reception,first,A1,yes,
+H01 Reception,second,A1,yes,
+H01 Reception,appointment,A2,NEW,
+H01 Reception,reception,A2,yes,
+H01 Reception,receptionist,A2,yes,
+H01 Reception,clinic,A2,NEW,
+H01 Reception,department,A2,yes,
+H01 Reception,card,A2,NEW,
+H01 Reception,insurance,A2,NEW,
+H01 Reception,pay,A2,NEW,
+H01 Reception,fee,A2,NEW,
+H01 Reception,file,A2,NEW,
+H01 Reception,record,A2,yes,
+H01 Reception,queue,A2,NEW,
+H01 Reception,ticket,A2,NEW,
+H01 Reception,desk,A2,NEW,
+H01 Reception,counter,A2,NEW,
+H01 Reception,address,A2,NEW,
+H01 Reception,date,A2,NEW,
+H01 Reception,time,A2,yes,
+H01 Reception,check,A2,yes,
+H01 Reception,fill,A2,NEW,
+H01 Reception,sign,A2,yes,
+H01 Reception,ready,A2,yes,
+H01 Reception,early,A2,yes,
+H01 Reception,late,A2,yes,
+H01 Reception,busy,A2,yes,
+H01 Reception,available,A2,NEW,
+H01 Reception,schedule,A2,NEW,
+H01 Reception,register,B1,NEW,
+H01 Reception,registration,B1,NEW,
+H01 Reception,book,B1,yes,
+H01 Reception,booking,B1,yes,
+H01 Reception,reserve,B1,NEW,
+H01 Reception,reservation,B1,NEW,
+H01 Reception,referral,B1,NEW,
+H01 Reception,specialist,B1,NEW,
+H01 Reception,consultation,B1,NEW,
+H01 Reception,urgent,B1,NEW,
+H01 Reception,cancel,B1,NEW,
+H01 Reception,reschedule,B1,NEW,
+H01 Reception,confirm,B1,NEW,
+H01 Reception,visit,B1,NEW,
+H01 Reception,outpatient,B1,NEW,
+H01 Reception,medical,B1,NEW,
+H01 Reception,history,B1,NEW,
+H01 Reception,emergency,B1,NEW,
+H01 Reception,policy,B1,NEW,
+H01 Reception,coverage,B1,NEW,
+H01 Reception,document,B1,NEW,
+H01 Reception,admit,B2,NEW,
+H01 Reception,admission,B2,NEW,
+H01 Reception,eligible,B2,NEW,
+H01 Reception,approval,B2,NEW,
+H02 Pediatrics,child,A1,NEW,
+H02 Pediatrics,baby,A1,NEW,
+H02 Pediatrics,boy,A1,NEW,
+H02 Pediatrics,girl,A1,NEW,
+H02 Pediatrics,mother,A1,yes,
+H02 Pediatrics,father,A1,yes,
+H02 Pediatrics,age,A1,NEW,
+H02 Pediatrics,sick,A1,NEW,
+H02 Pediatrics,cry,A1,yes,
+H02 Pediatrics,sleep,A1,yes,
+H02 Pediatrics,eat,A1,yes,
+H02 Pediatrics,drink,A1,NEW,
+H02 Pediatrics,milk,A1,NEW,
+H02 Pediatrics,hot,A1,NEW,
+H02 Pediatrics,cold,A1,yes,
+H02 Pediatrics,sad,A1,yes,
+H02 Pediatrics,happy,A1,yes,
+H02 Pediatrics,pediatrician,A2,NEW,
+H02 Pediatrics,cough,A2,NEW,
+H02 Pediatrics,fever,A2,NEW,
+H02 Pediatrics,temperature,A2,NEW,
+H02 Pediatrics,sore,A2,NEW,
+H02 Pediatrics,throat,A2,NEW,
+H02 Pediatrics,ear,A2,NEW,
+H02 Pediatrics,stomach,A2,yes,
+H02 Pediatrics,ache,A2,NEW,
+H02 Pediatrics,medicine,A2,NEW,
+H02 Pediatrics,weigh,A2,NEW,
+H02 Pediatrics,weight,A2,NEW,
+H02 Pediatrics,height,A2,NEW,
+H02 Pediatrics,grow,A2,yes,
+H02 Pediatrics,vaccine,A2,NEW,
+H02 Pediatrics,shot,A2,NEW,
+H02 Pediatrics,toy,A2,NEW,
+H02 Pediatrics,scared,A2,NEW,
+H02 Pediatrics,brave,A2,NEW,
+H02 Pediatrics,rash,A2,NEW,
+H02 Pediatrics,vomit,A2,NEW,
+H02 Pediatrics,appetite,A2,NEW,
+H02 Pediatrics,tired,A2,yes,
+H02 Pediatrics,vaccination,B1,NEW,
+H02 Pediatrics,allergy,B1,NEW,
+H02 Pediatrics,symptom,B1,NEW,
+H02 Pediatrics,infection,B1,NEW,
+H02 Pediatrics,thermometer,B1,NEW,
+H02 Pediatrics,syrup,B1,NEW,
+H02 Pediatrics,sneeze,B1,NEW,
+H02 Pediatrics,checkup,B1,NEW,
+H02 Pediatrics,growth,B1,NEW,
+H02 Pediatrics,diarrhea,B1,NEW,
+H02 Pediatrics,immunization,B2,NEW,
+H02 Pediatrics,development,B2,NEW,
+H02 Pediatrics,antibiotic,B2,NEW,
+H02 Pediatrics,contagious,B2,NEW,
+H02 Pediatrics,dehydrated,B2,NEW,
+H03 Eye clinic,eye,A1,yes,
+H03 Eye clinic,see,A1,yes,
+H03 Eye clinic,look,A1,yes,
+H03 Eye clinic,read,A1,yes,
+H03 Eye clinic,glasses,A1,NEW,
+H03 Eye clinic,bright,A1,NEW,
+H03 Eye clinic,dark,A1,NEW,
+H03 Eye clinic,red,A1,NEW,
+H03 Eye clinic,blue,A1,NEW,
+H03 Eye clinic,vision,A2,NEW,
+H03 Eye clinic,sight,A2,NEW,
+H03 Eye clinic,blurry,A2,NEW,
+H03 Eye clinic,tear,A2,yes,
+H03 Eye clinic,itch,A2,NEW,
+H03 Eye clinic,rub,A2,NEW,
+H03 Eye clinic,close,A2,yes,
+H03 Eye clinic,open,A2,yes,
+H03 Eye clinic,test,A2,yes,
+H03 Eye clinic,letter,A2,yes,
+H03 Eye clinic,chart,A2,NEW,
+H03 Eye clinic,screen,A2,NEW,
+H03 Eye clinic,computer,A2,yes,
+H03 Eye clinic,headache,A2,NEW,
+H03 Eye clinic,light,A2,NEW,
+H03 Eye clinic,drops,A2,NEW,
+H03 Eye clinic,tired,A2,yes,also in H02
+H03 Eye clinic,optometrist,B1,NEW,
+H03 Eye clinic,ophthalmologist,B1,NEW,
+H03 Eye clinic,eyesight,B1,NEW,
+H03 Eye clinic,nearsighted,B1,NEW,
+H03 Eye clinic,farsighted,B1,NEW,
+H03 Eye clinic,lens,B1,NEW,
+H03 Eye clinic,prescription,B1,NEW,
+H03 Eye clinic,pupil,B1,NEW,
+H03 Eye clinic,eyelid,B1,NEW,
+H03 Eye clinic,infection,B1,NEW,also in H02
+H03 Eye clinic,allergy,B1,NEW,also in H02
+H03 Eye clinic,cloudy,B1,NEW,
+H03 Eye clinic,focus,B1,yes,
+H03 Eye clinic,pressure,B1,NEW,
+H03 Eye clinic,exam,B1,yes,
+H03 Eye clinic,cataract,B2,NEW,
+H03 Eye clinic,glaucoma,B2,NEW,
+H03 Eye clinic,retina,B2,NEW,
+H03 Eye clinic,astigmatism,B2,NEW,
+H03 Eye clinic,laser,B2,NEW,
+H03 Eye clinic,squint,B2,NEW,
+H04 ENT,ear,A1,NEW,also in H02
+H04 ENT,nose,A1,NEW,
+H04 ENT,throat,A1,NEW,also in H02
+H04 ENT,mouth,A1,NEW,
+H04 ENT,hear,A1,yes,
+H04 ENT,smell,A1,NEW,
+H04 ENT,breathe,A1,yes,
+H04 ENT,voice,A1,NEW,
+H04 ENT,loud,A1,yes,
+H04 ENT,cough,A2,NEW,also in H02
+H04 ENT,cold,A2,yes,also in H02
+H04 ENT,blocked,A2,NEW,
+H04 ENT,runny,A2,NEW,
+H04 ENT,sneeze,A2,NEW,also in H02
+H04 ENT,swallow,A2,NEW,
+H04 ENT,pain,A2,NEW,
+H04 ENT,hearing,A2,yes,
+H04 ENT,noise,A2,NEW,
+H04 ENT,water,A2,NEW,
+H04 ENT,swollen,A2,NEW,
+H04 ENT,tablet,A2,NEW,
+H04 ENT,spray,A2,NEW,
+H04 ENT,drops,A2,NEW,also in H03
+H04 ENT,sinus,B1,NEW,
+H04 ENT,tonsils,B1,NEW,
+H04 ENT,earache,B1,NEW,
+H04 ENT,infection,B1,NEW,also in H02
+H04 ENT,congestion,B1,NEW,
+H04 ENT,snore,B1,NEW,
+H04 ENT,allergy,B1,NEW,also in H02
+H04 ENT,examine,B1,NEW,
+H04 ENT,hoarse,B1,NEW,
+H04 ENT,nasal,B1,NEW,
+H04 ENT,flu,B1,NEW,
+H04 ENT,antibiotics,B1,NEW,
+H04 ENT,scan,B1,NEW,
+H04 ENT,otolaryngologist,B2,NEW,
+H04 ENT,tinnitus,B2,NEW,
+H04 ENT,adenoids,B2,NEW,
+H04 ENT,septum,B2,NEW,
+H04 ENT,vertigo,B2,NEW,
+H05 Cardiology,heart,A1,yes,
+H05 Cardiology,blood,A1,NEW,
+H05 Cardiology,chest,A1,NEW,
+H05 Cardiology,run,A1,NEW,
+H05 Cardiology,walk,A1,yes,
+H05 Cardiology,stairs,A1,NEW,
+H05 Cardiology,salt,A1,NEW,
+H05 Cardiology,sugar,A1,NEW,
+H05 Cardiology,fat,A1,NEW,
+H05 Cardiology,smoke,A1,NEW,
+H05 Cardiology,tired,A1,yes,also in H02
+H05 Cardiology,pressure,A2,NEW,also in H03
+H05 Cardiology,pain,A2,NEW,also in H04
+H05 Cardiology,beat,A2,yes,
+H05 Cardiology,pulse,A2,NEW,
+H05 Cardiology,breath,A2,yes,
+H05 Cardiology,dizzy,A2,NEW,
+H05 Cardiology,exercise,A2,NEW,
+H05 Cardiology,diet,A2,NEW,
+H05 Cardiology,healthy,A2,NEW,
+H05 Cardiology,weight,A2,NEW,also in H02
+H05 Cardiology,risk,A2,NEW,
+H05 Cardiology,test,A2,yes,also in H03
+H05 Cardiology,machine,A2,yes,
+H05 Cardiology,screen,A2,NEW,also in H03
+H05 Cardiology,rest,A2,NEW,
+H05 Cardiology,stress,A2,yes,
+H05 Cardiology,cardiologist,B1,NEW,
+H05 Cardiology,cholesterol,B1,NEW,
+H05 Cardiology,palpitations,B1,NEW,
+H05 Cardiology,artery,B1,NEW,
+H05 Cardiology,diabetes,B1,NEW,
+H05 Cardiology,treatment,B1,NEW,
+H05 Cardiology,lifestyle,B1,NEW,
+H05 Cardiology,monitor,B1,NEW,
+H05 Cardiology,symptom,B1,NEW,also in H02
+H05 Cardiology,nervous,B1,yes,
+H05 Cardiology,diagnose,B1,NEW,
+H05 Cardiology,chronic,B1,NEW,
+H05 Cardiology,faint,B1,NEW,
+H05 Cardiology,arrhythmia,B2,NEW,
+H05 Cardiology,angiogram,B2,NEW,
+H05 Cardiology,stent,B2,NEW,
+H05 Cardiology,bypass,B2,NEW,
+H05 Cardiology,hypertension,B2,NEW,
+H05 Cardiology,echocardiogram,B2,NEW,
+H06 Oncology,sick,A1,NEW,also in H02
+H06 Oncology,hope,A1,NEW,
+H06 Oncology,brave,A1,NEW,also in H02
+H06 Oncology,strong,A1,NEW,
+H06 Oncology,family,A1,yes,
+H06 Oncology,hair,A1,NEW,
+H06 Oncology,tired,A1,yes,also in H02
+H06 Oncology,help,A1,yes,also in H01
+H06 Oncology,scan,A2,NEW,also in H04
+H06 Oncology,test,A2,yes,also in H03
+H06 Oncology,result,A2,yes,
+H06 Oncology,news,A2,yes,
+H06 Oncology,treatment,A2,NEW,also in H05
+H06 Oncology,tablet,A2,NEW,also in H04
+H06 Oncology,worry,A2,yes,
+H06 Oncology,fear,A2,NEW,
+H06 Oncology,support,A2,yes,
+H06 Oncology,kind,A2,yes,
+H06 Oncology,patience,A2,NEW,
+H06 Oncology,cancer,B1,NEW,
+H06 Oncology,oncologist,B1,NEW,
+H06 Oncology,tumor,B1,NEW,
+H06 Oncology,biopsy,B1,NEW,
+H06 Oncology,chemotherapy,B1,NEW,
+H06 Oncology,radiation,B1,NEW,
+H06 Oncology,diagnosis,B1,NEW,
+H06 Oncology,stage,B1,yes,
+H06 Oncology,lump,B1,NEW,
+H06 Oncology,nausea,B1,NEW,
+H06 Oncology,recover,B1,NEW,
+H06 Oncology,recovery,B1,NEW,
+H06 Oncology,remission,B1,NEW,
+H06 Oncology,counselor,B1,NEW,
+H06 Oncology,positive,B1,NEW,
+H06 Oncology,negative,B1,NEW,
+H06 Oncology,specialist,B1,NEW,also in H01
+H06 Oncology,malignant,B2,NEW,
+H06 Oncology,benign,B2,NEW,
+H06 Oncology,immune,B2,NEW,
+H07 Orthopedics,bone,A1,NEW,
+H07 Orthopedics,leg,A1,yes,
+H07 Orthopedics,arm,A1,NEW,
+H07 Orthopedics,hand,A1,yes,
+H07 Orthopedics,foot,A1,NEW,
+H07 Orthopedics,knee,A1,NEW,
+H07 Orthopedics,back,A1,yes,
+H07 Orthopedics,fall,A1,yes,
+H07 Orthopedics,walk,A1,yes,also in H05
+H07 Orthopedics,stand,A1,NEW,
+H07 Orthopedics,sit,A1,NEW,also in H01
+H07 Orthopedics,stairs,A1,NEW,also in H05
+H07 Orthopedics,hurt,A1,NEW,
+H07 Orthopedics,break,A2,NEW,
+H07 Orthopedics,broken,A2,NEW,
+H07 Orthopedics,bend,A2,NEW,
+H07 Orthopedics,pain,A2,NEW,also in H04
+H07 Orthopedics,swollen,A2,NEW,also in H04
+H07 Orthopedics,cast,A2,NEW,
+H07 Orthopedics,crutches,A2,NEW,
+H07 Orthopedics,bandage,A2,NEW,
+H07 Orthopedics,wheelchair,A2,NEW,
+H07 Orthopedics,ankle,A2,NEW,
+H07 Orthopedics,shoulder,A2,yes,
+H07 Orthopedics,wrist,A2,NEW,
+H07 Orthopedics,neck,A2,NEW,
+H07 Orthopedics,elbow,A2,NEW,
+H07 Orthopedics,joint,A2,NEW,
+H07 Orthopedics,sport,A2,yes,
+H07 Orthopedics,injury,A2,NEW,
+H07 Orthopedics,twist,A2,NEW,
+H07 Orthopedics,rest,A2,NEW,also in H05
+H07 Orthopedics,exercise,A2,NEW,also in H05
+H07 Orthopedics,fracture,B1,NEW,
+H07 Orthopedics,sprain,B1,NEW,
+H07 Orthopedics,orthopedic,B1,NEW,
+H07 Orthopedics,physiotherapy,B1,NEW,
+H07 Orthopedics,physiotherapist,B1,NEW,
+H07 Orthopedics,muscle,B1,NEW,
+H07 Orthopedics,ligament,B1,NEW,
+H07 Orthopedics,stretch,B1,NEW,
+H07 Orthopedics,brace,B1,NEW,
+H07 Orthopedics,sling,B1,NEW,
+H07 Orthopedics,dislocate,B1,NEW,
+H07 Orthopedics,arthritis,B1,NEW,
+H07 Orthopedics,injection,B1,NEW,
+H07 Orthopedics,mobility,B1,NEW,
+H07 Orthopedics,tendon,B2,NEW,
+H07 Orthopedics,cartilage,B2,NEW,
+H07 Orthopedics,rehabilitation,B2,NEW,
+H07 Orthopedics,osteoporosis,B2,NEW,
+H07 Orthopedics,spine,B2,NEW,
+H08 Dermatology,skin,A1,NEW,
+H08 Dermatology,face,A1,yes,
+H08 Dermatology,hand,A1,yes,also in H07
+H08 Dermatology,itch,A1,NEW,also in H03
+H08 Dermatology,red,A1,NEW,also in H03
+H08 Dermatology,dry,A1,NEW,
+H08 Dermatology,hot,A1,NEW,also in H02
+H08 Dermatology,sun,A1,NEW,
+H08 Dermatology,cream,A1,NEW,
+H08 Dermatology,wash,A1,NEW,
+H08 Dermatology,soap,A1,NEW,
+H08 Dermatology,hair,A1,NEW,also in H06
+H08 Dermatology,rash,A2,NEW,also in H02
+H08 Dermatology,spot,A2,NEW,
+H08 Dermatology,pimple,A2,NEW,
+H08 Dermatology,allergy,A2,NEW,also in H02
+H08 Dermatology,scratch,A2,NEW,
+H08 Dermatology,oily,A2,NEW,
+H08 Dermatology,lotion,A2,NEW,
+H08 Dermatology,sunburn,A2,NEW,
+H08 Dermatology,nail,A2,NEW,
+H08 Dermatology,mark,A2,NEW,
+H08 Dermatology,bite,A2,NEW,
+H08 Dermatology,burn,A2,NEW,
+H08 Dermatology,change,A2,NEW,
+H08 Dermatology,sensitive,A2,NEW,
+H08 Dermatology,dermatologist,B1,NEW,
+H08 Dermatology,acne,B1,NEW,
+H08 Dermatology,eczema,B1,NEW,
+H08 Dermatology,ointment,B1,NEW,
+H08 Dermatology,infection,B1,NEW,also in H02
+H08 Dermatology,treatment,B1,NEW,also in H05
+H08 Dermatology,sunscreen,B1,NEW,
+H08 Dermatology,mole,B1,NEW,
+H08 Dermatology,scar,B1,NEW,
+H08 Dermatology,wart,B1,NEW,
+H08 Dermatology,fungus,B1,NEW,
+H08 Dermatology,dandruff,B1,NEW,
+H08 Dermatology,itchy,B1,NEW,
+H08 Dermatology,blister,B1,NEW,
+H08 Dermatology,peel,B1,NEW,
+H08 Dermatology,swelling,B1,NEW,
+H08 Dermatology,psoriasis,B2,NEW,
+H08 Dermatology,topical,B2,NEW,
+H08 Dermatology,dermatitis,B2,NEW,
+H08 Dermatology,pigmentation,B2,NEW,
+H09 Maternity,baby,A1,NEW,also in H02
+H09 Maternity,mother,A1,yes,also in H02
+H09 Maternity,father,A1,yes,also in H02
+H09 Maternity,born,A1,NEW,
+H09 Maternity,birth,A1,NEW,
+H09 Maternity,pregnant,A1,NEW,
+H09 Maternity,wife,A1,NEW,
+H09 Maternity,husband,A1,yes,
+H09 Maternity,boy,A1,NEW,also in H02
+H09 Maternity,girl,A1,NEW,also in H02
+H09 Maternity,happy,A1,yes,also in H02
+H09 Maternity,cry,A1,yes,also in H02
+H09 Maternity,bed,A1,yes,
+H09 Maternity,room,A1,yes,also in H01
+H09 Maternity,pregnancy,A2,NEW,
+H09 Maternity,pain,A2,NEW,also in H04
+H09 Maternity,nurse,A2,yes,also in H01
+H09 Maternity,midwife,A2,NEW,
+H09 Maternity,heartbeat,A2,NEW,
+H09 Maternity,healthy,A2,NEW,also in H05
+H09 Maternity,kilo,A2,NEW,
+H09 Maternity,tiny,A2,NEW,
+H09 Maternity,hold,A2,yes,
+H09 Maternity,hug,A2,yes,
+H09 Maternity,feed,A2,NEW,
+H09 Maternity,milk,A2,NEW,also in H02
+H09 Maternity,sleep,A2,yes,also in H02
+H09 Maternity,name,A2,yes,also in H01
+H09 Maternity,cord,A2,NEW,
+H09 Maternity,congratulations,A2,yes,
+H09 Maternity,obstetrician,B1,NEW,
+H09 Maternity,gynecologist,B1,NEW,
+H09 Maternity,contractions,B1,NEW,
+H09 Maternity,labor,B1,NEW,
+H09 Maternity,delivery,B1,NEW,
+H09 Maternity,maternity,B1,NEW,
+H09 Maternity,newborn,B1,NEW,
+H09 Maternity,cesarean,B1,NEW,
+H09 Maternity,breastfeeding,B1,NEW,
+H09 Maternity,ultrasound,B1,NEW,
+H09 Maternity,epidural,B1,NEW,
+H09 Maternity,recovery,B1,NEW,also in H06
+H09 Maternity,complications,B2,NEW,
+H09 Maternity,prenatal,B2,NEW,
+H09 Maternity,postpartum,B2,NEW,
+H09 Maternity,premature,B2,NEW,
+H09 Maternity,jaundice,B2,NEW,
+H09 Maternity,incubator,B2,NEW,
+H10 Lab and radiology,blood,A1,NEW,also in H05
+H10 Lab and radiology,test,A1,yes,also in H03
+H10 Lab and radiology,result,A1,yes,also in H06
+H10 Lab and radiology,arm,A1,NEW,also in H07
+H10 Lab and radiology,needle,A1,NEW,
+H10 Lab and radiology,picture,A1,yes,
+H10 Lab and radiology,wait,A1,yes,also in H01
+H10 Lab and radiology,stand,A1,NEW,also in H07
+H10 Lab and radiology,breathe,A1,yes,also in H04
+H10 Lab and radiology,hold,A1,yes,also in H09
+H10 Lab and radiology,tube,A1,NEW,
+H10 Lab and radiology,bottle,A1,NEW,
+H10 Lab and radiology,laboratory,A2,NEW,
+H10 Lab and radiology,sample,A2,NEW,
+H10 Lab and radiology,urine,A2,NEW,
+H10 Lab and radiology,fasting,A2,yes,
+H10 Lab and radiology,empty,A2,yes,
+H10 Lab and radiology,stomach,A2,yes,also in H02
+H10 Lab and radiology,scan,A2,NEW,also in H04
+H10 Lab and radiology,machine,A2,yes,also in H05
+H10 Lab and radiology,ultrasound,A2,NEW,also in H09
+H10 Lab and radiology,table,A2,NEW,
+H10 Lab and radiology,report,A2,NEW,
+H10 Lab and radiology,normal,A2,yes,
+H10 Lab and radiology,high,A2,NEW,
+H10 Lab and radiology,low,A2,NEW,
+H10 Lab and radiology,bandage,A2,NEW,also in H07
+H10 Lab and radiology,technician,B1,NEW,
+H10 Lab and radiology,radiologist,B1,NEW,
+H10 Lab and radiology,radiology,B1,NEW,
+H10 Lab and radiology,MRI,B1,NEW,
+H10 Lab and radiology,cholesterol,B1,NEW,also in H05
+H10 Lab and radiology,abnormal,B1,NEW,
+H10 Lab and radiology,contrast,B1,NEW,
+H10 Lab and radiology,injection,B1,NEW,also in H07
+H10 Lab and radiology,hormone,B1,NEW,
+H10 Lab and radiology,radiation,B1,NEW,also in H06
+H10 Lab and radiology,metal,B1,NEW,
+H10 Lab and radiology,remove,B1,NEW,
+H10 Lab and radiology,jewelry,B1,NEW,
+H10 Lab and radiology,analysis,B2,NEW,
+H10 Lab and radiology,pathology,B2,NEW,
+H10 Lab and radiology,specimen,B2,NEW,
+H10 Lab and radiology,hemoglobin,B2,NEW,
+H10 Lab and radiology,imaging,B2,NEW,
+H11 ICU,bed,A1,yes,also in H09
+H11 ICU,door,A1,yes,also in H01
+H11 ICU,sleep,A1,yes,also in H02
+H11 ICU,hope,A1,NEW,also in H06
+H11 ICU,wait,A1,yes,also in H01
+H11 ICU,nurse,A1,yes,also in H01
+H11 ICU,doctor,A1,yes,also in H01
+H11 ICU,machine,A1,yes,also in H05
+H11 ICU,light,A1,NEW,also in H03
+H11 ICU,quiet,A1,NEW,
+H11 ICU,family,A1,yes,also in H06
+H11 ICU,critical,A2,NEW,
+H11 ICU,visitor,A2,NEW,
+H11 ICU,rules,A2,NEW,
+H11 ICU,wash,A2,NEW,also in H08
+H11 ICU,mask,A2,NEW,
+H11 ICU,gloves,A2,NEW,
+H11 ICU,screen,A2,NEW,also in H03
+H11 ICU,monitor,A2,NEW,also in H05
+H11 ICU,tube,A2,NEW,also in H10
+H11 ICU,serious,A2,yes,
+H11 ICU,stable,A2,NEW,
+H11 ICU,condition,A2,NEW,
+H11 ICU,update,A2,NEW,
+H11 ICU,worried,A2,yes,
+H11 ICU,intensive,B1,NEW,
+H11 ICU,oxygen,B1,NEW,
+H11 ICU,drip,B1,NEW,
+H11 ICU,unconscious,B1,NEW,
+H11 ICU,conscious,B1,NEW,
+H11 ICU,awake,B1,yes,
+H11 ICU,recover,B1,NEW,also in H06
+H11 ICU,improve,B1,NEW,
+H11 ICU,sedation,B1,NEW,
+H11 ICU,relatives,B1,NEW,
+H11 ICU,consent,B1,NEW,
+H11 ICU,sensitive,B1,NEW,also in H08
+H11 ICU,ventilator,B2,NEW,
+H11 ICU,resuscitation,B2,NEW,
+H11 ICU,sedated,B2,NEW,
+H11 ICU,deteriorate,B2,NEW,
+H11 ICU,prognosis,B2,NEW,
+H11 ICU,coma,B2,NEW,
+H12 Pharmacy,medicine,A1,NEW,also in H02
+H12 Pharmacy,pharmacy,A1,NEW,
+H12 Pharmacy,pill,A1,NEW,
+H12 Pharmacy,tablet,A1,NEW,also in H04
+H12 Pharmacy,water,A1,NEW,also in H04
+H12 Pharmacy,take,A1,yes,
+H12 Pharmacy,morning,A1,yes,also in H01
+H12 Pharmacy,night,A1,yes,
+H12 Pharmacy,twice,A1,NEW,
+H12 Pharmacy,once,A1,NEW,
+H12 Pharmacy,eat,A1,yes,also in H02
+H12 Pharmacy,food,A1,yes,
+H12 Pharmacy,fever,A1,NEW,also in H02
+H12 Pharmacy,pain,A1,NEW,also in H04
+H12 Pharmacy,buy,A1,yes,
+H12 Pharmacy,pay,A1,NEW,also in H01
+H12 Pharmacy,pharmacist,A2,NEW,
+H12 Pharmacy,prescription,A2,NEW,also in H03
+H12 Pharmacy,drops,A2,NEW,also in H03
+H12 Pharmacy,cream,A2,NEW,also in H08
+H12 Pharmacy,syrup,A2,NEW,also in H02
+H12 Pharmacy,bottle,A2,NEW,also in H10
+H12 Pharmacy,box,A2,NEW,
+H12 Pharmacy,pack,A2,NEW,
+H12 Pharmacy,bag,A2,yes,
+H12 Pharmacy,label,A2,NEW,
+H12 Pharmacy,instructions,A2,NEW,
+H12 Pharmacy,expire,A2,NEW,
+H12 Pharmacy,painkiller,A2,NEW,
+H12 Pharmacy,vitamin,A2,NEW,
+H12 Pharmacy,allergic,A2,NEW,
+H12 Pharmacy,receipt,A2,NEW,
+H12 Pharmacy,discount,A2,NEW,
+H12 Pharmacy,refill,A2,NEW,
+H12 Pharmacy,dosage,B1,NEW,
+H12 Pharmacy,antibiotics,B1,NEW,also in H04
+H12 Pharmacy,ointment,B1,NEW,also in H08
+H12 Pharmacy,capsule,B1,NEW,
+H12 Pharmacy,injection,B1,NEW,also in H07
+H12 Pharmacy,inhaler,B1,NEW,
+H12 Pharmacy,drowsy,B1,NEW,
+H12 Pharmacy,generic,B1,NEW,
+H12 Pharmacy,ingredient,B1,NEW,
+H12 Pharmacy,fridge,B1,NEW,
+H12 Pharmacy,alternative,B1,NEW,
+H12 Pharmacy,brand,B1,NEW,
+H12 Pharmacy,antihistamine,B2,NEW,
+H13 Surgery,operation,A1,NEW,
+H13 Surgery,sleep,A1,yes,also in H02
+H13 Surgery,bed,A1,yes,also in H09
+H13 Surgery,room,A1,yes,also in H01
+H13 Surgery,afraid,A1,yes,
+H13 Surgery,brave,A1,NEW,also in H02
+H13 Surgery,hand,A1,yes,also in H07
+H13 Surgery,family,A1,yes,also in H06
+H13 Surgery,wait,A1,yes,also in H01
+H13 Surgery,hope,A1,NEW,also in H06
+H13 Surgery,clean,A1,yes,
+H13 Surgery,tired,A1,yes,also in H02
+H13 Surgery,surgeon,A2,NEW,
+H13 Surgery,surgery,A2,NEW,
+H13 Surgery,mask,A2,NEW,also in H11
+H13 Surgery,gown,A2,yes,
+H13 Surgery,gloves,A2,NEW,also in H11
+H13 Surgery,scissors,A2,NEW,
+H13 Surgery,stretcher,A2,NEW,
+H13 Surgery,nervous,A2,yes,also in H05
+H13 Surgery,scared,A2,NEW,also in H02
+H13 Surgery,sign,A2,yes,also in H01
+H13 Surgery,wound,A2,NEW,
+H13 Surgery,bleeding,A2,NEW,
+H13 Surgery,scar,A2,NEW,also in H08
+H13 Surgery,recover,A2,NEW,also in H06
+H13 Surgery,rest,A2,NEW,also in H05
+H13 Surgery,wristband,A2,NEW,
+H13 Surgery,anesthesia,B1,NEW,
+H13 Surgery,anesthesiologist,B1,NEW,
+H13 Surgery,incision,B1,NEW,
+H13 Surgery,stitches,B1,NEW,
+H13 Surgery,sterile,B1,NEW,
+H13 Surgery,consent,B1,NEW,also in H11
+H13 Surgery,risk,B1,NEW,also in H05
+H13 Surgery,procedure,B1,NEW,
+H13 Surgery,minor,B1,NEW,
+H13 Surgery,major,B1,yes,
+H13 Surgery,appendix,B1,NEW,
+H13 Surgery,complications,B1,NEW,also in H09
+H13 Surgery,anesthetic,B2,NEW,
+H13 Surgery,laparoscopic,B2,NEW,
+H13 Surgery,transplant,B2,NEW,
+H14 Visiting a patient,flowers,A1,yes,
+H14 Visiting a patient,gift,A1,yes,
+H14 Visiting a patient,card,A1,NEW,also in H01
+H14 Visiting a patient,fruit,A1,NEW,
+H14 Visiting a patient,hug,A1,yes,also in H09
+H14 Visiting a patient,hand,A1,yes,also in H07
+H14 Visiting a patient,sick,A1,NEW,also in H02
+H14 Visiting a patient,well,A1,yes,
+H14 Visiting a patient,better,A1,yes,
+H14 Visiting a patient,bed,A1,yes,also in H09
+H14 Visiting a patient,visit,A1,NEW,also in H01
+H14 Visiting a patient,smile,A1,yes,
+H14 Visiting a patient,hope,A1,NEW,also in H06
+H14 Visiting a patient,bring,A1,NEW,
+H14 Visiting a patient,water,A1,NEW,also in H04
+H14 Visiting a patient,visitor,A2,NEW,also in H11
+H14 Visiting a patient,ward,A2,NEW,
+H14 Visiting a patient,bedside,A2,NEW,
+H14 Visiting a patient,recover,A2,NEW,also in H06
+H14 Visiting a patient,tired,A2,yes,also in H02
+H14 Visiting a patient,pale,A2,NEW,
+H14 Visiting a patient,thin,A2,NEW,
+H14 Visiting a patient,strong,A2,NEW,also in H06
+H14 Visiting a patient,joke,A2,NEW,
+H14 Visiting a patient,chat,A2,NEW,
+H14 Visiting a patient,comfort,A2,NEW,
+H14 Visiting a patient,miss,A2,NEW,
+H14 Visiting a patient,worry,A2,yes,also in H06
+H14 Visiting a patient,juice,A2,NEW,
+H14 Visiting a patient,cheer,B1,yes,
+H14 Visiting a patient,encourage,B1,NEW,
+H14 Visiting a patient,support,B1,yes,also in H06
+H14 Visiting a patient,thoughtful,B1,NEW,
+H14 Visiting a patient,health,B1,NEW,
+H14 Visiting a patient,condition,B1,NEW,also in H11
+H14 Visiting a patient,improve,B1,NEW,also in H11
+H14 Visiting a patient,discharged,B1,NEW,
+H14 Visiting a patient,relative,B1,NEW,
+H14 Visiting a patient,sympathy,B1,NEW,
+H14 Visiting a patient,resilient,B2,NEW,
+H15 Emergency room (suggested),help,A1,yes,also in H01
+H15 Emergency room (suggested),emergency,A1,NEW,also in H01
+H15 Emergency room (suggested),accident,A1,NEW,
+H15 Emergency room (suggested),car,A1,yes,
+H15 Emergency room (suggested),fall,A1,yes,also in H07
+H15 Emergency room (suggested),blood,A1,NEW,also in H05
+H15 Emergency room (suggested),pain,A1,NEW,also in H04
+H15 Emergency room (suggested),hurt,A1,NEW,also in H07
+H15 Emergency room (suggested),fast,A1,yes,
+H15 Emergency room (suggested),quick,A1,NEW,
+H15 Emergency room (suggested),call,A1,yes,
+H15 Emergency room (suggested),phone,A1,yes,also in H01
+H15 Emergency room (suggested),ambulance,A2,NEW,
+H15 Emergency room (suggested),paramedic,A2,NEW,
+H15 Emergency room (suggested),stretcher,A2,NEW,also in H13
+H15 Emergency room (suggested),breathe,A2,yes,also in H04
+H15 Emergency room (suggested),unconscious,A2,NEW,also in H11
+H15 Emergency room (suggested),bleeding,A2,NEW,also in H13
+H15 Emergency room (suggested),burn,A2,NEW,also in H08
+H15 Emergency room (suggested),cut,A2,NEW,
+H15 Emergency room (suggested),injury,A2,NEW,also in H07
+H15 Emergency room (suggested),serious,A2,yes,also in H11
+H15 Emergency room (suggested),siren,A2,NEW,
+H15 Emergency room (suggested),oxygen,A2,NEW,also in H11
+H15 Emergency room (suggested),police,A2,NEW,
+H15 Emergency room (suggested),triage,B1,NEW,
+H15 Emergency room (suggested),urgent,B1,NEW,also in H01
+H15 Emergency room (suggested),trauma,B1,NEW,
+H15 Emergency room (suggested),shock,B1,NEW,
+H15 Emergency room (suggested),vomit,B1,NEW,also in H02
+H15 Emergency room (suggested),poison,B1,NEW,
+H15 Emergency room (suggested),choking,B1,NEW,
+H15 Emergency room (suggested),stroke,B1,NEW,
+H15 Emergency room (suggested),seizure,B1,NEW,
+H15 Emergency room (suggested),collapse,B1,NEW,
+H15 Emergency room (suggested),treat,B1,NEW,
+H15 Emergency room (suggested),observation,B1,NEW,
+H15 Emergency room (suggested),admit,B1,NEW,also in H01
+H15 Emergency room (suggested),resuscitate,B2,NEW,
+H15 Emergency room (suggested),hemorrhage,B2,NEW,
+H15 Emergency room (suggested),overdose,B2,NEW,
+H16 Dentist (suggested),tooth,A1,NEW,
+H16 Dentist (suggested),teeth,A1,NEW,
+H16 Dentist (suggested),mouth,A1,NEW,also in H04
+H16 Dentist (suggested),brush,A1,NEW,
+H16 Dentist (suggested),open,A1,yes,also in H03
+H16 Dentist (suggested),close,A1,yes,also in H03
+H16 Dentist (suggested),hurt,A1,NEW,also in H07
+H16 Dentist (suggested),pain,A1,NEW,also in H04
+H16 Dentist (suggested),sweet,A1,NEW,
+H16 Dentist (suggested),sugar,A1,NEW,also in H05
+H16 Dentist (suggested),clean,A1,yes,also in H13
+H16 Dentist (suggested),dentist,A2,NEW,
+H16 Dentist (suggested),toothache,A2,NEW,
+H16 Dentist (suggested),cavity,A2,NEW,
+H16 Dentist (suggested),filling,A2,NEW,
+H16 Dentist (suggested),gum,A2,NEW,
+H16 Dentist (suggested),tongue,A2,NEW,
+H16 Dentist (suggested),toothpaste,A2,NEW,
+H16 Dentist (suggested),floss,A2,NEW,
+H16 Dentist (suggested),mouthwash,A2,NEW,
+H16 Dentist (suggested),numb,A2,NEW,
+H16 Dentist (suggested),drill,A2,NEW,
+H16 Dentist (suggested),chair,A2,yes,
+H16 Dentist (suggested),bleed,A2,NEW,
+H16 Dentist (suggested),dental,B1,NEW,
+H16 Dentist (suggested),braces,B1,NEW,
+H16 Dentist (suggested),crown,B1,NEW,
+H16 Dentist (suggested),extraction,B1,NEW,
+H16 Dentist (suggested),anesthetic,B1,NEW,also in H13
+H16 Dentist (suggested),plaque,B1,NEW,
+H16 Dentist (suggested),whiten,B1,NEW,
+H16 Dentist (suggested),jaw,B1,NEW,
+H16 Dentist (suggested),orthodontist,B1,NEW,
+H16 Dentist (suggested),hygiene,B1,NEW,
+H16 Dentist (suggested),decay,B1,NEW,
+H16 Dentist (suggested),enamel,B2,NEW,
+H16 Dentist (suggested),abscess,B2,NEW,
+H16 Dentist (suggested),implant,B2,NEW,
+H16 Dentist (suggested),denture,B2,NEW,
+H17 Discharge and follow-up (suggested),home,A1,yes,
+H17 Discharge and follow-up (suggested),rest,A1,NEW,also in H05
+H17 Discharge and follow-up (suggested),eat,A1,yes,also in H02
+H17 Discharge and follow-up (suggested),sleep,A1,yes,also in H02
+H17 Discharge and follow-up (suggested),walk,A1,yes,also in H05
+H17 Discharge and follow-up (suggested),pay,A1,NEW,also in H01
+H17 Discharge and follow-up (suggested),bill,A1,NEW,
+H17 Discharge and follow-up (suggested),car,A1,yes,also in H15
+H17 Discharge and follow-up (suggested),discharge,A2,NEW,
+H17 Discharge and follow-up (suggested),cashier,A2,NEW,
+H17 Discharge and follow-up (suggested),report,A2,NEW,also in H10
+H17 Discharge and follow-up (suggested),prescription,A2,NEW,also in H03
+H17 Discharge and follow-up (suggested),follow-up,A2,NEW,
+H17 Discharge and follow-up (suggested),instructions,A2,NEW,also in H12
+H17 Discharge and follow-up (suggested),diet,A2,NEW,also in H05
+H17 Discharge and follow-up (suggested),avoid,A2,NEW,
+H17 Discharge and follow-up (suggested),careful,A2,NEW,
+H17 Discharge and follow-up (suggested),dressing,A2,NEW,
+H17 Discharge and follow-up (suggested),certificate,B1,yes,
+H17 Discharge and follow-up (suggested),leave,B1,yes,
+H17 Discharge and follow-up (suggested),invoice,B1,NEW,
+H17 Discharge and follow-up (suggested),claim,B1,NEW,
+H17 Discharge and follow-up (suggested),reimbursement,B1,NEW,
+H17 Discharge and follow-up (suggested),referral,B1,NEW,also in H01
+H17 Discharge and follow-up (suggested),summary,B1,NEW,
+H17 Discharge and follow-up (suggested),relapse,B2,NEW,
