@@ -1,0 +1,213 @@
+{
+  "id": "home-kitchen-tools",
+  "type": "loop",
+  "number": 6,
+  "title": "Cooking for the Family",
+  "cover": "🥘",
+  "audio": null,
+  "paragraphs": [
+    [
+      "Today is Friday, and my whole family is coming for lunch.",
+      "I open my old recipe book and choose my mother's recipe: chicken with rice and a big salad.",
+      "The ingredients are simple, but the work is long.",
+      "I put on my apron and start."
+    ],
+    [
+      "First, I wash the rice and put it in a strainer.",
+      "Then I take the onions, tomatoes and potatoes from the basket.",
+      "I sit with the chopping board and a sharp knife.",
+      "I peel the onions and chop them small.",
+      "My eyes fill with tears, and I laugh at myself.",
+      "I peel the potatoes with the peeler and slice them."
+    ],
+    [
+      "In a big pot, I pour some oil and add the onions.",
+      "I stir them with a wooden spoon until they are golden.",
+      "I add the chicken, a tablespoon of salt and a little pepper.",
+      "Then I put the lid on the pot and lower the heat."
+    ],
+    [
+      "While the chicken cooks, I make the salad.",
+      "I wash the tomatoes and the cucumber, slice them and put them in a big bowl.",
+      "I grate a carrot with the grater, add a teaspoon of salt and squeeze a lemon.",
+      "I mix everything with two forks."
+    ],
+    [
+      "Now the dessert.",
+      "My grandchildren love my small cake.",
+      "I break two eggs into a bowl and whisk them with sugar.",
+      "I add flour and milk, and I stir slowly.",
+      "I pour the mixture into a baking tray.",
+      "The oven is already hot, so I slide the tray in."
+    ],
+    [
+      "My daughter arrives early to help me.",
+      "I need to open a can of tomato paste, but I can't find the can opener.",
+      "I look in the drawer, in the cupboard and on the shelf.",
+      "Finally, she finds it behind the cups.",
+      "\"Thank you, my dear,\" I say."
+    ],
+    [
+      "I add the rice to the pot with hot water and stir it once.",
+      "Then I wait.",
+      "After twenty minutes, I open the lid, and a delicious smell fills the kitchen.",
+      "I use a fork to check the rice.",
+      "It's soft, and each grain is separate.",
+      "I taste a little.",
+      "Perfect!"
+    ],
+    [
+      "My daughter and I set the table.",
+      "We put a plate, a fork, a knife and a glass for everyone.",
+      "I serve the rice and the chicken with a ladle and a big spoon.",
+      "The salad goes in the middle.",
+      "The family sits, and everybody says, \"It smells amazing!\""
+    ],
+    [
+      "After lunch, we wash up.",
+      "My daughter washes the plates and the pots, and I dry them with a clean towel.",
+      "Everything goes back to its place.",
+      "Cooking is hard work, but it's love.",
+      "When my family eats well, I'm happy."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "peel",
+      "meaning": "to take the skin off a fruit or vegetable",
+      "ex": "I peel the onions."
+    },
+    {
+      "phrase": "chop",
+      "meaning": "to cut into small pieces",
+      "ex": "I chop them small."
+    },
+    {
+      "phrase": "stir",
+      "meaning": "to move food around with a spoon",
+      "ex": "I stir them with a wooden spoon."
+    },
+    {
+      "phrase": "pour",
+      "meaning": "to make a liquid flow out of a container",
+      "ex": "I pour some oil in the pot."
+    },
+    {
+      "phrase": "whisk",
+      "meaning": "to mix eggs or cream fast with a tool",
+      "ex": "I whisk them with sugar."
+    },
+    {
+      "phrase": "taste",
+      "meaning": "to try a little food to check the flavor",
+      "ex": "I taste a little. Perfect!"
+    },
+    {
+      "phrase": "set the table",
+      "meaning": "to put plates and forks on the table",
+      "ex": "My daughter and I set the table."
+    },
+    {
+      "phrase": "wash up",
+      "meaning": "to wash the dishes after a meal",
+      "ex": "After lunch, we wash up."
+    }
+  ],
+  "choice": [
+    {
+      "q": "What dish do I cook?",
+      "options": [
+        "chicken with rice",
+        "fish with potatoes",
+        "only a salad"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do I use to peel the potatoes?",
+      "options": [
+        "a peeler",
+        "a spoon",
+        "a whisk"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What can't I find?",
+      "options": [
+        "the can opener",
+        "the salt",
+        "the oven"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How long do I wait for the rice?",
+      "options": [
+        "twenty minutes",
+        "two minutes",
+        "two hours"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who dries the plates?",
+      "options": [
+        "I do",
+        "my daughter",
+        "the guests"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why do my eyes fill with tears?",
+      "a": "Because I chop the onions."
+    },
+    {
+      "q": "What do I put in the salad?",
+      "a": "Tomatoes, cucumber, a carrot and lemon."
+    },
+    {
+      "q": "Where is the can opener?",
+      "a": "It is behind the cups."
+    },
+    {
+      "q": "How do I serve the food?",
+      "a": "I serve the rice and the chicken with a ladle and a big spoon."
+    },
+    {
+      "q": "What is your favorite dish to cook?",
+      "a": "I love to cook rice with vegetables. It is easy, and my family likes it."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me how you cook a meal. Use these phrases: peel, chop, stir, taste.",
+    "use": [
+      "peel",
+      "chop",
+      "stir",
+      "taste"
+    ],
+    "example": "I peel the potatoes and chop the onions. I stir the pot. Then I taste the food."
+  },
+  "notice": {
+    "title": "a little",
+    "rule": "Use a little with things you cannot count: a little salt, a little oil.",
+    "pairs": [
+      [
+        "salt",
+        "a {little} salt"
+      ],
+      [
+        "oil",
+        "a {little} oil"
+      ]
+    ],
+    "fromStory": [
+      "I add the chicken, a tablespoon of salt and a {little} pepper.",
+      "I taste a {little}."
+    ]
+  }
+}

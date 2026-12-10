@@ -1,0 +1,209 @@
+{
+  "id": "home-family",
+  "type": "loop",
+  "number": 1,
+  "title": "A Morning at Home",
+  "cover": "👨‍👩‍👧‍👦",
+  "audio": null,
+  "paragraphs": [
+    [
+      "My alarm rings at six, and I get up quietly.",
+      "My wife is still asleep, so I go to the kitchen and make tea.",
+      "This is my favorite time of the day.",
+      "The house is quiet, and the sun is just coming up."
+    ],
+    [
+      "At half past six, the house wakes up.",
+      "My daughter Sara comes first, with her hair everywhere.",
+      "She gives me a big hug and says, \"Good morning, Dad.\" My son Sami follows her.",
+      "He is still half asleep, and he wants five more minutes in bed.",
+      "I say no, and he groans."
+    ],
+    [
+      "We all get dressed, and my wife helps the kids.",
+      "She is the manager of this house, and she knows where everything is.",
+      "\"Sami, brush your teeth!",
+      "Sara, where is your bag?\" I laugh because it is the same every morning."
+    ],
+    [
+      "We have breakfast together at the big table.",
+      "There is bread, cheese, eggs and olives.",
+      "My son tells a long story about his dream, and my daughter argues with him.",
+      "My wife and I look at each other and smile.",
+      "This is our family."
+    ],
+    [
+      "My mother lives with us too.",
+      "She is the grandmother of the kids, and she also wakes up early.",
+      "She sits with a cup of tea and asks about everybody's day.",
+      "The children love her stories.",
+      "She tells them about me when I was a little boy, and I feel embarrassed."
+    ],
+    [
+      "After breakfast, I pack the lunch boxes.",
+      "A sandwich, an apple and a small juice for each child.",
+      "Then we all go to the car.",
+      "I drive the kids to school, and my wife goes to her work.",
+      "Before they get out, my children kiss me goodbye."
+    ],
+    [
+      "I drop them off at the school gate and wave.",
+      "Sara turns and waves back, but Sami is already running to his friends.",
+      "I smile.",
+      "Children grow up so fast."
+    ],
+    [
+      "On weekends, we gather at my sister's house.",
+      "My brother-in-law cooks, and the cousins play together in the garden.",
+      "My niece and my nephew are the same age as my kids.",
+      "We sit around the long table, eat, drink tea and talk until late."
+    ],
+    [
+      "In the evening, I pick up the kids from school and we go home.",
+      "We have dinner, and everybody helps.",
+      "We take care of each other.",
+      "Sometimes we argue, but we always love each other.",
+      "A family is the best place to be."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "get up",
+      "meaning": "to leave your bed in the morning",
+      "ex": "I get up at six every day."
+    },
+    {
+      "phrase": "get dressed",
+      "meaning": "to put on your clothes",
+      "ex": "We all get dressed before breakfast."
+    },
+    {
+      "phrase": "have breakfast",
+      "meaning": "to eat the first meal of the day",
+      "ex": "We have breakfast together at the big table."
+    },
+    {
+      "phrase": "pack the lunch boxes",
+      "meaning": "to put food in boxes for school or work",
+      "ex": "I pack the lunch boxes every morning."
+    },
+    {
+      "phrase": "drop them off",
+      "meaning": "to take people somewhere by car and leave them there",
+      "ex": "I drop them off at the school gate."
+    },
+    {
+      "phrase": "grow up",
+      "meaning": "to become bigger and older",
+      "ex": "Children grow up so fast."
+    },
+    {
+      "phrase": "gather at",
+      "meaning": "to come together at a place",
+      "ex": "On weekends, we gather at my sister's house."
+    },
+    {
+      "phrase": "take care of each other",
+      "meaning": "to help each other and be kind",
+      "ex": "In a family, we take care of each other."
+    }
+  ],
+  "choice": [
+    {
+      "q": "What time does my alarm ring?",
+      "options": [
+        "at six",
+        "at eight",
+        "at noon"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who tells the children stories about me?",
+      "options": [
+        "my mother",
+        "my wife",
+        "my sister"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do I put in the lunch boxes?",
+      "options": [
+        "a sandwich, an apple and a small juice",
+        "rice and fish",
+        "only water"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who drives the kids to school?",
+      "options": [
+        "my wife",
+        "I do",
+        "their grandmother"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Where does the family gather on weekends?",
+      "options": [
+        "at my sister's house",
+        "at a restaurant",
+        "at school"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why do I like the early morning?",
+      "a": "Because the house is quiet and the sun is coming up."
+    },
+    {
+      "q": "What does my wife do in the morning?",
+      "a": "She helps the kids get dressed and asks about their bags."
+    },
+    {
+      "q": "What happens at breakfast?",
+      "a": "We eat together, and my son tells a story about his dream."
+    },
+    {
+      "q": "What do we do on weekends?",
+      "a": "We go to my sister's house, eat and talk together."
+    },
+    {
+      "q": "Tell me about your family on a normal morning.",
+      "a": "In my house, my mother makes tea and my brother wakes up late. We all eat bread and eggs together."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about your family. Use these phrases: get up, have breakfast, drop them off, take care of each other.",
+    "use": [
+      "get up",
+      "have breakfast",
+      "drop them off",
+      "take care of each other"
+    ],
+    "example": "I get up early. We have breakfast together. I drop them off at school. In my family, we take care of each other."
+  },
+  "notice": {
+    "title": "He / she + s",
+    "rule": "With he, she or it, we add -s to the verb in the present: she sits, he tells.",
+    "pairs": [
+      [
+        "I sit",
+        "She {sits}"
+      ],
+      [
+        "I tell",
+        "He {tells}"
+      ]
+    ],
+    "fromStory": [
+      "My alarm {rings} at six, and I get up quietly.",
+      "She {sits} with a cup of tea and asks about everybody's day.",
+      "My son {tells} a long story about his dream, and my daughter argues with him."
+    ]
+  }
+}

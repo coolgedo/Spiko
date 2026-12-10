@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spiko · Home drafts (review)</title>
+<style>
+:root{--blue:#1e4fd6;--light:#e6ecff;--ink:#101a3a;--muted:#5b6585}
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 system-ui,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#f6f8ff}
+header{background:var(--blue);color:#fff;padding:18px 16px}header h1{margin:0;font-size:1.25rem}header p{margin:4px 0 0;opacity:.9;font-size:.9rem}
+main{max-width:760px;margin:0 auto;padding:12px}
+.note{background:#fff;border:1px solid var(--light);border-radius:14px;padding:12px 14px;margin:10px 0;font-size:.95rem}
+details{background:#fff;border:1px solid var(--light);border-radius:14px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;padding:14px;font-weight:700;display:flex;gap:10px;align-items:center}
+summary small{font-weight:400;color:var(--muted);margin-left:auto}
+.body{padding:0 14px 14px}
+.story p{margin:0 0 12px}
+h3{margin:18px 0 6px;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+ul,ol{margin:6px 0 0;padding-left:20px}li{margin:3px 0}
+.chip{display:inline-block;background:var(--light);border-radius:999px;padding:2px 10px;margin:2px 4px 2px 0;font-size:.9rem}
+.ans{color:#127a4c;font-weight:700}
+.muted{color:var(--muted);font-size:.9rem}
+</style></head><body>
+<header><h1>🏠 Spiko · Home section — drafts</h1><p dir="rtl" lang="ar">مسودات للمراجعة فقط — مش على الموقع الحي</p></header>
+<main>
+<div class="note"><b>How to review:</b> open an episode, read the story, then tell Claude what to change (for example: "H03 too hard", "H05 shorter", "H11 too sad"). Each draft follows the Story 1 structure. Levels and the word bank are in <code>work/drafts/home/outline.md</code> and <code>wordbank.csv</code>. Word counts are about 395–485.</div>
+<div id="list">Loading…</div>
+</main>
+<script>
+const FILES=["E01-family", "E02-bedroom", "E03-kids-room", "E04-living-room", "E05-kitchen-appliances", "E06-kitchen-tools", "E07-bathroom", "E08-garden", "E09-swimming-pool", "E10-cleaning-house", "E11-laundry", "E12-curtains", "E13-home-repairs"];
+const esc=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const mark=s=>esc(s).replace(/\{([^}]*)\}/g,"<b>$1</b>");
+(async()=>{
+  const box=document.getElementById("list");box.innerHTML="";
+  for(const f of FILES){
+    try{
+      const s=await (await fetch("../drafts/home/"+f+".json")).json();
+      const text=s.paragraphs.flat().join(" ");const n=text.split(/\s+/).length;
+      const d=document.createElement("details");
+      d.innerHTML=`<summary><span>${s.cover}</span><span>${f.slice(0,3)} · ${esc(s.title)}</span><small>${n} words</small></summary>
+      <div class="body">
+        <h3>Story</h3><div class="story">${s.paragraphs.map(p=>`<p>${esc(p.join(" "))}</p>`).join("")}</div>
+        <h3>8 key phrases</h3><ul>${s.phrases.map(p=>`<li><b>${esc(p.phrase)}</b> — ${esc(p.meaning)}<br><span class="muted">“${esc(p.ex)}”</span></li>`).join("")}</ul>
+        <h3>Multiple choice</h3><ol>${s.choice.map(c=>`<li>${esc(c.q)}<br>${c.options.map((o,i)=>`<span class="chip ${i==c.answer?"ans":""}">${i==c.answer?"✓ ":""}${esc(o)}</span>`).join("")}</li>`).join("")}</ol>
+        <h3>Open questions</h3><ol>${s.questions.map(q=>`<li>${esc(q.q)}<br><span class="muted">${esc(q.a)}</span></li>`).join("")}</ol>
+        <h3>Your turn</h3><p>${esc(s.yourTurn.prompt)}<br><span class="muted">Example: ${esc(s.yourTurn.example)}</span></p>
+        <h3>Notice (grammar)</h3><p><b>${esc(s.notice.title)}</b> — ${esc(s.notice.rule)}</p><ul>${s.notice.fromStory.map(x=>`<li>${mark(x)}</li>`).join("")}</ul>
+      </div>`;
+      box.appendChild(d);
+    }catch(e){const p=document.createElement("div");p.className="note";p.textContent="Could not load "+f;box.appendChild(p);}
+  }
+})();
+</script></body></html>

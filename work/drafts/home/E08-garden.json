@@ -1,0 +1,216 @@
+{
+  "id": "home-garden",
+  "type": "loop",
+  "number": 8,
+  "title": "Friday in the Garden",
+  "cover": "🌳",
+  "audio": null,
+  "paragraphs": [
+    [
+      "Every Friday afternoon, I open the gate and walk into my garden.",
+      "It's my small piece of heaven.",
+      "The grass is green, the roses are red, and the old orange tree gives shade to my bench.",
+      "I take a deep breath of the fresh air."
+    ],
+    [
+      "My grandson Zaid comes with me today.",
+      "He is eight years old and loves working with his hands.",
+      "\"Grandpa, what do we do first?\" he asks.",
+      "\"First, we cut the grass,\" I say.",
+      "I start the lawn mower, and he follows me with his hands over his ears."
+    ],
+    [
+      "After the lawn, we trim the small trees.",
+      "I use the big scissors, and Zaid picks up the branches.",
+      "I tell him, \"Be careful.\" We put the branches in a bag.",
+      "Then we rake the dry leaves into a big pile.",
+      "Zaid jumps into the pile and laughs."
+    ],
+    [
+      "Now the flowers.",
+      "They are thirsty.",
+      "I fill the watering can at the tap, and Zaid carries it with two hands.",
+      "He waters the roses and the small plants slowly.",
+      "\"Not too much,\" I say.",
+      "\"Plants drink only a little.\" He nods like a small professional."
+    ],
+    [
+      "Then we pull the weeds.",
+      "These are the plants nobody wants.",
+      "They grow between the flowers, and they steal the water.",
+      "We kneel on the soil and pull them out one by one.",
+      "My back hurts, but I smile.",
+      "Zaid shows me a big worm.",
+      "\"Look, Grandpa, a friend!\" he says."
+    ],
+    [
+      "Next, we plant something new.",
+      "I give him a small packet of seeds.",
+      "He uses the shovel to dig a small hole, puts a seed in the soil and covers it.",
+      "\"When will it grow?\" he asks.",
+      "\"Be patient,\" I say.",
+      "\"In two weeks, you will see a small green leaf.\""
+    ],
+    [
+      "We take a break on the bench in the shade.",
+      "I pour cold lemonade, and we watch the garden.",
+      "A bee goes from flower to flower, and a yellow butterfly sits on a rose.",
+      "A bird sings in the orange tree.",
+      "The only other sound is the wind in the leaves."
+    ],
+    [
+      "Before we go in, we pick some fruit.",
+      "The oranges are sweet and ready.",
+      "Zaid climbs on a stool and picks six.",
+      "We also pick some mint for tea.",
+      "Our hands smell wonderful.",
+      "\"My garden is generous,\" I say, \"if you take care of it.\""
+    ],
+    [
+      "In the evening, I sweep the path and close the gate.",
+      "I look back one more time.",
+      "The lawn is neat, the flowers are bright, and my grandson is asleep on the bench.",
+      "A garden teaches us patience, and Zaid is learning it.",
+      "Soon, his seed will bloom."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "cut the grass",
+      "meaning": "to make the grass short",
+      "ex": "First, we cut the grass."
+    },
+    {
+      "phrase": "trim",
+      "meaning": "to cut a little to make something neat",
+      "ex": "We trim the small trees."
+    },
+    {
+      "phrase": "pull the weeds",
+      "meaning": "to take out the plants you don't want",
+      "ex": "Then we pull the weeds."
+    },
+    {
+      "phrase": "dig a small hole",
+      "meaning": "to make a hole in the soil",
+      "ex": "He uses the shovel to dig a small hole."
+    },
+    {
+      "phrase": "plant something new",
+      "meaning": "to put a new seed or plant in the soil",
+      "ex": "Next, we plant something new."
+    },
+    {
+      "phrase": "pick some fruit",
+      "meaning": "to take fruit from a tree",
+      "ex": "We pick some fruit."
+    },
+    {
+      "phrase": "take care of it",
+      "meaning": "to look after it well",
+      "ex": "My garden is generous if you take care of it."
+    },
+    {
+      "phrase": "bloom",
+      "meaning": "to open as flowers",
+      "ex": "Soon, his seed will bloom."
+    }
+  ],
+  "choice": [
+    {
+      "q": "Who comes with me to the garden?",
+      "options": [
+        "my grandson Zaid",
+        "my neighbor",
+        "my wife"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do we use to cut the grass?",
+      "options": [
+        "a lawn mower",
+        "a shovel",
+        "a hose"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do we do with the dry leaves?",
+      "options": [
+        "We rake them into a pile.",
+        "We eat them.",
+        "We sell them."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does Zaid put in the soil?",
+      "options": [
+        "a seed",
+        "a stone",
+        "a worm"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What fruit do we pick?",
+      "options": [
+        "oranges",
+        "bananas",
+        "apples"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why do I love my garden?",
+      "a": "It is my small piece of heaven, green and quiet."
+    },
+    {
+      "q": "What does Zaid do with the leaves?",
+      "a": "He jumps into the big pile and laughs."
+    },
+    {
+      "q": "Why do we pull the weeds?",
+      "a": "Because they steal the water from the flowers."
+    },
+    {
+      "q": "What do we see during the break?",
+      "a": "A bee, a yellow butterfly and a bird."
+    },
+    {
+      "q": "Do you have a garden or a favorite park? Tell me about it.",
+      "a": "I don't have a garden, but I love the park near my house. I sit on a bench there."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about work in a garden. Use these phrases: cut the grass, pull the weeds, plant something new, pick some fruit.",
+    "use": [
+      "cut the grass",
+      "pull the weeds",
+      "plant something new",
+      "pick some fruit"
+    ],
+    "example": "On Fridays, I cut the grass. I pull the weeds. I plant something new, and I pick some fruit."
+  },
+  "notice": {
+    "title": "Be + adjective",
+    "rule": "Use be to give advice or an order. Be careful. Be patient.",
+    "pairs": [
+      [
+        "Careful",
+        "{Be} careful."
+      ],
+      [
+        "Patient",
+        "{Be} patient."
+      ]
+    ],
+    "fromStory": [
+      "I tell him, \"{Be} careful.\"",
+      "\"{Be} patient,\" I say."
+    ]
+  }
+}

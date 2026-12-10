@@ -2,8 +2,8 @@
 
 Read `work/RULES.md` first.
 
-## Current task: Hospital section — Stage 1 DONE (drafts H01–H17 written, waiting for Maged's review)
-Status: drafts are in `work/drafts/hospital/`, review page in `work/review/hospital.html`. Maged reviews and sends changes.
+## Current task: Hospital and Home sections — drafts DONE (H01–H17, E01–E13), waiting for Maged's review
+Status: hospital drafts in `work/drafts/hospital/` (review page `work/review/hospital.html`); home drafts in `work/drafts/home/` (review page `work/review/home.html`). Maged reviews and sends changes.
 
 ### Next run should do (only for episodes Maged marks as approved or asks to change):
 1. Apply Maged's change requests to the drafts (edit the JSON in `work/drafts/hospital/`), keep RULES.md.

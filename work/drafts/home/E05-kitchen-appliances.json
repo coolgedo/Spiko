@@ -1,0 +1,211 @@
+{
+  "id": "home-kitchen-appliances",
+  "type": "loop",
+  "number": 5,
+  "title": "Home Alone Chef",
+  "cover": "🍳",
+  "audio": null,
+  "paragraphs": [
+    [
+      "My mother is visiting my aunt for two days, and my father is at work.",
+      "I'm alone at home, and I'm hungry.",
+      "The fridge is waiting for me.",
+      "Today, I'm the chef."
+    ],
+    [
+      "I open the fridge.",
+      "There are eggs, cheese, tomatoes and milk.",
+      "In the freezer, I find some chicken and take it out to defrost.",
+      "My mom always says, \"Take it out early.\" I never listen, so now I'm late."
+    ],
+    [
+      "First, tea.",
+      "I fill the kettle with water and plug it in.",
+      "I press the button, and a small light comes on.",
+      "In a few minutes, the water boils, and the kettle clicks.",
+      "Simple!"
+    ],
+    [
+      "Next, the toaster.",
+      "I put two pieces of bread in it and push the lever down.",
+      "I turn to take the cheese, and I smell something.",
+      "Smoke!",
+      "The toast is black.",
+      "I jump, unplug the toaster and open the window.",
+      "\"OK, that's a burnt breakfast,\" I say to myself."
+    ],
+    [
+      "Then I want an omelet.",
+      "I turn the knob of the stove.",
+      "Click, click, click, and a blue flame appears.",
+      "I put a pan on the fire and add a little oil.",
+      "I wait until it's hot.",
+      "Then I add the eggs, tomatoes and cheese.",
+      "It smells wonderful."
+    ],
+    [
+      "While the omelet cooks, I warm up yesterday's rice in the microwave.",
+      "I put it in a bowl, close the door and set the timer for two minutes.",
+      "The microwave beeps, and the rice is hot.",
+      "I'm careful with the bowl because it's very hot."
+    ],
+    [
+      "I want chicken for dinner, so I turn on the oven.",
+      "I set it to two hundred degrees and wait.",
+      "After lunch, I put the chicken on a tray and slide it in.",
+      "The oven is hot, so I use gloves.",
+      "I never touch the door with my bare hand."
+    ],
+    [
+      "At the end, I do something silly.",
+      "I take out the trash, and I forget about the stove.",
+      "When I come back, my neighbor is at the door.",
+      "\"Do you smell gas?\" she asks.",
+      "My heart stops.",
+      "I run to the kitchen.",
+      "The flame is out, but the knob is still open.",
+      "I turn off the gas, open all the windows, and I don't touch any switch."
+    ],
+    [
+      "Later, I call my mother and tell her everything.",
+      "She isn't angry.",
+      "\"The important thing is that you are safe,\" she says.",
+      "\"Always check the knobs.\" I will never forget this lesson.",
+      "From today, I check the stove twice before I leave the kitchen."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "defrost",
+      "meaning": "to make frozen food soft again",
+      "ex": "I take the chicken out to defrost."
+    },
+    {
+      "phrase": "plug it in",
+      "meaning": "to connect a machine to electricity",
+      "ex": "I fill the kettle and plug it in."
+    },
+    {
+      "phrase": "unplug",
+      "meaning": "to disconnect a machine from electricity",
+      "ex": "I unplug the toaster."
+    },
+    {
+      "phrase": "a burnt breakfast",
+      "meaning": "food that is black because it was too hot",
+      "ex": "Oh no, a burnt breakfast!"
+    },
+    {
+      "phrase": "turn the knob",
+      "meaning": "to turn the round button on the stove",
+      "ex": "I turn the knob of the stove."
+    },
+    {
+      "phrase": "warm up",
+      "meaning": "to make cold food hot again",
+      "ex": "I warm up yesterday's rice."
+    },
+    {
+      "phrase": "set the timer",
+      "meaning": "to choose how long a machine will work",
+      "ex": "I set the timer for two minutes."
+    },
+    {
+      "phrase": "turn off the gas",
+      "meaning": "to stop the gas coming out",
+      "ex": "I run and turn off the gas."
+    }
+  ],
+  "choice": [
+    {
+      "q": "Who is alone at home?",
+      "options": [
+        "I am",
+        "my father",
+        "my aunt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What happens to the toast?",
+      "options": [
+        "It becomes black.",
+        "It falls on the floor.",
+        "It is very cold."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How long do I heat the rice?",
+      "options": [
+        "two minutes",
+        "twenty minutes",
+        "two hours"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do I wear to touch the hot tray?",
+      "options": [
+        "gloves",
+        "a hat",
+        "glasses"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does the neighbor smell?",
+      "options": [
+        "gas",
+        "flowers",
+        "coffee"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why am I late with the chicken?",
+      "a": "I don't take it out of the freezer early."
+    },
+    {
+      "q": "What do I do when I smell smoke?",
+      "a": "I unplug the toaster and open the window."
+    },
+    {
+      "q": "What is the dangerous mistake at the end?",
+      "a": "I leave the knob of the stove open."
+    },
+    {
+      "q": "What does my mother say?",
+      "a": "She says the important thing is that I am safe, and I must always check the knobs."
+    },
+    {
+      "q": "Tell me about your kitchen. What do you use every day?",
+      "a": "I use the kettle and the stove every day. The microwave is very useful for rice."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about cooking alone. Use these phrases: plug it in, turn the knob, warm up, set the timer.",
+    "use": [
+      "plug it in",
+      "turn the knob",
+      "warm up",
+      "set the timer"
+    ],
+    "example": "I plug it in. I turn the knob of the stove. I warm up the food, and I set the timer."
+  },
+  "notice": {
+    "title": "While",
+    "rule": "Use while for two actions at the same time.",
+    "pairs": [
+      [
+        "Two things at once",
+        "{While} the omelet cooks, I warm up the rice."
+      ]
+    ],
+    "fromStory": [
+      "{While} the omelet cooks, I warm up yesterday's rice in the microwave."
+    ]
+  }
+}

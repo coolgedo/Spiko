@@ -1,0 +1,207 @@
+{
+  "id": "home-cleaning-house",
+  "type": "loop",
+  "number": 10,
+  "title": "Big Cleaning Day",
+  "cover": "🧹",
+  "audio": null,
+  "paragraphs": [
+    [
+      "Saturday is cleaning day in my house.",
+      "I wake up early, tie my hair and put on old clothes.",
+      "My husband looks at me and says, \"Good luck, general.\" I take a deep breath and say, \"You are in my army today.\" He stops smiling."
+    ],
+    [
+      "I begin with the tools.",
+      "I take the vacuum cleaner, the broom, the dustpan, the mop and the bucket out of the cupboard.",
+      "I put on my rubber gloves and open the windows.",
+      "Fresh air comes in, and the dust dances in the sunlight."
+    ],
+    [
+      "First, I dust.",
+      "I use the duster on the shelves, the lamps and the TV.",
+      "Dust flies everywhere, and I cough.",
+      "Then I spray polish on the wooden table and wipe it with a soft cloth.",
+      "It shines like new."
+    ],
+    [
+      "Next, the floors.",
+      "My husband wants to plug in the vacuum cleaner, and he goes over the carpet.",
+      "It's very loud.",
+      "He pushes it under the sofa and finds a sock, two coins and a toy car.",
+      "\"Treasure!\" he says.",
+      "I laugh.",
+      "In the kitchen, I sweep the floor with the broom and push the dirt into the dustpan."
+    ],
+    [
+      "Now the mop.",
+      "I fill the bucket with hot water and add detergent.",
+      "I put the mop in, squeeze it and wash the floor from the far corner to the door.",
+      "There's a dark stain near the stove, so I scrub it with a sponge.",
+      "It takes time, but at last it disappears."
+    ],
+    [
+      "In the bathroom, I spray the sink and tiles with bleach.",
+      "I wait five minutes, and then I rinse.",
+      "My husband cleans the windows with a cloth and a spray bottle.",
+      "He rubs the glass until there is no mark.",
+      "\"I can see the garden!\" he says."
+    ],
+    [
+      "The trash bin is full, so I take out the garbage bag and tie it.",
+      "My husband takes it downstairs to throw it away in the big container.",
+      "I put a new bag in the bin.",
+      "It's a small job, but the smell is different now."
+    ],
+    [
+      "After four hours, my back hurts, and my hands are red.",
+      "But the house is spotless.",
+      "Every floor shines, every window is clear, and every corner is clean.",
+      "We sit on the sofa and drink cold juice.",
+      "\"It's beautiful,\" he says, \"and I'm so tired.\""
+    ],
+    [
+      "In the end, the house looks perfect, but I know it won't stay that way.",
+      "By Monday, there will be dust again.",
+      "I smile.",
+      "A clean house is not about perfection.",
+      "It's about a nice place to live.",
+      "And next Saturday, he's in my army again."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "put on my rubber gloves",
+      "meaning": "to wear gloves that protect your hands from water",
+      "ex": "I put on my rubber gloves."
+    },
+    {
+      "phrase": "plug in",
+      "meaning": "to connect a machine to electricity",
+      "ex": "He wants to plug in the vacuum cleaner."
+    },
+    {
+      "phrase": "sweep the floor",
+      "meaning": "to clean the floor with a broom",
+      "ex": "I sweep the floor with the broom."
+    },
+    {
+      "phrase": "squeeze",
+      "meaning": "to press something to take the water out",
+      "ex": "I put the mop in and squeeze it."
+    },
+    {
+      "phrase": "scrub it",
+      "meaning": "to clean it by rubbing hard",
+      "ex": "I scrub it with a sponge."
+    },
+    {
+      "phrase": "rinse",
+      "meaning": "to wash with clean water",
+      "ex": "I wait five minutes, and then I rinse."
+    },
+    {
+      "phrase": "take out the garbage bag",
+      "meaning": "to carry the full trash bag from the bin",
+      "ex": "I take out the garbage bag and tie it."
+    },
+    {
+      "phrase": "spotless",
+      "meaning": "completely clean",
+      "ex": "The house is spotless."
+    }
+  ],
+  "choice": [
+    {
+      "q": "What day is cleaning day?",
+      "options": [
+        "Saturday",
+        "Monday",
+        "Wednesday"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does my husband find under the sofa?",
+      "options": [
+        "a sock, two coins and a toy car",
+        "a phone",
+        "a cat"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do I use for the stain near the stove?",
+      "options": [
+        "a sponge",
+        "a broom",
+        "a hammer"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does my husband clean?",
+      "options": [
+        "the windows",
+        "the stove",
+        "the garden"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How long does the cleaning take?",
+      "options": [
+        "four hours",
+        "ten minutes",
+        "two days"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why do I say \"You are in my army\"?",
+      "a": "Because my husband must help me clean."
+    },
+    {
+      "q": "What do I use to clean the wooden table?",
+      "a": "I use polish and a soft cloth."
+    },
+    {
+      "q": "What does my husband do with the garbage?",
+      "a": "He takes it downstairs and throws it away."
+    },
+    {
+      "q": "How does the house look after four hours?",
+      "a": "It is spotless. Every floor shines and every window is clear."
+    },
+    {
+      "q": "What do you clean at home? Tell me about it.",
+      "a": "I clean my room and wash the dishes. I don't like to mop, but I like to sweep."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about cleaning day. Use these phrases: put on my rubber gloves, sweep the floor, scrub it, spotless.",
+    "use": [
+      "put on my rubber gloves",
+      "sweep the floor",
+      "scrub it",
+      "spotless"
+    ],
+    "example": "I put on my rubber gloves. I sweep the floor and scrub it. At the end, the house is spotless."
+  },
+  "notice": {
+    "title": "so",
+    "rule": "Use so to show the result. First the reason, then so, then what you do.",
+    "pairs": [
+      [
+        "The bin is full.",
+        "The bin is full, {so} I take out the bag."
+      ]
+    ],
+    "fromStory": [
+      "The trash bin is full, {so} I take out the garbage bag and tie it.",
+      "There's a dark stain near the stove, {so} I scrub it with a sponge."
+    ]
+  }
+}

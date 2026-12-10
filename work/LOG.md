@@ -1,5 +1,29 @@
 # Work log (newest first)
 
+## 2026-12-11 (night 2) — Home section drafts E01–E13 written
+Maged approved the 13-episode plan ("موافق") and asked for all verbs and words of each room.
+- 13 drafts in `work/drafts/home/Exx-*.json` (same structure as the hospital drafts). Outline: `outline.md`. Word bank: `wordbank.csv` (627 entries, 501 unique, my estimate).
+- Review page: `work/review/home.html` (URL: .../Spiko/work/review/home.html).
+- The live app was NOT changed.
+- Checks (script): 8 phrases, 5 choice, 5 questions each; every phrase and every "notice" example is in the story text; answers valid.
+- Word-bank coverage 60–91% per episode (average about 77%). Much higher than the hospital section, because the home vocabulary is more concrete and the lists are shorter.
+- Lengths 395–485 words (above the 300–380 rule; same as hospital drafts).
+- Dictionary: 749 word forms in these drafts are NOT yet in `data/dictionary.json` (`missing-words.csv`). No definitions written yet; wait for review.
+- Extra episodes I added with Maged's approval: Curtains (E12) and Home repairs (E13).
+- Narrators: father (E01, E09), mother (E03, E06 as a grandmother), husband (E07, E11), wife (E10), grandfather (E08), son (E05), brother (E12), plus "I" (E02, E04, E13).
+- Cast in these drafts: kids Sara/Sami (E01), Yousef/Dana (E03), Nadia (E09), Zaid (E08), Ali (E12), Hassan (E04).
+- Safety scenes (E05 gas smell, E13 electricity): written as "learn the lesson", no unsafe instructions. Please read E05 and E13 first.
+
+### Notes for converting approved drafts to the live app
+- Several common words may need `senses`: "plug" (E12 a plastic plug, E10/E05 plug in), "level" (E12 a tool), "tap" (water tap), "bank"? none.
+- "Ali", "Hassan", "Sami", "Zaid", names: the dictionary check will list them; add them as names or skip.
+
+## Questions for Maged
+- E05 (gas smell) and E13 (small electric job): comfortable with these topics for learners?
+- Keep E12 curtains and E13 repairs as separate episodes?
+
+---
+
 ## 2026-12-11 (night) — Hospital drafts H01–H17 written
 Maged said: approved everything, write all episodes, he reviews in the morning.
 - Wrote 17 drafts in `work/drafts/hospital/Hxx-*.json` (same structure as Story 1: paragraphs, 8 phrases, 5 multiple choice, 5 open questions, your turn, notice). All first-person "I".

@@ -1,0 +1,216 @@
+{
+  "id": "home-laundry",
+  "type": "loop",
+  "number": 11,
+  "title": "The King of Laundry",
+  "cover": "👕",
+  "audio": null,
+  "paragraphs": [
+    [
+      "My wife is traveling this week, and the laundry basket is the size of a mountain.",
+      "\"You can do it,\" she says on the phone.",
+      "\"It's easy.\" I'm not sure, but I say, \"Of course.\" Today I will wash, dry and iron my family's clothes."
+    ],
+    [
+      "First, I sort the clothes.",
+      "White clothes go in one pile, dark clothes in another and delicate things in a third.",
+      "I check the pockets of my trousers and find a pen, a receipt and some coins.",
+      "Then I see a red sock in the white pile.",
+      "That's dangerous!"
+    ],
+    [
+      "I open the door of the washing machine and load the first pile.",
+      "Not too full, I remember.",
+      "I pour the washing liquid in the small drawer and some softener in the other.",
+      "Then I turn the dial and choose the program: cold water, thirty degrees.",
+      "I press the start button."
+    ],
+    [
+      "The drum turns, and water fills the machine.",
+      "I sit and watch it like a small TV.",
+      "After a long time, it spins very fast and makes a loud noise.",
+      "Then it stops.",
+      "The washing machine beeps three times.",
+      "It's done."
+    ],
+    [
+      "I open the door and take out the wet clothes.",
+      "They are heavy and warm.",
+      "I shake each shirt and put the clothes in a basket.",
+      "There is still a stain on my son's white shirt, so I wash it again with a little powder.",
+      "It comes out."
+    ],
+    [
+      "It's a sunny day, so I hang out the clothes on the clothesline on the balcony.",
+      "I put each shirt on a hanger and use pegs for socks and towels.",
+      "A cold wind blows, and the sheets move like big white flags.",
+      "In two hours, they are dry and smell fresh."
+    ],
+    [
+      "The delicate pile is next.",
+      "I wash my wife's blouse by hand in the sink with cold water.",
+      "I don't use the machine, because hot water can shrink the clothes.",
+      "When I finish, I press it gently with a towel and leave it flat to dry."
+    ],
+    [
+      "Now the iron.",
+      "I put up the ironing board and plug the iron in.",
+      "I wait until the little light goes off.",
+      "I iron my shirt, and it's flat and smooth.",
+      "Next is my son's shirt.",
+      "Oops!",
+      "I leave the iron too long, and there is a small brown mark.",
+      "I sigh.",
+      "\"The back is not important,\" I say."
+    ],
+    [
+      "At night, I fold the last towel and put everything away in the wardrobes.",
+      "My son looks at the neat piles.",
+      "\"Dad, you are the king of laundry,\" he says.",
+      "I smile, but I'm very tired.",
+      "I call my wife.",
+      "\"It was easy,\" I say.",
+      "\"Really?\" she says.",
+      "She hears me laugh, and she knows."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "sort the clothes",
+      "meaning": "to put clothes in groups by color or type",
+      "ex": "First, I sort the clothes."
+    },
+    {
+      "phrase": "load the first pile",
+      "meaning": "to put the first group of clothes in the machine",
+      "ex": "I open the door and load the first pile."
+    },
+    {
+      "phrase": "choose the program",
+      "meaning": "to select the washing type",
+      "ex": "I choose the program: cold water."
+    },
+    {
+      "phrase": "press the start button",
+      "meaning": "to push the button to begin",
+      "ex": "I press the start button."
+    },
+    {
+      "phrase": "hang out the clothes",
+      "meaning": "to put wet clothes outside to dry",
+      "ex": "I hang out the clothes on the clothesline."
+    },
+    {
+      "phrase": "shrink",
+      "meaning": "to become smaller",
+      "ex": "Hot water can shrink the clothes."
+    },
+    {
+      "phrase": "iron",
+      "meaning": "to make clothes flat and smooth with a hot tool",
+      "ex": "I iron my shirt."
+    },
+    {
+      "phrase": "fold",
+      "meaning": "to bend clothes into a neat shape",
+      "ex": "I fold the last towel."
+    }
+  ],
+  "choice": [
+    {
+      "q": "Who is traveling?",
+      "options": [
+        "my wife",
+        "my son",
+        "my mother"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What is in the white pile that is dangerous?",
+      "options": [
+        "a red sock",
+        "a blue towel",
+        "a black shirt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where do I hang the clothes?",
+      "options": [
+        "on the clothesline on the balcony",
+        "in the bathroom",
+        "in the car"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Why do I wash the blouse by hand?",
+      "options": [
+        "Hot water can shrink it.",
+        "I like washing by hand.",
+        "The machine is broken."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do I leave too long under the iron?",
+      "options": [
+        "my son's shirt",
+        "my wife's blouse",
+        "a towel"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "What do I find in my pockets?",
+      "a": "I find a pen, a receipt and some coins."
+    },
+    {
+      "q": "What do I put in the small drawers of the machine?",
+      "a": "I put washing liquid and softener."
+    },
+    {
+      "q": "How do the sheets look on the clothesline?",
+      "a": "They move like big white flags."
+    },
+    {
+      "q": "What mistake do I make with the iron?",
+      "a": "I leave it too long on my son's shirt, and it makes a brown mark."
+    },
+    {
+      "q": "Who does the laundry in your house?",
+      "a": "My mother does the laundry, but I put my clothes in the basket and fold them."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me how you do the laundry. Use these phrases: sort the clothes, choose the program, hang out the clothes, fold.",
+    "use": [
+      "sort the clothes",
+      "choose the program",
+      "hang out the clothes",
+      "fold"
+    ],
+    "example": "First, I sort the clothes. I choose the program. Then I hang out the clothes, and I fold them."
+  },
+  "notice": {
+    "title": "too + adjective",
+    "rule": "Use too before an adjective to say it is more than you need.",
+    "pairs": [
+      [
+        "full",
+        "Not {too} full."
+      ],
+      [
+        "long",
+        "The iron is on it {too} long."
+      ]
+    ],
+    "fromStory": [
+      "Not {too} full, I remember.",
+      "I leave the iron {too} long, and there is a small brown mark."
+    ]
+  }
+}

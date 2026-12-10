@@ -1,0 +1,215 @@
+{
+  "id": "home-kids-room",
+  "type": "loop",
+  "number": 3,
+  "title": "A Messy Room",
+  "cover": "🧸",
+  "audio": null,
+  "paragraphs": [
+    [
+      "I open the door of my children's room and stop.",
+      "There are toys on the floor, crayons on the bed, books under the desk and a doll in the bathtub.",
+      "What a messy room!",
+      "\"Children!\" I call.",
+      "\"Come here, please.\""
+    ],
+    [
+      "My son Yousef is seven and my daughter Dana is five.",
+      "They come running and look at the room with big eyes.",
+      "\"It wasn't me,\" says Yousef.",
+      "\"It was the teddy bear,\" says Dana.",
+      "I try not to laugh.",
+      "\"OK.",
+      "The teddy bear can help us clean.\""
+    ],
+    [
+      "I make it a game.",
+      "\"Let's tidy up in ten minutes.",
+      "Dana, pick up the dolls.",
+      "Yousef, put the blocks in the box.\" They run around the room.",
+      "Dana puts the dolls in their small bed, and Yousef builds a tower with the blocks, and then we put them away."
+    ],
+    [
+      "\"Yousef, put your toys back on the shelf, please.\" \"But I'm not finished!\" he says.",
+      "I smile.",
+      "\"You can play with them tomorrow.\" He sighs, but he does it.",
+      "I pick up the crayons and the colored pencils and put them in the pencil case."
+    ],
+    [
+      "Under the desk, I find Yousef's homework.",
+      "He remembers it just now.",
+      "\"Oh no!\" He sits down quickly, opens his notebook and starts to write.",
+      "Dana wants to help.",
+      "She draws a house, a sun and a big green tree on his page.",
+      "\"Dana!\" he says.",
+      "We all laugh."
+    ],
+    [
+      "After the homework, the room looks much better.",
+      "I put the backpacks next to the door, and I put the clean clothes in the wardrobe.",
+      "The desk is clear, and the floor is free.",
+      "I can see the carpet again!",
+      "The children are proud."
+    ],
+    [
+      "At eight o'clock, it's bedtime.",
+      "They brush their teeth and put on their pajamas.",
+      "They both get into the bunk bed.",
+      "Dana sleeps at the bottom because she is afraid of heights.",
+      "Yousef climbs the ladder to the top."
+    ],
+    [
+      "I turn on the small night light and sit on the carpet with a storybook.",
+      "It's about a lazy cat and a clever mouse.",
+      "Dana laughs at the cat.",
+      "Yousef asks a lot of questions.",
+      "\"Why is the mouse so brave?\" \"Because he is small,\" I say, \"and he doesn't give up.\""
+    ],
+    [
+      "Slowly, their voices get quieter.",
+      "I put the book on the shelf, kiss them both and say, \"Good night.\" I turn off the light and close the door slowly.",
+      "Tomorrow, the room will be messy again.",
+      "And that's OK.",
+      "It means they are happy."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "tidy up",
+      "meaning": "to put things in their place and make a room neat",
+      "ex": "Let's tidy up the room together."
+    },
+    {
+      "phrase": "pick up",
+      "meaning": "to take something from the floor",
+      "ex": "Dana, pick up the dolls."
+    },
+    {
+      "phrase": "put them away",
+      "meaning": "to put things in the place where they belong",
+      "ex": "Yousef builds a tower, and then we put them away."
+    },
+    {
+      "phrase": "put your toys back",
+      "meaning": "to return your toys to their place",
+      "ex": "Please put your toys back on the shelf."
+    },
+    {
+      "phrase": "messy room",
+      "meaning": "a room where things are not in order",
+      "ex": "What a messy room!"
+    },
+    {
+      "phrase": "bedtime",
+      "meaning": "the time when children go to bed",
+      "ex": "At eight o'clock, it's bedtime."
+    },
+    {
+      "phrase": "turn on",
+      "meaning": "to make a light or a machine work",
+      "ex": "I turn on the small night light."
+    },
+    {
+      "phrase": "give up",
+      "meaning": "to stop trying",
+      "ex": "He is small, and he doesn't give up."
+    }
+  ],
+  "choice": [
+    {
+      "q": "How old is Yousef?",
+      "options": [
+        "five",
+        "seven",
+        "ten"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does Dana draw on her brother's notebook?",
+      "options": [
+        "a house, a sun and a tree",
+        "a car and a plane",
+        "a cat and a mouse"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where does Dana sleep?",
+      "options": [
+        "at the bottom of the bunk bed",
+        "at the top",
+        "on the carpet"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do I read to the children?",
+      "options": [
+        "a storybook",
+        "a newspaper",
+        "a recipe"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Why am I not angry at the end?",
+      "options": [
+        "The messy room means they are happy.",
+        "The room is clean forever.",
+        "The children are asleep early."
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "What does the room look like at first?",
+      "a": "It is very messy, with toys, crayons and books everywhere."
+    },
+    {
+      "q": "How do I make cleaning easy for the children?",
+      "a": "I make it a game and give them small jobs."
+    },
+    {
+      "q": "What does Yousef remember under the desk?",
+      "a": "He finds his homework."
+    },
+    {
+      "q": "What do we do at bedtime?",
+      "a": "They brush their teeth, put on their pajamas and I read them a story."
+    },
+    {
+      "q": "Tell me about your room when you were a child.",
+      "a": "I shared a room with my brother. We had a small desk and many toy cars."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about a room with children. Use these phrases: tidy up, pick up, put back, bedtime.",
+    "use": [
+      "tidy up",
+      "pick up",
+      "put your toys back",
+      "bedtime"
+    ],
+    "example": "My kids' room is messy. We tidy up together. I pick up the toys, and they put their toys back. At bedtime, I read them a story."
+  },
+  "notice": {
+    "title": "Please + command",
+    "rule": "Use a command to ask someone to do something. Add please to be polite.",
+    "pairs": [
+      [
+        "Put your toys on the shelf.",
+        "Put your toys back on the shelf, {please}."
+      ],
+      [
+        "Come here.",
+        "Come here, {please}."
+      ]
+    ],
+    "fromStory": [
+      "\"Children!\" I call. \"Come here, {please}.\"",
+      "\"Yousef, put your toys back on the shelf, {please}.\""
+    ]
+  }
+}

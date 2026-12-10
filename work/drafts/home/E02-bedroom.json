@@ -1,0 +1,218 @@
+{
+  "id": "home-bedroom",
+  "type": "loop",
+  "number": 2,
+  "title": "My Bedroom",
+  "cover": "🛏️",
+  "audio": null,
+  "paragraphs": [
+    [
+      "On Saturday morning, my bedroom looks like a small storm came in.",
+      "The bed is open, my clothes are on the chair, and one slipper is under the wardrobe.",
+      "I'm not angry.",
+      "I just say, \"Today we clean!\""
+    ],
+    [
+      "First, I make the bed.",
+      "I take off the old sheets, the pillowcases and the blanket.",
+      "I carry them to the laundry basket.",
+      "Then I take clean sheets from the drawer.",
+      "They smell fresh.",
+      "I put the sheet on the mattress, and I pull the corners tight."
+    ],
+    [
+      "Next, the pillows.",
+      "I hit them a few times to make them soft and then put on the clean pillowcases.",
+      "I put the blanket on top and fold it at the end of the bed.",
+      "The bed looks like a hotel bed now.",
+      "I'm proud of myself."
+    ],
+    [
+      "Then I open the wardrobe.",
+      "It's very full.",
+      "I take out my shirts, trousers and jackets and put them on the bed.",
+      "Some clothes are too small, so I put them in a bag for charity.",
+      "The good ones go back on hangers.",
+      "I fold my T-shirts and put them in the drawer."
+    ],
+    [
+      "My wife laughs from the door.",
+      "\"Where is my blue dress?\" she asks.",
+      "We look in the closet, under the bed and behind the door.",
+      "Finally, I find it on a hanger behind my jackets.",
+      "\"I hid it for safety,\" I say.",
+      "She rolls her eyes."
+    ],
+    [
+      "I dust the lamp, the mirror and the small table next to the bed.",
+      "I find an old book, two pens and a lot of dust.",
+      "I wipe everything with a cloth.",
+      "Then I open the curtains, and the sunlight fills the room.",
+      "It looks bigger and brighter."
+    ],
+    [
+      "In the evening, we are both tired but happy.",
+      "I put my pajamas on, and I put on my slippers.",
+      "I set the alarm for six o'clock and put the clock on the table.",
+      "I turn off the lamp and lie down under the blanket."
+    ],
+    [
+      "The bed is so comfortable.",
+      "The pillow is soft, and the sheets are clean.",
+      "My wife says, \"Good night,\" and she is asleep in two minutes.",
+      "She never has a problem with sleep.",
+      "I look at the ceiling for a while and think about tomorrow."
+    ],
+    [
+      "Then I hear a sound.",
+      "My wife snores a little!",
+      "I don't wake her up.",
+      "I smile, close my eyes and fall asleep too.",
+      "What a perfect end to a long, clean day."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "make the bed",
+      "meaning": "to put the sheets and blanket in order",
+      "ex": "I make the bed every morning."
+    },
+    {
+      "phrase": "take off",
+      "meaning": "to remove something",
+      "ex": "I take off the old sheets."
+    },
+    {
+      "phrase": "fold",
+      "meaning": "to bend cloth so it is small and neat",
+      "ex": "I fold my T-shirts and put them in the drawer."
+    },
+    {
+      "phrase": "on hangers",
+      "meaning": "hanging on a small tool for clothes",
+      "ex": "The good ones go back on hangers."
+    },
+    {
+      "phrase": "put on",
+      "meaning": "to wear something",
+      "ex": "I put on my slippers."
+    },
+    {
+      "phrase": "set the alarm",
+      "meaning": "to choose the time the clock will ring",
+      "ex": "I set the alarm for six o'clock."
+    },
+    {
+      "phrase": "lie down",
+      "meaning": "to put your body flat on a bed",
+      "ex": "I turn off the lamp and lie down."
+    },
+    {
+      "phrase": "fall asleep",
+      "meaning": "to start sleeping",
+      "ex": "I close my eyes and fall asleep too."
+    }
+  ],
+  "choice": [
+    {
+      "q": "What day is it?",
+      "options": [
+        "Saturday",
+        "Monday",
+        "Friday night"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where do the old sheets go?",
+      "options": [
+        "into the laundry basket",
+        "into the garden",
+        "under the bed"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where is my wife's blue dress?",
+      "options": [
+        "on a hanger behind my jackets",
+        "under the pillow",
+        "in the bathroom"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does the sunlight do when I open the curtains?",
+      "options": [
+        "It fills the room.",
+        "It breaks the lamp.",
+        "It wakes the neighbor."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who snores a little?",
+      "options": [
+        "my wife",
+        "I do",
+        "my neighbor"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "What is wrong with the bedroom in the morning?",
+      "a": "It is very messy: clothes are on the chair and a slipper is under the wardrobe."
+    },
+    {
+      "q": "What do I do with the small clothes?",
+      "a": "I put them in a bag for charity."
+    },
+    {
+      "q": "What do I dust in the room?",
+      "a": "I dust the lamp, the mirror and the small table."
+    },
+    {
+      "q": "What do I do before I sleep?",
+      "a": "I put on my pajamas, set the alarm and turn off the lamp."
+    },
+    {
+      "q": "Describe your bedroom.",
+      "a": "My bedroom is small. I have a bed, a wardrobe and a window with white curtains."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about your bedroom. Use these phrases: make the bed, fold, set the alarm, fall asleep.",
+    "use": [
+      "make the bed",
+      "fold",
+      "set the alarm",
+      "fall asleep"
+    ],
+    "example": "Every morning, I make the bed. I fold my clothes. At night, I set the alarm and fall asleep quickly."
+  },
+  "notice": {
+    "title": "First, next, then",
+    "rule": "Use first, next, then and finally to tell the order of things.",
+    "pairs": [
+      [
+        "1",
+        "{First}, I make the bed."
+      ],
+      [
+        "2",
+        "{Next}, the pillows."
+      ],
+      [
+        "3",
+        "{Then} I open the wardrobe."
+      ]
+    ],
+    "fromStory": [
+      "{First}, I make the bed.",
+      "{Next}, the pillows.",
+      "{Then} I open the wardrobe."
+    ]
+  }
+}

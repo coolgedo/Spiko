@@ -1,0 +1,219 @@
+{
+  "id": "home-curtains",
+  "type": "loop",
+  "number": 12,
+  "title": "New Curtains",
+  "cover": "🪟",
+  "audio": null,
+  "paragraphs": [
+    [
+      "The old curtains in our living room are faded and dirty.",
+      "They have the color of tea.",
+      "My wife says, \"Today, they go.\" She buys beautiful new curtains, light gray, with a soft fabric.",
+      "Now somebody has to hang them.",
+      "I call my brother Ali."
+    ],
+    [
+      "Ali arrives with a toolbox.",
+      "He's good with tools, and I'm good with tea.",
+      "\"First, let's take down the old curtains,\" he says.",
+      "He holds the ladder, and I climb.",
+      "I reach the rail and pull the rings off, one by one.",
+      "The old curtain falls into my arms with a cloud of dust."
+    ],
+    [
+      "Next, we look at the old rail.",
+      "\"It's too short,\" Ali says.",
+      "\"The new curtains are wider.\" He takes the tape measure and measures the window from the left side to the right side.",
+      "Then he measures the height.",
+      "\"Hold the end, please,\" he says, and he writes the numbers with a pencil."
+    ],
+    [
+      "We need a new rail.",
+      "Ali puts the rail on the wall to check the position and puts a small level on top.",
+      "The bubble goes to the center.",
+      "\"Perfect,\" he says.",
+      "He marks the places for the holes with a pencil: one on the left, one in the middle and one on the right."
+    ],
+    [
+      "Now the drill.",
+      "Ali puts on his glasses and makes the first hole.",
+      "It's very loud, and dust comes out.",
+      "My wife covers her ears from the kitchen.",
+      "He makes three holes and puts a small plastic plug in each.",
+      "\"Hand me the screws,\" he says.",
+      "I give him four screws and the screwdriver."
+    ],
+    [
+      "He fixes the brackets to the wall with the screws.",
+      "I hold the rail steady while he tightens the last screw.",
+      "\"Don't move,\" he says.",
+      "I stand like a statue with my arms in the air.",
+      "My arms hurt after two minutes.",
+      "\"Nearly finished,\" he says.",
+      "It's a lie."
+    ],
+    [
+      "Finally, we hang the curtains.",
+      "I put a hook in every ring, and Ali puts the curtains on the rail.",
+      "I climb the stool to adjust the last hook.",
+      "The stool is wobbly, so Ali holds it.",
+      "\"Be careful!\" he shouts.",
+      "I laugh and almost fall.",
+      "He doesn't laugh."
+    ],
+    [
+      "We step back and look.",
+      "The curtains hang perfectly, and the fabric is soft, but they are a little long.",
+      "They touch the floor.",
+      "\"We can fix that with a needle,\" my wife says.",
+      "She's right.",
+      "We fold the bottom and pin it.",
+      "Tomorrow, she will sew them.",
+      "It's a small problem."
+    ],
+    [
+      "When we open the curtains, the sunlight fills the room.",
+      "The room feels new.",
+      "Ali puts his tools in the box.",
+      "\"Thank you for the help,\" I say.",
+      "\"Thank you for the tea,\" he says.",
+      "We sit on the sofa, drink tea and look at our work.",
+      "Not bad for two men."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "take down the old curtains",
+      "meaning": "to remove the curtains from the window",
+      "ex": "First, let's take down the old curtains."
+    },
+    {
+      "phrase": "tape measure",
+      "meaning": "a long tool to measure length",
+      "ex": "He takes the tape measure."
+    },
+    {
+      "phrase": "a small level",
+      "meaning": "a tool that shows if something is straight",
+      "ex": "He puts a small level on top."
+    },
+    {
+      "phrase": "drill",
+      "meaning": "a tool that makes holes in a wall",
+      "ex": "Now the drill."
+    },
+    {
+      "phrase": "screwdriver",
+      "meaning": "a tool to turn screws",
+      "ex": "I give him four screws and the screwdriver."
+    },
+    {
+      "phrase": "tighten",
+      "meaning": "to make something fixed and not loose",
+      "ex": "He tightens the last screw."
+    },
+    {
+      "phrase": "hang the curtains",
+      "meaning": "to put the curtains on the rail",
+      "ex": "Finally, we hang the curtains."
+    },
+    {
+      "phrase": "adjust",
+      "meaning": "to change a little to make it right",
+      "ex": "I climb the stool to adjust the last hook."
+    }
+  ],
+  "choice": [
+    {
+      "q": "Who helps me hang the curtains?",
+      "options": [
+        "my brother Ali",
+        "my neighbor",
+        "a professional"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Why do we need a new rail?",
+      "options": [
+        "The old one is too short.",
+        "The old one is red.",
+        "The old one is new."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does Ali use to check the rail is straight?",
+      "options": [
+        "a level",
+        "a hammer",
+        "a pencil"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What is wobbly?",
+      "options": [
+        "the stool",
+        "the wall",
+        "the window"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What is the problem at the end?",
+      "options": [
+        "The curtains are a little long.",
+        "The curtains are too short.",
+        "The rail falls."
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why do we change the curtains?",
+      "a": "The old ones are faded and dirty."
+    },
+    {
+      "q": "What does Ali measure?",
+      "a": "He measures the width and the height of the window."
+    },
+    {
+      "q": "What do I do while Ali tightens the screw?",
+      "a": "I hold the rail steady with my arms in the air."
+    },
+    {
+      "q": "How does the room feel at the end?",
+      "a": "It feels new, and the sunlight fills it."
+    },
+    {
+      "q": "Do you like to fix things at home? Tell me about it.",
+      "a": "Not really, but I can change a light bulb. My brother does the bigger jobs."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about hanging curtains. Use these phrases: take down the old curtains, tape measure, screwdriver, hang the curtains.",
+    "use": [
+      "take down the old curtains",
+      "tape measure",
+      "screwdriver",
+      "hang the curtains"
+    ],
+    "example": "We take down the old curtains. We use a tape measure and a screwdriver. Then we hang the curtains."
+  },
+  "notice": {
+    "title": "Let's + verb",
+    "rule": "Use let's + verb to suggest doing something together.",
+    "pairs": [
+      [
+        "Together",
+        "{Let's} take down the curtains."
+      ]
+    ],
+    "fromStory": [
+      "\"First, {let's} take down the old curtains,\" he says."
+    ]
+  }
+}

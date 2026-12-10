@@ -1,0 +1,223 @@
+{
+  "id": "home-home-repairs",
+  "type": "loop",
+  "number": 13,
+  "title": "The Red Toolbox",
+  "cover": "🧰",
+  "audio": null,
+  "paragraphs": [
+    [
+      "My father had a red toolbox.",
+      "When I was a boy, I loved to open it and look at the tools: the hammer, the screwdrivers, the pliers and the wrench.",
+      "He used to say, \"Every house needs someone with a toolbox.\" Today I have my own red toolbox."
+    ],
+    [
+      "This Sunday, I make a list of small problems in the house.",
+      "The light bulb in the hallway is broken.",
+      "The tap in the kitchen drips.",
+      "The bedroom door squeaks every time it opens.",
+      "The handle of the bathroom door is loose.",
+      "Four jobs.",
+      "I take my toolbox and start."
+    ],
+    [
+      "First, the light bulb.",
+      "My father always said, \"Safety first.\" So I go to the fuse box and turn off the electricity.",
+      "Then I climb the stool, take out the old bulb and screw in a new one.",
+      "I turn the power on and press the switch.",
+      "Light!",
+      "I'm a hero."
+    ],
+    [
+      "Next, the kitchen tap.",
+      "I turn off the water under the sink with a small wheel.",
+      "Then I take the wrench and loosen the tap.",
+      "Inside, there is an old rubber washer.",
+      "It's cracked.",
+      "I put in a new washer, tighten the tap and turn the water back on.",
+      "No more dripping.",
+      "I wait a full minute, just to be sure."
+    ],
+    [
+      "Then the squeaky door.",
+      "I don't need a new door.",
+      "I need oil.",
+      "I put two drops on each hinge and open and close the door ten times.",
+      "The squeak slowly disappears.",
+      "I smile.",
+      "My wife says from the next room, \"I can't hear the ghost anymore.\" We laugh."
+    ],
+    [
+      "The loose door handle is next.",
+      "I take the screwdriver and tighten the two small screws.",
+      "One of them is missing, so I find a screw of the same size in my box.",
+      "I fix it with the screwdriver.",
+      "Now the handle is strong again.",
+      "I try it.",
+      "It works."
+    ],
+    [
+      "At the end, I have one more job: a picture for the living room wall.",
+      "I mark the place with a pencil, hold the nail and hit it with the hammer.",
+      "Bang!",
+      "\"Ouch!\" I hit my finger.",
+      "My daughter runs to me.",
+      "\"Dad!",
+      "Are you OK?\" I say, \"I'm fine,\" but I'm not.",
+      "My finger is red and sore for the rest of the day."
+    ],
+    [
+      "There are two jobs I never do: big electrical jobs and big pipe jobs.",
+      "When there is a problem with wires or pipes, I call a professional, an electrician or a plumber.",
+      "Once, I tried to repair a wire without knowing what I was doing.",
+      "The lights went out in the whole building.",
+      "Never again!"
+    ],
+    [
+      "In the evening, I put the tools back in the box.",
+      "Each tool has its place, just like my father taught me.",
+      "My daughter looks at the box and asks, \"Dad, can you teach me?\" \"Of course,\" I say.",
+      "\"But first, rule number one: safety first.\" She nods seriously.",
+      "A new generation of fixers is born."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "toolbox",
+      "meaning": "a box where you keep your tools",
+      "ex": "My father had a red toolbox."
+    },
+    {
+      "phrase": "turn off the electricity",
+      "meaning": "to stop the power in the house",
+      "ex": "I turn off the electricity first."
+    },
+    {
+      "phrase": "screw in a new one",
+      "meaning": "to turn a new light bulb into its place",
+      "ex": "I take out the old bulb and screw in a new one."
+    },
+    {
+      "phrase": "loosen",
+      "meaning": "to make something less tight",
+      "ex": "I take the wrench and loosen the tap."
+    },
+    {
+      "phrase": "tighten",
+      "meaning": "to make something tight and fixed",
+      "ex": "I tighten the two small screws."
+    },
+    {
+      "phrase": "squeaks",
+      "meaning": "makes a high, small sound",
+      "ex": "The bedroom door squeaks."
+    },
+    {
+      "phrase": "loose",
+      "meaning": "not fixed well",
+      "ex": "The handle of the bathroom door is loose."
+    },
+    {
+      "phrase": "call a professional",
+      "meaning": "to ask an expert to do the job",
+      "ex": "I call a professional."
+    }
+  ],
+  "choice": [
+    {
+      "q": "What color is the toolbox?",
+      "options": [
+        "red",
+        "blue",
+        "black"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do I do before I change the light bulb?",
+      "options": [
+        "I turn off the electricity.",
+        "I call my father.",
+        "I open the window."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do I put on the hinges?",
+      "options": [
+        "oil",
+        "water",
+        "paint"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do I hit with the hammer by mistake?",
+      "options": [
+        "my finger",
+        "the window",
+        "the door"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who do I call for wires and pipes?",
+      "options": [
+        "a professional",
+        "my neighbor",
+        "my daughter"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why do I turn off the electricity first?",
+      "a": "Because safety is the first rule."
+    },
+    {
+      "q": "What is wrong with the kitchen tap?",
+      "a": "An old rubber washer is cracked, so the tap drips."
+    },
+    {
+      "q": "What does my wife say about the door?",
+      "a": "She says she can't hear the ghost anymore."
+    },
+    {
+      "q": "Why do I call a professional for some jobs?",
+      "a": "Because electrical and pipe jobs are dangerous and difficult."
+    },
+    {
+      "q": "What can you fix at home?",
+      "a": "I can change a light bulb and hang a picture. I can't fix pipes."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about small repairs at home. Use these phrases: toolbox, turn off the electricity, tighten, call a professional.",
+    "use": [
+      "toolbox",
+      "turn off the electricity",
+      "tighten",
+      "call a professional"
+    ],
+    "example": "I take my toolbox. I turn off the electricity. I tighten the screws. For big jobs, I call a professional."
+  },
+  "notice": {
+    "title": "always / never",
+    "rule": "Always means every time. Never means no time. They go before the verb.",
+    "pairs": [
+      [
+        "every time",
+        "My father {always} said, \"Safety first.\""
+      ],
+      [
+        "no time",
+        "I {never} do big jobs."
+      ]
+    ],
+    "fromStory": [
+      "My father {always} said, \"Safety first.\"",
+      "There are two jobs I {never} do: big electrical jobs and big pipe jobs."
+    ]
+  }
+}

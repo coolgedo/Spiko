@@ -1,0 +1,214 @@
+{
+  "id": "home-living-room",
+  "type": "loop",
+  "number": 4,
+  "title": "Guests Are Coming",
+  "cover": "🛋️",
+  "audio": null,
+  "paragraphs": [
+    [
+      "My phone rings at four o'clock.",
+      "It's my friend Hassan.",
+      "\"We are coming for tea at six.",
+      "Is that OK?\" he asks.",
+      "\"Of course,\" I say with a big smile.",
+      "Then I look at my living room and I stop smiling.",
+      "I have two hours."
+    ],
+    [
+      "First, I tidy up.",
+      "There are newspapers on the sofa, cups on the coffee table and shoes in the middle of the room.",
+      "I take everything to its place.",
+      "I put the remote control on the shelf, and I fold the blanket and put it on the armchair."
+    ],
+    [
+      "Then I dust.",
+      "I wipe the TV, the shelf and the picture frames with a cloth.",
+      "I clean the glass of the table.",
+      "I also water the plants and put a vase of fresh flowers on the coffee table.",
+      "It's a small thing, but it makes the room so pleasant."
+    ],
+    [
+      "My wife comes in and looks at the carpet.",
+      "\"Hmm, it needs the vacuum cleaner.\" I laugh, but I get it.",
+      "In ten minutes, the carpet looks new.",
+      "She arranges the cushions on the sofa, and I move the armchair near the window.",
+      "The room feels warmer."
+    ],
+    [
+      "It's a hot day, so I turn on the air conditioner.",
+      "I set it to twenty-three degrees, not too cold.",
+      "Then I open the window for a few minutes to get some fresh air.",
+      "I can hear birds outside.",
+      "I close the window and the room is cool and quiet."
+    ],
+    [
+      "At six, the bell rings.",
+      "I open the door, and Hassan and his family are there.",
+      "\"Welcome!",
+      "Please come in!\" I say.",
+      "They give me a box of sweets.",
+      "The children say hello and run to find my kids.",
+      "Hassan's wife and my wife hug each other like old friends."
+    ],
+    [
+      "We all sit down in the living room.",
+      "My wife and I serve tea in the nice glasses, and we offer sweets and fruit.",
+      "\"Please, help yourself,\" I say.",
+      "Hassan puts three spoons of sugar in his tea, as always, and I just look at him.",
+      "He smiles."
+    ],
+    [
+      "We chat about work, the children, the weather and the football match.",
+      "Hassan turns on the TV and we watch the first half.",
+      "The kids play on the carpet with a puzzle.",
+      "Someone says something funny, and the whole room laughs."
+    ],
+    [
+      "At nine, they say goodbye.",
+      "\"Thank you for everything,\" says Hassan.",
+      "\"Come again soon,\" I answer.",
+      "When the door closes, I sit on the sofa and sigh.",
+      "The room is a little messy again, but I'm happy.",
+      "A home is for guests."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "tidy up",
+      "meaning": "to put things in place in a room",
+      "ex": "First, I tidy up."
+    },
+    {
+      "phrase": "turn on",
+      "meaning": "to make a machine start",
+      "ex": "I turn on the air conditioner."
+    },
+    {
+      "phrase": "fresh air",
+      "meaning": "clean, cool air from outside",
+      "ex": "I open the window to get some fresh air."
+    },
+    {
+      "phrase": "come in",
+      "meaning": "to enter a place",
+      "ex": "Welcome! Please come in!"
+    },
+    {
+      "phrase": "sit down",
+      "meaning": "to go from standing to sitting",
+      "ex": "We all sit down in the living room."
+    },
+    {
+      "phrase": "help yourself",
+      "meaning": "words to say to a guest: take what you want",
+      "ex": "Please, help yourself."
+    },
+    {
+      "phrase": "serve tea",
+      "meaning": "to give tea to guests",
+      "ex": "My wife serves tea in the nice glasses."
+    },
+    {
+      "phrase": "say goodbye",
+      "meaning": "to say words when you leave",
+      "ex": "At nine, they say goodbye."
+    }
+  ],
+  "choice": [
+    {
+      "q": "What time are the guests coming?",
+      "options": [
+        "at six",
+        "at nine",
+        "at four"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do I put on the coffee table?",
+      "options": [
+        "a vase of fresh flowers",
+        "a pizza",
+        "a toy"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do we use on the carpet?",
+      "options": [
+        "a vacuum cleaner",
+        "a hammer",
+        "a mop"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do the guests bring?",
+      "options": [
+        "a box of sweets",
+        "a plant",
+        "a big cake"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How many spoons of sugar does Hassan put in his tea?",
+      "options": [
+        "one",
+        "three",
+        "none"
+      ],
+      "answer": 1
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why do I stop smiling?",
+      "a": "Because my living room is messy and I only have two hours."
+    },
+    {
+      "q": "What do I do to make the room fresh?",
+      "a": "I dust, water the plants and open the window."
+    },
+    {
+      "q": "What do we do when the guests arrive?",
+      "a": "We welcome them, sit down and serve tea and sweets."
+    },
+    {
+      "q": "What do the men do after tea?",
+      "a": "They chat and watch the football match on TV."
+    },
+    {
+      "q": "Tell me about your living room.",
+      "a": "My living room has a big sofa, a TV and a small table. I love to sit there with my family."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about guests at your home. Use these phrases: come in, sit down, serve tea, help yourself.",
+    "use": [
+      "come in",
+      "sit down",
+      "serve tea",
+      "help yourself"
+    ],
+    "example": "My guests come in. They sit down. I serve tea and say, \"Please, help yourself.\""
+  },
+  "notice": {
+    "title": "There is / There are",
+    "rule": "Use there is for one thing and there are for many things.",
+    "pairs": [
+      [
+        "one",
+        "{There is} a vase on the table."
+      ],
+      [
+        "many",
+        "{There are} cups on the table."
+      ]
+    ],
+    "fromStory": [
+      "{There are} newspapers on the sofa, cups on the coffee table and shoes in the middle of the room."
+    ]
+  }
+}

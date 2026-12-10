@@ -1,0 +1,211 @@
+{
+  "id": "home-bathroom",
+  "type": "loop",
+  "number": 7,
+  "title": "The Morning Battle",
+  "cover": "🚿",
+  "audio": null,
+  "paragraphs": [
+    [
+      "Every morning at seven, the biggest battle in my house begins: the bathroom.",
+      "We are five people, and we have one bathroom.",
+      "My daughter is already inside, and I can hear the water.",
+      "I knock on the door.",
+      "\"Five minutes!\" she says.",
+      "It's never five minutes."
+    ],
+    [
+      "I wait in the corridor with my towel on my shoulder.",
+      "Finally, the door opens, and a cloud of steam comes out.",
+      "The mirror is white, and the floor is wet.",
+      "\"Be careful, it's slippery,\" she says.",
+      "I put on my slippers and go in."
+    ],
+    [
+      "I turn on the shower and wait for the water to get warm.",
+      "I wet my hair, put a little shampoo in my hand and rub it.",
+      "Then I wash my body with soap.",
+      "The hot water feels so good.",
+      "I rinse my hair, and I turn off the shower."
+    ],
+    [
+      "I dry myself with a clean towel and hang it on the hook.",
+      "Then I stand in front of the mirror.",
+      "I brush my teeth with toothpaste for two minutes, and I rinse my mouth in the sink.",
+      "After that, I shave.",
+      "I wash my face and comb my hair."
+    ],
+    [
+      "Suddenly, I hear a small sound.",
+      "Drip, drip, drip.",
+      "I look under the sink.",
+      "A small pipe is leaking.",
+      "I put a bucket under it and make a note: call the plumber.",
+      "I don't know how long it is leaking, but the floor under the sink is wet."
+    ],
+    [
+      "Then my son shouts from the toilet, \"Dad, there is no toilet paper!\" I laugh, take a new roll from the cabinet and give it to him through the door.",
+      "This happens every week.",
+      "He never checks before he goes in."
+    ],
+    [
+      "After he comes out, I see that the sink is blocked.",
+      "The water goes down very slowly.",
+      "I pour some cleaner into the drain and wait.",
+      "Fifteen minutes later, I run hot water, and it goes down fast.",
+      "Problem solved."
+    ],
+    [
+      "At night, my wife takes a long bath.",
+      "She puts bubbles in the bathtub, lights a candle and reads a book.",
+      "I tell the kids not to bother her.",
+      "\"This is her only quiet time,\" I say.",
+      "I think she is right.",
+      "Everybody needs a quiet place."
+    ],
+    [
+      "I clean the bathroom on Fridays.",
+      "I scrub the tiles, the sink and the toilet and wipe the mirror.",
+      "Then I put fresh towels on the hooks.",
+      "It's not the best job, but a clean bathroom makes the whole house feel fresh."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "turn on the shower",
+      "meaning": "to start the water of the shower",
+      "ex": "I turn on the shower."
+    },
+    {
+      "phrase": "rinse",
+      "meaning": "to wash with clean water",
+      "ex": "I rinse my hair."
+    },
+    {
+      "phrase": "brush my teeth",
+      "meaning": "to clean my teeth with a toothbrush",
+      "ex": "I brush my teeth for two minutes."
+    },
+    {
+      "phrase": "comb my hair",
+      "meaning": "to make my hair neat with a comb",
+      "ex": "I wash my face and comb my hair."
+    },
+    {
+      "phrase": "is leaking",
+      "meaning": "is letting water come out",
+      "ex": "A small pipe is leaking."
+    },
+    {
+      "phrase": "is blocked",
+      "meaning": "is closed so water cannot pass",
+      "ex": "The sink is blocked."
+    },
+    {
+      "phrase": "slippery",
+      "meaning": "smooth and wet, so you can fall",
+      "ex": "Be careful, it's slippery."
+    },
+    {
+      "phrase": "scrub",
+      "meaning": "to clean by rubbing hard",
+      "ex": "I scrub the tiles."
+    }
+  ],
+  "choice": [
+    {
+      "q": "How many people live in the house?",
+      "options": [
+        "five",
+        "two",
+        "ten"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Why is the floor dangerous?",
+      "options": [
+        "It is wet and slippery.",
+        "It is very hot.",
+        "It is broken."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where do I put a bucket?",
+      "options": [
+        "under the leaking pipe",
+        "in the bathtub",
+        "on the shelf"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does my son need?",
+      "options": [
+        "toilet paper",
+        "a towel",
+        "soap"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "When do I clean the bathroom?",
+      "options": [
+        "on Fridays",
+        "every night",
+        "once a year"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why is the bathroom a battle?",
+      "a": "Five people use one bathroom, and my daughter takes a long time."
+    },
+    {
+      "q": "What do I do after the shower?",
+      "a": "I dry myself, brush my teeth, shave and comb my hair."
+    },
+    {
+      "q": "What is wrong under the sink?",
+      "a": "A small pipe is leaking."
+    },
+    {
+      "q": "How do I unblock the sink?",
+      "a": "I pour cleaner into the drain and then run hot water."
+    },
+    {
+      "q": "Tell me about your morning routine in the bathroom.",
+      "a": "I wash my face, brush my teeth and take a quick shower. I use my own towel."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about your morning in the bathroom. Use these phrases: turn on the shower, rinse, brush my teeth, comb my hair.",
+    "use": [
+      "turn on the shower",
+      "rinse",
+      "brush my teeth",
+      "comb my hair"
+    ],
+    "example": "I turn on the shower. I rinse my hair. Then I brush my teeth and comb my hair."
+  },
+  "notice": {
+    "title": "There is no ...",
+    "rule": "Use there is no to say something is missing.",
+    "pairs": [
+      [
+        "no paper",
+        "There is {no} toilet paper."
+      ],
+      [
+        "no soap",
+        "There is {no} soap."
+      ]
+    ],
+    "fromStory": [
+      "\"Dad, there is {no} toilet paper!\""
+    ]
+  }
+}

@@ -1,0 +1,628 @@
+﻿episode,word
+E01 family,family
+E01 family,parent
+E01 family,parents
+E01 family,mother
+E01 family,father
+E01 family,mom
+E01 family,dad
+E01 family,son
+E01 family,daughter
+E01 family,brother
+E01 family,sister
+E01 family,grandmother
+E01 family,grandfather
+E01 family,uncle
+E01 family,aunt
+E01 family,cousin
+E01 family,niece
+E01 family,nephew
+E01 family,husband
+E01 family,wife
+E01 family,baby
+E01 family,twins
+E01 family,relatives
+E01 family,neighbor
+E01 family,wake
+E01 family,up
+E01 family,get
+E01 family,dressed
+E01 family,brush
+E01 family,wash
+E01 family,face
+E01 family,have
+E01 family,breakfast
+E01 family,pack
+E01 family,lunch
+E01 family,drive
+E01 family,drop
+E01 family,off
+E01 family,pick
+E01 family,hug
+E01 family,kiss
+E01 family,help
+E01 family,share
+E01 family,care
+E01 family,love
+E01 family,argue
+E01 family,laugh
+E01 family,tell
+E01 family,stories
+E01 family,visit
+E01 family,gather
+E01 family,dinner
+E01 family,table
+E01 family,together
+E01 family,grow
+E01 family,take
+E01 family,of
+E01 family,look
+E01 family,like
+E02 bedroom,bedroom
+E02 bedroom,bed
+E02 bedroom,mattress
+E02 bedroom,pillow
+E02 bedroom,blanket
+E02 bedroom,sheet
+E02 bedroom,pillowcase
+E02 bedroom,wardrobe
+E02 bedroom,closet
+E02 bedroom,drawer
+E02 bedroom,hanger
+E02 bedroom,mirror
+E02 bedroom,lamp
+E02 bedroom,curtain
+E02 bedroom,alarm
+E02 bedroom,clock
+E02 bedroom,nightstand
+E02 bedroom,carpet
+E02 bedroom,pajamas
+E02 bedroom,slippers
+E02 bedroom,hang
+E02 bedroom,fold
+E02 bedroom,make
+E02 bedroom,the
+E02 bedroom,change
+E02 bedroom,sheets
+E02 bedroom,put
+E02 bedroom,away
+E02 bedroom,tidy
+E02 bedroom,sleep
+E02 bedroom,fall
+E02 bedroom,asleep
+E02 bedroom,wake
+E02 bedroom,up
+E02 bedroom,snore
+E02 bedroom,dream
+E02 bedroom,turn
+E02 bedroom,off
+E02 bedroom,on
+E02 bedroom,set
+E02 bedroom,lie
+E02 bedroom,down
+E02 bedroom,get
+E02 bedroom,under
+E02 bedroom,cover
+E02 bedroom,tired
+E02 bedroom,sleepy
+E02 bedroom,comfortable
+E02 bedroom,soft
+E03 kids room,kids
+E03 kids room,room
+E03 kids room,bunk
+E03 kids room,bed
+E03 kids room,toy
+E03 kids room,toys
+E03 kids room,doll
+E03 kids room,teddy
+E03 kids room,bear
+E03 kids room,puzzle
+E03 kids room,blocks
+E03 kids room,crayon
+E03 kids room,pencil
+E03 kids room,notebook
+E03 kids room,backpack
+E03 kids room,desk
+E03 kids room,homework
+E03 kids room,shelf
+E03 kids room,box
+E03 kids room,messy
+E03 kids room,tidy
+E03 kids room,mess
+E03 kids room,clean
+E03 kids room,up
+E03 kids room,pick
+E03 kids room,put
+E03 kids room,back
+E03 kids room,draw
+E03 kids room,color
+E03 kids room,paint
+E03 kids room,build
+E03 kids room,play
+E03 kids room,pretend
+E03 kids room,read
+E03 kids room,bedtime
+E03 kids room,story
+E03 kids room,night
+E03 kids room,light
+E03 kids room,storybook
+E03 kids room,lazy
+E03 kids room,fight
+E03 kids room,share
+E03 kids room,borrow
+E03 kids room,proud
+E04 living room,living
+E04 living room,room
+E04 living room,sofa
+E04 living room,couch
+E04 living room,armchair
+E04 living room,coffee
+E04 living room,table
+E04 living room,rug
+E04 living room,carpet
+E04 living room,tv
+E04 living room,remote
+E04 living room,control
+E04 living room,cushion
+E04 living room,shelf
+E04 living room,bookcase
+E04 living room,picture
+E04 living room,frame
+E04 living room,plant
+E04 living room,vase
+E04 living room,fan
+E04 living room,air
+E04 living room,conditioner
+E04 living room,heater
+E04 living room,guests
+E04 living room,visit
+E04 living room,welcome
+E04 living room,sit
+E04 living room,down
+E04 living room,relax
+E04 living room,watch
+E04 living room,turn
+E04 living room,up
+E04 living room,change
+E04 living room,the
+E04 living room,channel
+E04 living room,serve
+E04 living room,tea
+E04 living room,offer
+E04 living room,invite
+E04 living room,chat
+E04 living room,sweep
+E04 living room,dust
+E04 living room,arrange
+E04 living room,decorate
+E04 living room,comfortable
+E04 living room,cozy
+E04 living room,cool
+E04 living room,warm
+E04 living room,noisy
+E04 living room,quiet
+E05 kitchen appliances,kitchen
+E05 kitchen appliances,stove
+E05 kitchen appliances,oven
+E05 kitchen appliances,fridge
+E05 kitchen appliances,freezer
+E05 kitchen appliances,microwave
+E05 kitchen appliances,toaster
+E05 kitchen appliances,kettle
+E05 kitchen appliances,blender
+E05 kitchen appliances,dishwasher
+E05 kitchen appliances,cooker
+E05 kitchen appliances,hood
+E05 kitchen appliances,switch
+E05 kitchen appliances,plug
+E05 kitchen appliances,socket
+E05 kitchen appliances,gas
+E05 kitchen appliances,flame
+E05 kitchen appliances,button
+E05 kitchen appliances,door
+E05 kitchen appliances,shelf
+E05 kitchen appliances,light
+E05 kitchen appliances,up
+E05 kitchen appliances,turn
+E05 kitchen appliances,on
+E05 kitchen appliances,off
+E05 kitchen appliances,in
+E05 kitchen appliances,unplug
+E05 kitchen appliances,heat
+E05 kitchen appliances,warm
+E05 kitchen appliances,defrost
+E05 kitchen appliances,boil
+E05 kitchen appliances,bake
+E05 kitchen appliances,fry
+E05 kitchen appliances,roast
+E05 kitchen appliances,freeze
+E05 kitchen appliances,melt
+E05 kitchen appliances,cool
+E05 kitchen appliances,down
+E05 kitchen appliances,temperature
+E05 kitchen appliances,hot
+E05 kitchen appliances,cold
+E05 kitchen appliances,careful
+E05 kitchen appliances,dangerous
+E05 kitchen appliances,safe
+E05 kitchen appliances,burn
+E05 kitchen appliances,smell
+E05 kitchen appliances,spoil
+E05 kitchen appliances,leftovers
+E06 kitchen tools,pot
+E06 kitchen tools,pan
+E06 kitchen tools,lid
+E06 kitchen tools,plate
+E06 kitchen tools,bowl
+E06 kitchen tools,cup
+E06 kitchen tools,glass
+E06 kitchen tools,mug
+E06 kitchen tools,fork
+E06 kitchen tools,knife
+E06 kitchen tools,spoon
+E06 kitchen tools,teaspoon
+E06 kitchen tools,tablespoon
+E06 kitchen tools,chopping
+E06 kitchen tools,board
+E06 kitchen tools,grater
+E06 kitchen tools,peeler
+E06 kitchen tools,whisk
+E06 kitchen tools,ladle
+E06 kitchen tools,spatula
+E06 kitchen tools,tray
+E06 kitchen tools,strainer
+E06 kitchen tools,can
+E06 kitchen tools,opener
+E06 kitchen tools,bottle
+E06 kitchen tools,recipe
+E06 kitchen tools,ingredients
+E06 kitchen tools,onion
+E06 kitchen tools,tomato
+E06 kitchen tools,potato
+E06 kitchen tools,oil
+E06 kitchen tools,salt
+E06 kitchen tools,pepper
+E06 kitchen tools,sugar
+E06 kitchen tools,flour
+E06 kitchen tools,egg
+E06 kitchen tools,rice
+E06 kitchen tools,chop
+E06 kitchen tools,slice
+E06 kitchen tools,peel
+E06 kitchen tools,grate
+E06 kitchen tools,stir
+E06 kitchen tools,mix
+E06 kitchen tools,pour
+E06 kitchen tools,add
+E06 kitchen tools,cook
+E06 kitchen tools,serve
+E06 kitchen tools,taste
+E06 kitchen tools,wash
+E06 kitchen tools,up
+E06 kitchen tools,dry
+E06 kitchen tools,set
+E06 kitchen tools,the
+E06 kitchen tools,table
+E06 kitchen tools,sharp
+E06 kitchen tools,delicious
+E07 bathroom,bathroom
+E07 bathroom,bath
+E07 bathroom,bathtub
+E07 bathroom,shower
+E07 bathroom,sink
+E07 bathroom,tap
+E07 bathroom,faucet
+E07 bathroom,toilet
+E07 bathroom,mirror
+E07 bathroom,towel
+E07 bathroom,soap
+E07 bathroom,shampoo
+E07 bathroom,toothbrush
+E07 bathroom,toothpaste
+E07 bathroom,razor
+E07 bathroom,comb
+E07 bathroom,brush
+E07 bathroom,tissue
+E07 bathroom,paper
+E07 bathroom,bucket
+E07 bathroom,drain
+E07 bathroom,shelf
+E07 bathroom,cabinet
+E07 bathroom,tiles
+E07 bathroom,hot
+E07 bathroom,water
+E07 bathroom,cold
+E07 bathroom,have
+E07 bathroom,a
+E07 bathroom,take
+E07 bathroom,wash
+E07 bathroom,shave
+E07 bathroom,dry
+E07 bathroom,rinse
+E07 bathroom,flush
+E07 bathroom,leak
+E07 bathroom,block
+E07 bathroom,unblock
+E07 bathroom,drip
+E07 bathroom,clean
+E07 bathroom,fix
+E07 bathroom,up
+E07 bathroom,slippery
+E07 bathroom,wet
+E07 bathroom,steam
+E08 garden,garden
+E08 garden,grass
+E08 garden,lawn
+E08 garden,flowers
+E08 garden,roses
+E08 garden,tree
+E08 garden,plant
+E08 garden,seed
+E08 garden,soil
+E08 garden,leaf
+E08 garden,leaves
+E08 garden,branch
+E08 garden,fruit
+E08 garden,gate
+E08 garden,fence
+E08 garden,hose
+E08 garden,bucket
+E08 garden,shovel
+E08 garden,rake
+E08 garden,scissors
+E08 garden,mower
+E08 garden,watering
+E08 garden,can
+E08 garden,pot
+E08 garden,bench
+E08 garden,shade
+E08 garden,sun
+E08 garden,insects
+E08 garden,bee
+E08 garden,butterfly
+E08 garden,bird
+E08 garden,water
+E08 garden,dig
+E08 garden,cut
+E08 garden,trim
+E08 garden,mow
+E08 garden,pick
+E08 garden,grow
+E08 garden,bloom
+E08 garden,pull
+E08 garden,weeds
+E08 garden,sweep
+E08 garden,fresh
+E08 garden,air
+E08 garden,smell
+E08 garden,peaceful
+E08 garden,beautiful
+E09 swimming pool,swimming
+E09 swimming pool,pool
+E09 swimming pool,deep
+E09 swimming pool,shallow
+E09 swimming pool,water
+E09 swimming pool,towel
+E09 swimming pool,swimsuit
+E09 swimming pool,goggles
+E09 swimming pool,swim
+E09 swimming pool,cap
+E09 swimming pool,sunscreen
+E09 swimming pool,sunbed
+E09 swimming pool,umbrella
+E09 swimming pool,lifeguard
+E09 swimming pool,ladder
+E09 swimming pool,diving
+E09 swimming pool,board
+E09 swimming pool,slide
+E09 swimming pool,float
+E09 swimming pool,tube
+E09 swimming pool,wave
+E09 swimming pool,dive
+E09 swimming pool,jump
+E09 swimming pool,splash
+E09 swimming pool,kick
+E09 swimming pool,breathe
+E09 swimming pool,clean
+E09 swimming pool,the
+E09 swimming pool,chlorine
+E09 swimming pool,filter
+E09 swimming pool,net
+E09 swimming pool,cover
+E09 swimming pool,cool
+E09 swimming pool,refreshing
+E09 swimming pool,wet
+E09 swimming pool,dry
+E09 swimming pool,sunny
+E09 swimming pool,safe
+E09 swimming pool,careful
+E09 swimming pool,lesson
+E09 swimming pool,learn
+E10 cleaning house,vacuum
+E10 cleaning house,cleaner
+E10 cleaning house,broom
+E10 cleaning house,dustpan
+E10 cleaning house,mop
+E10 cleaning house,bucket
+E10 cleaning house,cloth
+E10 cleaning house,sponge
+E10 cleaning house,duster
+E10 cleaning house,detergent
+E10 cleaning house,bleach
+E10 cleaning house,polish
+E10 cleaning house,spray
+E10 cleaning house,rubber
+E10 cleaning house,gloves
+E10 cleaning house,trash
+E10 cleaning house,bin
+E10 cleaning house,garbage
+E10 cleaning house,bag
+E10 cleaning house,dust
+E10 cleaning house,dirt
+E10 cleaning house,stain
+E10 cleaning house,floor
+E10 cleaning house,window
+E10 cleaning house,glass
+E10 cleaning house,corner
+E10 cleaning house,under
+E10 cleaning house,behind
+E10 cleaning house,sweep
+E10 cleaning house,wipe
+E10 cleaning house,scrub
+E10 cleaning house,rinse
+E10 cleaning house,empty
+E10 cleaning house,throw
+E10 cleaning house,away
+E10 cleaning house,take
+E10 cleaning house,out
+E10 cleaning house,plug
+E10 cleaning house,in
+E10 cleaning house,unplug
+E10 cleaning house,dirty
+E10 cleaning house,clean
+E10 cleaning house,spotless
+E10 cleaning house,shine
+E10 cleaning house,messy
+E10 cleaning house,tired
+E11 washing machine,washing
+E11 washing machine,machine
+E11 washing machine,laundry
+E11 washing machine,clothes
+E11 washing machine,shirt
+E11 washing machine,trousers
+E11 washing machine,socks
+E11 washing machine,underwear
+E11 washing machine,towel
+E11 washing machine,sheets
+E11 washing machine,basket
+E11 washing machine,powder
+E11 washing machine,liquid
+E11 washing machine,softener
+E11 washing machine,spin
+E11 washing machine,cycle
+E11 washing machine,drum
+E11 washing machine,dryer
+E11 washing machine,clothesline
+E11 washing machine,pegs
+E11 washing machine,iron
+E11 washing machine,ironing
+E11 washing machine,board
+E11 washing machine,hanger
+E11 washing machine,wrinkled
+E11 washing machine,stain
+E11 washing machine,wet
+E11 washing machine,dry
+E11 washing machine,sort
+E11 washing machine,load
+E11 washing machine,unload
+E11 washing machine,wash
+E11 washing machine,rinse
+E11 washing machine,hang
+E11 washing machine,out
+E11 washing machine,fold
+E11 washing machine,press
+E11 washing machine,shrink
+E11 washing machine,fade
+E11 washing machine,colors
+E11 washing machine,white
+E11 washing machine,delicate
+E11 washing machine,hot
+E11 washing machine,cold
+E11 washing machine,program
+E11 washing machine,button
+E12 curtains,curtain
+E12 curtains,curtains
+E12 curtains,rail
+E12 curtains,rod
+E12 curtains,hooks
+E12 curtains,rings
+E12 curtains,bracket
+E12 curtains,screw
+E12 curtains,screwdriver
+E12 curtains,drill
+E12 curtains,ladder
+E12 curtains,stool
+E12 curtains,hammer
+E12 curtains,nail
+E12 curtains,tape
+E12 curtains,measure
+E12 curtains,pencil
+E12 curtains,wall
+E12 curtains,hole
+E12 curtains,level
+E12 curtains,fabric
+E12 curtains,length
+E12 curtains,width
+E12 curtains,window
+E12 curtains,sunlight
+E12 curtains,remove
+E12 curtains,take
+E12 curtains,down
+E12 curtains,unscrew
+E12 curtains,loosen
+E12 curtains,tighten
+E12 curtains,fix
+E12 curtains,hang
+E12 curtains,mark
+E12 curtains,hold
+E12 curtains,steady
+E12 curtains,climb
+E12 curtains,reach
+E12 curtains,adjust
+E12 curtains,fit
+E12 curtains,wash
+E12 curtains,press
+E12 curtains,lucky
+E12 curtains,wobbly
+E13 repairs,toolbox
+E13 repairs,tools
+E13 repairs,hammer
+E13 repairs,screwdriver
+E13 repairs,pliers
+E13 repairs,wrench
+E13 repairs,saw
+E13 repairs,drill
+E13 repairs,screws
+E13 repairs,nails
+E13 repairs,bolts
+E13 repairs,tape
+E13 repairs,glue
+E13 repairs,light
+E13 repairs,bulb
+E13 repairs,switch
+E13 repairs,fuse
+E13 repairs,socket
+E13 repairs,cable
+E13 repairs,wire
+E13 repairs,pipe
+E13 repairs,tap
+E13 repairs,leak
+E13 repairs,drip
+E13 repairs,washer
+E13 repairs,door
+E13 repairs,handle
+E13 repairs,lock
+E13 repairs,key
+E13 repairs,hinge
+E13 repairs,squeak
+E13 repairs,broken
+E13 repairs,fix
+E13 repairs,repair
+E13 repairs,replace
+E13 repairs,change
+E13 repairs,tighten
+E13 repairs,loosen
+E13 repairs,turn
+E13 repairs,off
+E13 repairs,cut
+E13 repairs,connect
+E13 repairs,disconnect
+E13 repairs,paint
+E13 repairs,plumber
+E13 repairs,electrician
+E13 repairs,handyman
+E13 repairs,call
+E13 repairs,fixed
+E13 repairs,works
+E13 repairs,doesn't
+E13 repairs,work

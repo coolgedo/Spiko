@@ -1,0 +1,215 @@
+{
+  "id": "home-swimming-pool",
+  "type": "loop",
+  "number": 9,
+  "title": "The First Lesson",
+  "cover": "🏊",
+  "audio": null,
+  "paragraphs": [
+    [
+      "My daughter Nadia is six, and today she has her first swimming lesson.",
+      "She is excited, but I can see she is a little afraid.",
+      "We pack a bag with her swimsuit, goggles, a swim cap and two towels.",
+      "I don't forget the sunscreen."
+    ],
+    [
+      "The pool at our building is big and blue.",
+      "The sun is shining, and the water looks cool.",
+      "Next to the pool, there are sunbeds and a big umbrella.",
+      "A lifeguard in a red shirt sits on a high chair.",
+      "\"Welcome,\" he says.",
+      "\"Safety first!\""
+    ],
+    [
+      "First, we put sunscreen on Nadia's face, arms and legs.",
+      "Then she puts on her swim cap and her goggles.",
+      "She looks like a small frog, and I try not to laugh.",
+      "The teacher, Coach Sara, comes and says hello.",
+      "\"Ready?\" she asks.",
+      "Nadia nods slowly."
+    ],
+    [
+      "We don't go to the deep end.",
+      "We walk to the shallow end and go down the ladder.",
+      "The water is up to Nadia's chest.",
+      "She holds my hand tight.",
+      "\"It's cold!\" she says.",
+      "\"It's only cold for a minute,\" I say.",
+      "Then she smiles."
+    ],
+    [
+      "Coach Sara starts with games.",
+      "\"Put your face in the water and blow bubbles.\" Nadia laughs, and bubbles come out of the water.",
+      "Then she holds a float and learns to kick her legs.",
+      "Splash!",
+      "Water goes everywhere, even in my face.",
+      "I'm wet, and I don't care."
+    ],
+    [
+      "Next, she learns to float on her back.",
+      "The coach holds her head, and Nadia looks at the sky.",
+      "\"Breathe slowly,\" says the coach.",
+      "Slowly, the coach takes her hand away, and Nadia floats alone for three seconds.",
+      "\"I'm floating, Dad!\" she shouts."
+    ],
+    [
+      "After the lesson, we sit on a sunbed and eat fruit.",
+      "Nearby, bigger children jump from the diving board and go down the slide.",
+      "Nadia watches them with big eyes.",
+      "\"One day, I will do that,\" she says.",
+      "\"One day,\" I say, \"but first you learn to swim.\""
+    ],
+    [
+      "Before we leave, I see the pool worker.",
+      "He cleans the pool with a long net and checks the filter.",
+      "\"We add chlorine every morning,\" he says.",
+      "\"It keeps the water clean.\" I thank him.",
+      "At night, he puts a cover on the pool so no child can fall in."
+    ],
+    [
+      "On the way home, Nadia is tired and happy.",
+      "She says, \"I love swimming.\" I carry her bag, and she holds a towel on her head.",
+      "I think about the lesson.",
+      "The first step is the hardest, and my daughter takes it bravely."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "put sunscreen on",
+      "meaning": "to put cream on your skin to protect it from the sun",
+      "ex": "First, we put sunscreen on Nadia's face."
+    },
+    {
+      "phrase": "goggles",
+      "meaning": "glasses to protect your eyes in the water",
+      "ex": "She puts on her swim cap and her goggles."
+    },
+    {
+      "phrase": "the shallow end",
+      "meaning": "the part of the pool that is not deep",
+      "ex": "We walk to the shallow end."
+    },
+    {
+      "phrase": "blow bubbles",
+      "meaning": "to send air out in the water",
+      "ex": "Put your face in the water and blow bubbles."
+    },
+    {
+      "phrase": "kick her legs",
+      "meaning": "to move her legs fast in the water",
+      "ex": "She learns to kick her legs."
+    },
+    {
+      "phrase": "float on her back",
+      "meaning": "to lie on the water and not sink",
+      "ex": "Next, she learns to float on her back."
+    },
+    {
+      "phrase": "diving board",
+      "meaning": "a long board at the pool to jump from",
+      "ex": "Children jump from the diving board."
+    },
+    {
+      "phrase": "lifeguard",
+      "meaning": "a person who watches the pool and keeps people safe",
+      "ex": "A lifeguard sits on a high chair."
+    }
+  ],
+  "choice": [
+    {
+      "q": "How old is Nadia?",
+      "options": [
+        "six",
+        "ten",
+        "three"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where does the lesson start?",
+      "options": [
+        "in the shallow end",
+        "in the deep end",
+        "on the slide"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does Nadia do with the float?",
+      "options": [
+        "She holds it and kicks her legs.",
+        "She eats it.",
+        "She throws it."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does the pool worker add every morning?",
+      "options": [
+        "chlorine",
+        "sugar",
+        "soap"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does he put on the pool at night?",
+      "options": [
+        "a cover",
+        "a net",
+        "a umbrella"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why is Nadia afraid?",
+      "a": "It is her first lesson, and the water is cold."
+    },
+    {
+      "q": "What do we put on before the lesson?",
+      "a": "We put sunscreen on, and she wears a swim cap and goggles."
+    },
+    {
+      "q": "What does she shout after floating?",
+      "a": "She shouts, \"I'm floating, Dad!\""
+    },
+    {
+      "q": "Why is the cover important?",
+      "a": "So that no child can fall into the pool at night."
+    },
+    {
+      "q": "Can you swim? Tell me about your first time in the water.",
+      "a": "Yes, I can swim a little. I learned when I was ten at a pool with my cousin."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about a swimming lesson. Use these phrases: put sunscreen on, goggles, blow bubbles, float on her back.",
+    "use": [
+      "put sunscreen on",
+      "goggles",
+      "blow bubbles",
+      "float on her back"
+    ],
+    "example": "First, we put sunscreen on. She wears goggles. She learns to blow bubbles and float on her back."
+  },
+  "notice": {
+    "title": "is / are + verb-ing",
+    "rule": "Use am, is or are + verb-ing for something that is happening now.",
+    "pairs": [
+      [
+        "now",
+        "The sun {is shining}."
+      ],
+      [
+        "now",
+        "I{'m floating}."
+      ]
+    ],
+    "fromStory": [
+      "The sun {is shining}, and the water looks cool.",
+      "\"{I'm floating}, Dad!\" she shouts."
+    ]
+  }
+}
