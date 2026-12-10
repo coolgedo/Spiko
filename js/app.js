@@ -297,7 +297,10 @@ function linesOf(story) {
 }
 function lookupKeyWord(story, word) {
   const r = lookupWord(word);
-  return r && { ...r, key: ((story && story.words) || []).includes(r.base) };
+  // A story can give a word the meaning it has in that story (story.senses), e.g. "call" = shout, not phone
+  const sense = r && story && story.senses && story.senses[r.base];
+  const o = sense ? { meaning: sense.def, ex: sense.ex, emoji: sense.emoji } : {};
+  return r && { ...r, ...o, key: ((story && story.words) || []).includes(r.base) };
 }
 
 /* =====================================================================

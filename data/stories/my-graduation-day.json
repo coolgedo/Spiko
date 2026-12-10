@@ -3,6 +3,7 @@
   "type": "loop",
   "number": 1,
   "title": "My Graduation Day",
+  "senses": {"call": {"def": "to say someone's name loudly so they hear you and come", "ex": "Mom calls Adam for dinner.", "emoji": "🗣️"}},
   "cover": "🎓",
   "paragraphs": [
     [
