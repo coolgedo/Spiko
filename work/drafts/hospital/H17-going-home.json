@@ -1,0 +1,216 @@
+{
+  "id": "hospital-going-home",
+  "type": "loop",
+  "number": 17,
+  "title": "Going Home",
+  "cover": "🏠",
+  "audio": null,
+  "paragraphs": [
+    [
+      "It's Sunday morning, and the doctor comes with a big smile.",
+      "\"Good news,\" he says.",
+      "\"You can go home today.\" After five days in this hospital bed, these are the most beautiful words in the world.",
+      "I sit up quickly, and my nurse laughs.",
+      "\"Slowly, slowly,\" she says."
+    ],
+    [
+      "The doctor sits next to my bed and explains everything.",
+      "\"You are better, but you need rest.",
+      "Don't lift anything heavy for two weeks.",
+      "Eat light food, drink a lot of water and take the medicine on time.",
+      "I'm giving you a prescription and a medical report.\" He hands me the papers.",
+      "\"Keep them.",
+      "You may need them.\""
+    ],
+    [
+      "He continues, \"I also give you a sick leave for ten days.",
+      "Your office can call us if they need anything.\" Then he says, \"And we make a follow-up appointment for next Sunday.",
+      "We check how you are doing.\" The nurse writes the date on a small card and gives it to me."
+    ],
+    [
+      "\"Call us if you have a fever, strong pain or bleeding,\" the nurse adds.",
+      "\"Here is the number of the emergency department.",
+      "Day or night.\" I put the card in my wallet.",
+      "I hope I never need it."
+    ],
+    [
+      "My wife arrives with a bag of clean clothes.",
+      "I change out of my hospital pajamas.",
+      "I feel like a new man!",
+      "The nurse helps me with the paperwork.",
+      "\"Before you leave, you need to go to the cashier and the pharmacy,\" she says.",
+      "\"The cashier is on the ground floor.\""
+    ],
+    [
+      "At the cashier's desk, there is a short line.",
+      "The employee takes my insurance card and checks the computer.",
+      "\"Your insurance covers everything except a small part,\" she says.",
+      "\"Here is the invoice.",
+      "Please check it.\" I pay the small amount, and she stamps my papers.",
+      "\"You are discharged.",
+      "Have a nice day.\""
+    ],
+    [
+      "At the pharmacy, we give the prescription to the pharmacist.",
+      "In five minutes, I have my medicine in a bag.",
+      "We say goodbye to the nurses at the front desk.",
+      "\"Thank you for everything,\" I say.",
+      "\"Take care of yourself,\" they say.",
+      "\"And don't come back soon!\" We all laugh."
+    ],
+    [
+      "Outside, the air is fresh, and the sun is warm.",
+      "I walk slowly to the car with my wife next to me.",
+      "I take a deep breath.",
+      "The street, the trees, the traffic: everything looks beautiful.",
+      "I sit in the car, and she drives home carefully, around every hole in the road."
+    ],
+    [
+      "At home, my children run to the door.",
+      "\"Dad!\" They hug me gently.",
+      "My own bed, my own pillow, my own cup of tea.",
+      "That night, I sleep like a baby.",
+      "Tomorrow, I start my recovery.",
+      "Step by step, I'm going to be myself again."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "you can go home",
+      "meaning": "you are allowed to leave the hospital",
+      "ex": "The doctor says, \"You can go home today.\""
+    },
+    {
+      "phrase": "a medical report",
+      "meaning": "a paper that tells about your health",
+      "ex": "He gives me a medical report."
+    },
+    {
+      "phrase": "a sick leave",
+      "meaning": "days off work because you are sick",
+      "ex": "I get a sick leave for ten days."
+    },
+    {
+      "phrase": "a follow-up appointment",
+      "meaning": "a visit to the doctor after treatment",
+      "ex": "I have a follow-up appointment next Sunday."
+    },
+    {
+      "phrase": "on time",
+      "meaning": "at the right time, not late",
+      "ex": "Take the medicine on time."
+    },
+    {
+      "phrase": "the cashier",
+      "meaning": "the person or place where you pay",
+      "ex": "Go to the cashier on the ground floor."
+    },
+    {
+      "phrase": "you are discharged",
+      "meaning": "you can leave the hospital",
+      "ex": "The employee says, \"You are discharged.\""
+    },
+    {
+      "phrase": "step by step",
+      "meaning": "slowly, one part after another",
+      "ex": "Step by step, I get better."
+    }
+  ],
+  "choice": [
+    {
+      "q": "What day is it when the doctor gives me good news?",
+      "options": [
+        "Sunday",
+        "Wednesday",
+        "Friday"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How long is my sick leave?",
+      "options": [
+        "ten days",
+        "one day",
+        "one year"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where is the cashier?",
+      "options": [
+        "on the ground floor",
+        "on the roof",
+        "in the garden"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do I put in my wallet?",
+      "options": [
+        "the emergency number card",
+        "a ticket",
+        "a flower"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who runs to the door at home?",
+      "options": [
+        "my children",
+        "my friends",
+        "my doctor"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "What does the doctor say in the morning?",
+      "a": "He says I can go home today."
+    },
+    {
+      "q": "What papers does the doctor give me?",
+      "a": "He gives me a prescription and a medical report."
+    },
+    {
+      "q": "What does the nurse say about the emergency number?",
+      "a": "She says to call if I have a fever, strong pain or bleeding."
+    },
+    {
+      "q": "What do I do at the cashier?",
+      "a": "I check the invoice and pay a small amount."
+    },
+    {
+      "q": "What do you do first when you get home after a long trip?",
+      "a": "I take a shower, drink a cup of tea and rest. Then I call my family."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about leaving the hospital. Use these phrases: you can go home, a follow-up appointment, take the medicine on time, step by step.",
+    "use": [
+      "you can go home",
+      "a follow-up appointment",
+      "take the medicine",
+      "step by step"
+    ],
+    "example": "The doctor says, \"You can go home.\" I have a follow-up appointment next week. I take the medicine on time, and step by step, I get better."
+  },
+  "notice": {
+    "title": "for + time",
+    "rule": "Use for + a period of time to say how long.",
+    "pairs": [
+      [
+        "two weeks",
+        "{for} two weeks"
+      ],
+      [
+        "ten days",
+        "{for} ten days"
+      ]
+    ],
+    "fromStory": [
+      "Don't lift anything heavy {for} two weeks.",
+      "A sick leave {for} ten days."
+    ]
+  }
+}

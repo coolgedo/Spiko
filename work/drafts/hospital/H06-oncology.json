@@ -1,0 +1,224 @@
+{
+  "id": "hospital-oncology",
+  "type": "loop",
+  "number": 6,
+  "title": "Be Strong",
+  "cover": "🎗️",
+  "audio": null,
+  "paragraphs": [
+    [
+      "Today my best friend Mona has an important appointment.",
+      "She gets the results of her tests, and she is afraid.",
+      "She asks me to come with her.",
+      "\"Of course,\" I say.",
+      "\"I'm not going to leave you alone.\" She smiles, but her hands are cold."
+    ],
+    [
+      "The oncology clinic is on the fifth floor.",
+      "It's quiet and clean.",
+      "The walls are soft green.",
+      "There are books on the table and a small plant near the window.",
+      "A volunteer gives us tea.",
+      "Mona holds the cup with both hands.",
+      "We don't talk much.",
+      "Sometimes silence is the best friend."
+    ],
+    [
+      "A nurse calls her name.",
+      "\"You can bring one person,\" she says.",
+      "Mona looks at me.",
+      "I stand up.",
+      "We walk together into the doctor's room.",
+      "The doctor stands, shakes our hands and asks us to sit.",
+      "He is calm and kind.",
+      "He looks at Mona, not at the papers."
+    ],
+    [
+      "\"Mona,\" he says, \"your results are here, and I'm going to explain everything slowly.",
+      "If you want me to stop, tell me.",
+      "If you have a question, ask me.\" Mona nods.",
+      "I take her hand under the table."
+    ],
+    [
+      "He tells her the news in simple words.",
+      "She has a small tumor, and it needs treatment.",
+      "He says the word cancer, and the room feels very quiet.",
+      "Mona looks down.",
+      "I feel tears in my eyes, but I don't cry.",
+      "I am here to be strong for her."
+    ],
+    [
+      "Then the doctor says something important.",
+      "\"We find it at an early stage.",
+      "That's good news.",
+      "There is a clear plan.\" He draws it on a paper: first more tests, then treatment, then regular checkups.",
+      "\"We go one step at a time,\" he says.",
+      "\"And you are not alone.\""
+    ],
+    [
+      "Mona asks her questions.",
+      "Will I lose my hair?",
+      "Can I work?",
+      "Is it painful?",
+      "The doctor answers each one honestly.",
+      "Some answers are hard, and some are hopeful.",
+      "At the end, he gives her a phone number.",
+      "\"Call me any time you have a question.",
+      "Any time.\""
+    ],
+    [
+      "Outside, in the corridor, Mona finally cries.",
+      "I hug her.",
+      "We stand there for a long time.",
+      "Then she wipes her eyes and says, \"I'm scared, but I feel better.",
+      "Now I know what's happening.\" \"Now we know,\" I say.",
+      "\"We.\""
+    ],
+    [
+      "We go to the cafe downstairs.",
+      "She eats a little cake, and we laugh about something silly.",
+      "Life is still here.",
+      "When I drive her home, she says, \"Thank you for being by my side.\" \"Always,\" I say.",
+      "Tomorrow is a new day, and we have hope."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "get the results",
+      "meaning": "to receive the answers of your tests",
+      "ex": "Mona gets the results today."
+    },
+    {
+      "phrase": "be strong",
+      "meaning": "to stay brave when things are hard",
+      "ex": "I am here to be strong for her."
+    },
+    {
+      "phrase": "have a question",
+      "meaning": "to want to ask something",
+      "ex": "If you have a question, ask me."
+    },
+    {
+      "phrase": "an early stage",
+      "meaning": "a first part of an illness",
+      "ex": "We find it at an early stage."
+    },
+    {
+      "phrase": "good news",
+      "meaning": "happy information",
+      "ex": "That's good news."
+    },
+    {
+      "phrase": "a clear plan",
+      "meaning": "a plan that is easy to understand",
+      "ex": "There is a clear plan."
+    },
+    {
+      "phrase": "one step at a time",
+      "meaning": "slowly, with one small part after another",
+      "ex": "We go one step at a time."
+    },
+    {
+      "phrase": "by my side",
+      "meaning": "next to me, to help me",
+      "ex": "Thank you for being by my side."
+    }
+  ],
+  "choice": [
+    {
+      "q": "Who is Mona?",
+      "options": [
+        "my sister",
+        "my best friend",
+        "my teacher"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does the volunteer give us?",
+      "options": [
+        "water",
+        "coffee",
+        "tea"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What does the doctor do before he speaks?",
+      "options": [
+        "He looks at Mona, not at the papers.",
+        "He leaves the room.",
+        "He answers the phone."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "At what stage do they find it?",
+      "options": [
+        "an early stage",
+        "a late stage",
+        "a very old stage"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does the doctor give Mona at the end?",
+      "options": [
+        "a book",
+        "a phone number",
+        "a flower"
+      ],
+      "answer": 1
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why do I go with Mona to the clinic?",
+      "a": "Because she is afraid, and I want to be by her side."
+    },
+    {
+      "q": "What does the waiting room look like?",
+      "a": "It is quiet and clean, with soft green walls, books and a small plant."
+    },
+    {
+      "q": "What does the doctor say first?",
+      "a": "He says he is going to explain everything slowly."
+    },
+    {
+      "q": "What is the doctor's plan?",
+      "a": "First more tests, then treatment, then regular checkups."
+    },
+    {
+      "q": "How do you support a friend who is afraid?",
+      "a": "I listen to my friend and I stay with them. I don't say a lot. I just hold their hand."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "A friend is afraid. Tell your friend what you say. Use these phrases: by your side, one step at a time, be strong, have hope.",
+    "use": [
+      "by your side",
+      "one step at a time",
+      "be strong",
+      "have hope"
+    ],
+    "example": "I'm by your side. We go one step at a time. You are strong, and you can be strong again tomorrow. Let's have hope."
+  },
+  "notice": {
+    "title": "going to + verb",
+    "rule": "Use going to + verb for a plan or something that happens soon.",
+    "pairs": [
+      [
+        "I help you.",
+        "I'm {going to} help you."
+      ],
+      [
+        "She explains.",
+        "She is {going to} explain."
+      ]
+    ],
+    "fromStory": [
+      "I'm not {going to} leave you alone.",
+      "I'm {going to} explain everything slowly."
+    ]
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "id": "hospital-icu",
+  "type": "loop",
+  "number": 11,
+  "title": "Visiting Hours",
+  "cover": "💙",
+  "audio": null,
+  "paragraphs": [
+    [
+      "It's four in the afternoon, and I'm standing in front of the big door of the intensive care unit, the ICU.",
+      "Behind it, my husband is in bed number six.",
+      "A bad accident brings him here, and he is still asleep.",
+      "Today, for the first time, the doctors say I can see him."
+    ],
+    [
+      "A nurse meets me at the door.",
+      "\"Welcome.",
+      "Before you go in, we have a few rules,\" she says kindly.",
+      "\"Please wash your hands.",
+      "Put on a mask and these gloves.",
+      "Don't touch the machines.",
+      "You can stay for fifteen minutes.",
+      "Only two people can visit at the same time.\" I do everything.",
+      "My hands shake a little."
+    ],
+    [
+      "The room is quiet, but not silent.",
+      "Machines beep slowly all around.",
+      "Soft lights glow on the screens: green numbers and moving lines.",
+      "There are tubes and wires and a small pump with a drip.",
+      "It is scary at first.",
+      "I take a deep breath and walk to his bed."
+    ],
+    [
+      "My husband looks very different.",
+      "His face is calm, and his eyes are closed.",
+      "A tube helps him breathe, and a monitor shows his heart.",
+      "I stand there for a moment, and I can't move.",
+      "The nurse comes next to me.",
+      "\"His condition is stable,\" she says.",
+      "\"That means he isn't getting worse.",
+      "The doctors watch him all the time.\""
+    ],
+    [
+      "\"Can he hear me?\" I ask.",
+      "\"Maybe,\" she says.",
+      "\"Many people say yes.",
+      "Talk to him.",
+      "Tell him about home.\" I sit on the chair, and I take his hand.",
+      "It's warm.",
+      "\"It's me,\" I whisper.",
+      "\"The children are fine.",
+      "Your mother cooks for everybody.",
+      "The house is waiting for you.\""
+    ],
+    [
+      "I talk for ten minutes about little things: the weather, the neighbor's cat, the match he doesn't want to miss.",
+      "Suddenly the number on the screen changes, and his fingers move a little in my hand.",
+      "I look at the nurse.",
+      "She smiles.",
+      "\"That's a good sign,\" she says."
+    ],
+    [
+      "When the fifteen minutes are over, I don't want to leave.",
+      "The nurse understands.",
+      "\"Go and rest,\" she says.",
+      "\"Eat something.",
+      "We call you if there is any change.\" She also tells me the doctor's schedule: every day at noon, he explains the condition to the family."
+    ],
+    [
+      "In the waiting area, other families are sitting quietly.",
+      "A man shares his sandwich with me.",
+      "We don't know each other, but we know each other's fear.",
+      "A woman says, \"Be strong.",
+      "Take care of yourself too.\" I nod.",
+      "In this place, strangers become family."
+    ],
+    [
+      "The next day, the doctor says, \"His condition is slowly improving.",
+      "We hope to wake him up soon.\" I walk out into the sunshine, and I cry, but this time from relief.",
+      "I don't lose hope."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "wash your hands",
+      "meaning": "to clean your hands with water and soap",
+      "ex": "Please wash your hands before you go in."
+    },
+    {
+      "phrase": "put on a mask",
+      "meaning": "to wear a cover over your nose and mouth",
+      "ex": "I put on a mask and gloves."
+    },
+    {
+      "phrase": "machines beep",
+      "meaning": "machines make short, high sounds",
+      "ex": "Machines beep slowly all around."
+    },
+    {
+      "phrase": "his condition is stable",
+      "meaning": "he is not getting better or worse",
+      "ex": "The nurse says his condition is stable."
+    },
+    {
+      "phrase": "talk to him",
+      "meaning": "to speak to him",
+      "ex": "Talk to him. Tell him about home."
+    },
+    {
+      "phrase": "a good sign",
+      "meaning": "something that shows things are going well",
+      "ex": "His fingers move. That's a good sign."
+    },
+    {
+      "phrase": "slowly improving",
+      "meaning": "getting better little by little",
+      "ex": "His condition is slowly improving."
+    },
+    {
+      "phrase": "lose hope",
+      "meaning": "to stop believing that things will be good",
+      "ex": "I don't lose hope."
+    }
+  ],
+  "choice": [
+    {
+      "q": "What number is my husband's bed?",
+      "options": [
+        "four",
+        "six",
+        "ten"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "How long can I stay?",
+      "options": [
+        "fifteen minutes",
+        "two hours",
+        "one minute"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What must I wear in the room?",
+      "options": [
+        "a coat and a hat",
+        "a mask and gloves",
+        "nothing special"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does \"stable\" mean here?",
+      "options": [
+        "He is getting worse.",
+        "He is going home today.",
+        "He isn't getting worse."
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What moves in my hand?",
+      "options": [
+        "his fingers",
+        "his head",
+        "his leg"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Where am I at the start?",
+      "a": "I am in front of the big door of the intensive care unit."
+    },
+    {
+      "q": "What are the rules in the ICU?",
+      "a": "Wash my hands, wear a mask and gloves, don't touch the machines, and stay fifteen minutes."
+    },
+    {
+      "q": "What does the nurse tell me to do?",
+      "a": "She tells me to talk to him and tell him about home."
+    },
+    {
+      "q": "Why do I cry in the sunshine at the end?",
+      "a": "I cry from relief, because his condition is slowly improving."
+    },
+    {
+      "q": "What gives you hope on a hard day?",
+      "a": "My family gives me hope. We help each other, and we talk about good days."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "A friend is in the hospital. Tell your friend what you say. Use these phrases: talk to him, a good sign, don't lose hope, slowly improving.",
+    "use": [
+      "talk to him",
+      "a good sign",
+      "don't lose hope",
+      "slowly improving"
+    ],
+    "example": "I talk to him every day. The doctor says it's a good sign. He is slowly improving, so I don't lose hope."
+  },
+  "notice": {
+    "title": "Don't + verb",
+    "rule": "Use don't + verb to say something is not allowed.",
+    "pairs": [
+      [
+        "Touch the machines.",
+        "{Don't} touch the machines."
+      ],
+      [
+        "Make noise.",
+        "{Don't} make noise."
+      ]
+    ],
+    "fromStory": [
+      "{Don't} touch the machines.",
+      "I {don't} want to leave.",
+      "I {don't} lose hope."
+    ]
+  }
+}

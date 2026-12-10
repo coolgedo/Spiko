@@ -1,0 +1,218 @@
+{
+  "id": "hospital-bones-clinic",
+  "type": "loop",
+  "number": 7,
+  "title": "My Broken Ankle",
+  "cover": "🦴",
+  "audio": null,
+  "paragraphs": [
+    [
+      "On Friday evening, I'm playing football with my friends.",
+      "I run fast, I jump, and then I fall.",
+      "My foot turns the wrong way.",
+      "I hear a small crack, and a terrible pain goes up my leg.",
+      "\"Ahhh!\" I shout.",
+      "The game stops.",
+      "My friends run to me."
+    ],
+    [
+      "My ankle is already red and swollen.",
+      "I can't stand.",
+      "Two friends help me to the car, and they drive me to the hospital.",
+      "On the way I keep saying, \"It's nothing, it's nothing.\" But I know it isn't."
+    ],
+    [
+      "At the emergency desk, a nurse gives me a wheelchair.",
+      "She checks my ankle gently.",
+      "\"Does this hurt?\" \"Yes!\" \"And this?\" \"Ouch!",
+      "Yes!\" She puts ice on my ankle and a pillow under my foot.",
+      "\"The doctor will see you now,\" she says, \"and then you need an X-ray.\""
+    ],
+    [
+      "The doctor asks how it happens.",
+      "I tell him the story, and he says, \"Football again!\" He moves my foot a little, very carefully.",
+      "Then I go to the X-ray room.",
+      "A technician puts my foot on a cold table.",
+      "\"Don't move,\" she says.",
+      "Click!",
+      "Two pictures, then a third one from another side."
+    ],
+    [
+      "Back in the doctor's room, the pictures are on the screen.",
+      "He shows me a thin white line.",
+      "\"This is a small fracture,\" he says.",
+      "\"It isn't a bad break.",
+      "The bone is still in the right place.",
+      "You don't need an operation.\" I am relieved, but then he says, \"You can't play for six weeks.\" Six weeks!"
+    ],
+    [
+      "A nurse makes a cast for my leg.",
+      "First, a soft layer.",
+      "Then a wet bandage that gets hard in a few minutes.",
+      "The cast is white, and she says, \"Your friends can sign it.\" She also gives me crutches.",
+      "\"Keep your foot up and rest.",
+      "No weight on it.\" She shows me how to walk with crutches: crutches first, then the good foot."
+    ],
+    [
+      "At first, I'm terrible.",
+      "I almost fall in the corridor.",
+      "The nurse laughs kindly.",
+      "\"Everybody does,\" she says.",
+      "\"After one day, you will be an expert.\" She is right.",
+      "By the evening, I can walk to the door without help."
+    ],
+    [
+      "Two weeks later, I return to the clinic.",
+      "The doctor takes an X-ray again, and I see the line is smaller.",
+      "\"You are healing well,\" he says.",
+      "In a month, the cast comes off, and then I start physiotherapy to make my leg strong again.",
+      "The exercises are boring, but I do them every day."
+    ],
+    [
+      "Six weeks pass slowly.",
+      "My friends write funny messages on my cast.",
+      "One draws a football and writes: \"Come back soon, goalkeeper!\" I smile.",
+      "I will be back on the field, and I will warm up first."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "a terrible pain",
+      "meaning": "a very strong pain",
+      "ex": "I feel a terrible pain in my leg."
+    },
+    {
+      "phrase": "red and swollen",
+      "meaning": "red and bigger than normal",
+      "ex": "My ankle is red and swollen."
+    },
+    {
+      "phrase": "take an X-ray",
+      "meaning": "to take a picture of the bones",
+      "ex": "The doctor takes a new X-ray."
+    },
+    {
+      "phrase": "a small fracture",
+      "meaning": "a small break in a bone",
+      "ex": "This is a small fracture."
+    },
+    {
+      "phrase": "make a cast",
+      "meaning": "to make a hard cover to keep a bone still",
+      "ex": "The nurse makes a cast for my leg."
+    },
+    {
+      "phrase": "walk with crutches",
+      "meaning": "to use two sticks to help you walk",
+      "ex": "I walk with crutches for six weeks."
+    },
+    {
+      "phrase": "keep your foot up",
+      "meaning": "to put your foot higher than your body",
+      "ex": "Keep your foot up and rest."
+    },
+    {
+      "phrase": "heal well",
+      "meaning": "to get better slowly and in a good way",
+      "ex": "You are healing well."
+    }
+  ],
+  "choice": [
+    {
+      "q": "What sport am I playing?",
+      "options": [
+        "football",
+        "tennis",
+        "basketball"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do I hear when I fall?",
+      "options": [
+        "a loud bell",
+        "a small crack",
+        "a car horn"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does the X-ray show?",
+      "options": [
+        "a small fracture",
+        "nothing",
+        "a big operation"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does the nurse give me to walk?",
+      "options": [
+        "a bike",
+        "a chair",
+        "crutches"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How long can't I play?",
+      "options": [
+        "one week",
+        "six weeks",
+        "six months"
+      ],
+      "answer": 1
+    }
+  ],
+  "questions": [
+    {
+      "q": "What happens when I run and jump?",
+      "a": "I fall, and my foot turns the wrong way."
+    },
+    {
+      "q": "What does the nurse put on my ankle?",
+      "a": "She puts ice on it and a pillow under my foot."
+    },
+    {
+      "q": "What does the doctor say about the bone?",
+      "a": "He says it is a small fracture, and I don't need an operation."
+    },
+    {
+      "q": "What do my friends do with the cast?",
+      "a": "They write funny messages on it."
+    },
+    {
+      "q": "Tell me about a time you were hurt.",
+      "a": "Once I fell from my bike. My knee was red and it hurt for a week. My mother put a bandage on it."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "You hurt your ankle. Tell the doctor what happens. Use these phrases: a terrible pain, red and swollen, take an X-ray, crutches.",
+    "use": [
+      "a terrible pain",
+      "red and swollen",
+      "take an X-ray",
+      "crutches"
+    ],
+    "example": "I fall, and I feel a terrible pain. My ankle is red and swollen. Please take an X-ray. I can't walk without crutches."
+  },
+  "notice": {
+    "title": "will + verb",
+    "rule": "Use will + verb for the future. The verb does not change.",
+    "pairs": [
+      [
+        "I walk.",
+        "I {will} walk."
+      ],
+      [
+        "You are an expert.",
+        "You {will} be an expert."
+      ]
+    ],
+    "fromStory": [
+      "After one day, you {will} be an expert.",
+      "I {will} be back on the field.",
+      "I {will} warm up first."
+    ]
+  }
+}

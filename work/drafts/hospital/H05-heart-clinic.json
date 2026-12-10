@@ -1,0 +1,228 @@
+{
+  "id": "hospital-heart-clinic",
+  "type": "loop",
+  "number": 5,
+  "title": "Dad's Heart",
+  "cover": "❤️",
+  "audio": null,
+  "paragraphs": [
+    [
+      "My father is sixty years old, and he is a strong man.",
+      "He works hard and he never complains.",
+      "But today he stops on the stairs and says, \"I need a minute.\" His face is pale, and he holds his chest.",
+      "I'm scared.",
+      "\"Dad, we need to see a heart doctor,\" I say.",
+      "\"It's just tiredness,\" he says.",
+      "\"No, Dad.",
+      "We're going.\""
+    ],
+    [
+      "At the heart clinic, the waiting room is calm.",
+      "Many people here are older, and many have a son or a daughter with them.",
+      "I hold Dad's file.",
+      "He looks at his shoes.",
+      "\"I'm fine,\" he says again.",
+      "I smile and say nothing."
+    ],
+    [
+      "The cardiologist is a kind man with a gray beard.",
+      "He shakes Dad's hand.",
+      "\"Tell me what happens,\" he says.",
+      "Dad answers slowly.",
+      "When he climbs the stairs, he feels chest pain and he can't breathe well.",
+      "Sometimes he also feels dizzy.",
+      "The doctor listens and writes notes."
+    ],
+    [
+      "Then come the questions.",
+      "Do you smoke?",
+      "\"No,\" says Dad, \"I stopped ten years ago.\" Do you exercise?",
+      "\"I walk to the shop.\" What do you eat?",
+      "Dad looks at me.",
+      "\"A lot of rice and salt,\" I say.",
+      "\"And he loves sweets.\" Dad laughs for the first time today."
+    ],
+    [
+      "The nurse measures his blood pressure.",
+      "The numbers are high.",
+      "Then she puts small stickers on his chest, arms and legs.",
+      "Wires go to a machine.",
+      "It's a heart test, an ECG.",
+      "Dad lies still for five minutes.",
+      "The screen draws a line with small mountains.",
+      "The doctor watches the line carefully."
+    ],
+    [
+      "I hold my breath.",
+      "Dad looks at the ceiling.",
+      "After a while, the nurse says, \"All done.\" We sit in front of the doctor's desk again.",
+      "\"Your heart is working,\" he says, \"but it is tired.",
+      "Your blood pressure is too high, and that makes your heart work too hard.\" He explains with a drawing: a heart, some tubes and a little arrow."
+    ],
+    [
+      "\"Is it serious?\" I ask.",
+      "\"It's serious enough to take care of, but we find it early,\" he says.",
+      "\"You need three things.",
+      "First, you need to take your medicine every day.",
+      "Second, eat less salt and less sugar.",
+      "Third, walk thirty minutes every day.",
+      "Not fast.",
+      "Slowly.",
+      "And come back for regular checkups.\" Dad nods like a good student."
+    ],
+    [
+      "On the way out, Dad is quiet.",
+      "Then he says, \"Thank you for bringing me.\" I take his arm.",
+      "\"Of course, Dad.\" At the pharmacy, we buy his medicine.",
+      "At home, I make a plan and put it on the fridge: pills in the morning, a walk after dinner, and no extra salt."
+    ],
+    [
+      "That evening, we walk around the block together.",
+      "We go slowly.",
+      "He tells me stories about his childhood.",
+      "I listen, and I don't look at my watch.",
+      "My father's heart is tired, but it's still strong.",
+      "And I'm going to stay by his side."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "chest pain",
+      "meaning": "a pain in the front of your body, near the heart",
+      "ex": "He has chest pain on the stairs."
+    },
+    {
+      "phrase": "can't breathe well",
+      "meaning": "to have trouble taking in air",
+      "ex": "I can't breathe well when I run."
+    },
+    {
+      "phrase": "blood pressure",
+      "meaning": "the force of blood in your body",
+      "ex": "The nurse measures my blood pressure."
+    },
+    {
+      "phrase": "heart test",
+      "meaning": "a test that checks how your heart works",
+      "ex": "The heart test takes five minutes."
+    },
+    {
+      "phrase": "eat less salt",
+      "meaning": "to put a smaller amount of salt in your food",
+      "ex": "The doctor says, eat less salt."
+    },
+    {
+      "phrase": "take your medicine",
+      "meaning": "to swallow the medicine the doctor gives you",
+      "ex": "Take your medicine every day."
+    },
+    {
+      "phrase": "regular checkups",
+      "meaning": "visits to the doctor again and again",
+      "ex": "He needs regular checkups."
+    },
+    {
+      "phrase": "by his side",
+      "meaning": "next to him, to help him",
+      "ex": "I stay by his side."
+    }
+  ],
+  "choice": [
+    {
+      "q": "How old is my father?",
+      "options": [
+        "fifty",
+        "sixty",
+        "seventy"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does he hold on the stairs?",
+      "options": [
+        "his chest",
+        "his leg",
+        "his head"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does the nurse measure first?",
+      "options": [
+        "his weight",
+        "his height",
+        "his blood pressure"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What does the doctor say about Dad's heart?",
+      "options": [
+        "It is working, but it is tired.",
+        "It is very strong.",
+        "It is broken."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What must Dad do every day?",
+      "options": [
+        "run a long race",
+        "walk thirty minutes",
+        "sleep ten hours"
+      ],
+      "answer": 1
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why do I take my father to the heart clinic?",
+      "a": "Because he has pain in his chest and he can't breathe well on the stairs."
+    },
+    {
+      "q": "What does the doctor ask about?",
+      "a": "He asks about smoking, exercise and food."
+    },
+    {
+      "q": "What does the heart test do?",
+      "a": "It draws a line of Dad's heartbeat on a screen."
+    },
+    {
+      "q": "What are the three things Dad needs?",
+      "a": "He needs to take his medicine, eat less salt and sugar, and walk every day."
+    },
+    {
+      "q": "What do you do to keep your heart healthy?",
+      "a": "I walk every day and I try to eat less sugar. I also try to sleep eight hours."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me how you take care of your health. Use these phrases: blood pressure, eat less salt, regular checkups, every day.",
+    "use": [
+      "blood pressure",
+      "eat less salt",
+      "regular checkups",
+      "every day"
+    ],
+    "example": "I want to be healthy. I check my blood pressure and I eat less salt. I walk every day, and I go for regular checkups."
+  },
+  "notice": {
+    "title": "Need to + verb",
+    "rule": "Use need to + verb for something important to do.",
+    "pairs": [
+      [
+        "We see a doctor.",
+        "We {need to} see a doctor."
+      ],
+      [
+        "You take your medicine.",
+        "You {need to} take your medicine."
+      ]
+    ],
+    "fromStory": [
+      "Dad, we {need to} see a heart doctor.",
+      "You {need} three things.",
+      "First, you {need to} take your medicine every day."
+    ]
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "id": "hospital-surgery",
+  "type": "loop",
+  "number": 13,
+  "title": "The Operation",
+  "cover": "🩺",
+  "audio": null,
+  "paragraphs": [
+    [
+      "Tomorrow morning I have an operation.",
+      "The doctor says it's a simple surgery to remove my appendix, and it isn't dangerous.",
+      "But tonight I can't stop thinking about it.",
+      "I check my bag again: slippers, a book, my phone charger.",
+      "My wife says, \"Everything is going to be fine.\" I want to believe her."
+    ],
+    [
+      "At seven in the morning, I arrive at the hospital on an empty stomach.",
+      "No food and no water since midnight.",
+      "At the admission desk, I sign the consent form.",
+      "It says the doctor explains the risks and I agree to the operation.",
+      "A nurse puts a plastic wristband on my arm with my name and my number."
+    ],
+    [
+      "In the pre-operation room, I change into a hospital gown.",
+      "It's thin and open at the back, and it's a little funny.",
+      "I lie on a bed, and a nurse puts a small needle in my hand for the drip.",
+      "The surgeon comes and shakes my hand.",
+      "\"Good morning.",
+      "How do you feel?\" \"A little nervous,\" I say.",
+      "\"That's normal,\" he smiles.",
+      "\"We do this operation every week.",
+      "You are in good hands.\""
+    ],
+    [
+      "Then the anesthesiologist comes.",
+      "She asks, \"Do you have any allergies?",
+      "When did you last eat?\" I answer.",
+      "She explains: \"I'm going to put you to sleep.",
+      "You will not feel any pain, and you will not remember anything.",
+      "I stay with you all the time.\" That makes me feel calmer."
+    ],
+    [
+      "Two nurses push my bed through a long corridor.",
+      "I look at the lights on the ceiling passing by: one, two, three, four.",
+      "We go through big double doors and into the operating room.",
+      "It's very bright and very cold.",
+      "There are many people in masks and caps.",
+      "I can only see their eyes."
+    ],
+    [
+      "\"Please put your arm here,\" says the anesthesiologist.",
+      "A mask goes over my nose.",
+      "\"Take a few deep breaths.",
+      "Now count backwards from ten.\" \"Ten, nine, eight, se...\" And everything goes black."
+    ],
+    [
+      "A voice, far away: \"Wake up slowly.",
+      "The operation is over.\" My eyes open a little.",
+      "I'm in the recovery room.",
+      "I feel heavy and sleepy, and my throat is dry.",
+      "There is a small pain in my stomach.",
+      "\"Water, please,\" I whisper.",
+      "The nurse gives me a few drops with a small sponge.",
+      "\"Not yet,\" she says.",
+      "\"Soon.\""
+    ],
+    [
+      "Later, the surgeon comes.",
+      "\"The operation went well,\" he says.",
+      "\"It was simple, and there are no complications.\" I sigh with relief.",
+      "\"You have a few stitches.",
+      "Keep the wound clean and dry.",
+      "Rest for two weeks, and don't lift anything heavy.\" My wife is here.",
+      "She holds my hand.",
+      "She smiles, and I see her eyes are red."
+    ],
+    [
+      "That night, I walk to the door of my room for the first time, slowly, with a nurse next to me.",
+      "It hurts a little, but it feels like a victory.",
+      "I look out of the window at the city lights.",
+      "I'm tired, and I'm happy.",
+      "It's over."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "sign the consent form",
+      "meaning": "to write your name to say yes to something",
+      "ex": "I sign the consent form before the operation."
+    },
+    {
+      "phrase": "on an empty stomach",
+      "meaning": "without eating anything",
+      "ex": "I arrive on an empty stomach."
+    },
+    {
+      "phrase": "put you to sleep",
+      "meaning": "to give you medicine so you sleep for the operation",
+      "ex": "The doctor puts me to sleep."
+    },
+    {
+      "phrase": "count backwards",
+      "meaning": "to say numbers from big to small",
+      "ex": "Count backwards from ten."
+    },
+    {
+      "phrase": "wake up slowly",
+      "meaning": "to open your eyes little by little",
+      "ex": "Wake up slowly. It's over."
+    },
+    {
+      "phrase": "the recovery room",
+      "meaning": "a room where you rest after an operation",
+      "ex": "I wake up in the recovery room."
+    },
+    {
+      "phrase": "the operation went well",
+      "meaning": "the operation was good",
+      "ex": "The surgeon says the operation went well."
+    },
+    {
+      "phrase": "a few stitches",
+      "meaning": "a small number of threads that close a cut",
+      "ex": "I have a few stitches."
+    }
+  ],
+  "choice": [
+    {
+      "q": "What is the operation for?",
+      "options": [
+        "my appendix",
+        "my knee",
+        "my eyes"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do I sign at the admission desk?",
+      "options": [
+        "a birthday card",
+        "a consent form",
+        "a taxi receipt"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does the anesthesiologist do?",
+      "options": [
+        "She puts me to sleep.",
+        "She cuts my stomach.",
+        "She cleans the room."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where do I wake up?",
+      "options": [
+        "in the recovery room",
+        "in a taxi",
+        "at home"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does the surgeon say after the operation?",
+      "options": [
+        "The operation went well.",
+        "You must stay a month.",
+        "Please come back tomorrow."
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why can't I eat or drink in the morning?",
+      "a": "Because I have an operation, and I must be on an empty stomach."
+    },
+    {
+      "q": "What do I wear in the pre-operation room?",
+      "a": "I wear a thin hospital gown."
+    },
+    {
+      "q": "What do I count in the operating room?",
+      "a": "I count backwards from ten."
+    },
+    {
+      "q": "What do the nurses give me when I ask for water?",
+      "a": "They give me a few drops with a small sponge."
+    },
+    {
+      "q": "How do you feel before something scary?",
+      "a": "I feel nervous, but I talk to my family. It helps me a lot."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about a hospital day. Use these phrases: on an empty stomach, sign the consent form, put you to sleep, the operation went well.",
+    "use": [
+      "on an empty stomach",
+      "sign the consent form",
+      "put you to sleep",
+      "the operation went well"
+    ],
+    "example": "I arrive on an empty stomach. I sign the consent form. The doctor puts me to sleep. Later, he says, \"The operation went well.\""
+  },
+  "notice": {
+    "title": "Time words",
+    "rule": "Use then, later and that night to tell what happens next.",
+    "pairs": [
+      [
+        "The doctor comes.",
+        "{Then} the doctor comes."
+      ],
+      [
+        "The surgeon comes.",
+        "{Later}, the surgeon comes."
+      ]
+    ],
+    "fromStory": [
+      "{Then} the anesthesiologist comes.",
+      "{Later}, the surgeon comes.",
+      "{That night}, I walk to the door of my room."
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "id": "hospital-dentist",
+  "type": "loop",
+  "number": 16,
+  "title": "A Bad Toothache",
+  "cover": "🦷",
+  "audio": null,
+  "paragraphs": [
+    [
+      "I love sweets.",
+      "Chocolate, cake, ice cream, everything!",
+      "But for three days, I have a terrible toothache.",
+      "When I drink something cold, it hurts.",
+      "When I eat something sweet, it hurts.",
+      "Last night I can't sleep at all.",
+      "My wife says, \"Go to the dentist, please.\" I say, \"I'm not afraid.",
+      "I just don't have time.\" She laughs."
+    ],
+    [
+      "In the morning, I call the dental clinic.",
+      "The receptionist says, \"We have a free time at eleven.",
+      "Can you come?\" \"Yes,\" I say quickly.",
+      "My tooth hurts so much that I forget my fear.",
+      "I go straight there."
+    ],
+    [
+      "The dentist's chair is big and comfortable, but I'm tense.",
+      "The dentist, a friendly man in a blue mask, says, \"Open wide, please.\" I open my mouth.",
+      "He looks inside with a small mirror and a light.",
+      "\"Hmm,\" he says.",
+      "\"Hmm\" is never a good word at the dentist."
+    ],
+    [
+      "\"You have a cavity in this tooth,\" he says.",
+      "\"It's big, and it's close to the nerve.",
+      "That's why it hurts.",
+      "I need to take an X-ray first.\" The nurse puts a small piece of plastic in my mouth, and click!",
+      "The picture shows a dark spot in my tooth.",
+      "\"Yes, here it is,\" the dentist says."
+    ],
+    [
+      "\"Don't worry,\" he says.",
+      "\"I fix it today.",
+      "First I numb the area.\" He puts a small needle in my gum.",
+      "It stings for a second, and then my mouth feels strange, like it isn't mine.",
+      "My lip is big and heavy.",
+      "I try to say \"thank you,\" and it comes out \"fank oo.\""
+    ],
+    [
+      "Now comes the drill.",
+      "It makes a high sound that I don't like.",
+      "But I feel nothing, only a little vibration.",
+      "The dentist cleans the cavity, and the nurse uses a small tube to take the water out of my mouth.",
+      "It takes about twenty minutes.",
+      "I look at the ceiling, where there is a picture of a beach, and I imagine I'm there."
+    ],
+    [
+      "Then the dentist fills the hole with a white material and shines a blue light on it to make it hard.",
+      "\"Close your mouth slowly.",
+      "Does it feel OK?\" \"Fine,\" I say, still talking funny.",
+      "He checks my bite and makes the tooth smooth.",
+      "\"All finished.\""
+    ],
+    [
+      "He gives me advice.",
+      "\"Don't eat anything for two hours.",
+      "Brush your teeth twice a day with a soft brush, and use dental floss every night.",
+      "And less sugar, please!\" I look at the floor.",
+      "\"Come back in six months for a checkup,\" he says.",
+      "\"Not in three days with a toothache.\""
+    ],
+    [
+      "I leave the clinic with half of my face asleep.",
+      "At home, I show my wife my new smile.",
+      "She says, \"Now, no more sweets?\" I think for one second, and I say, \"Maybe one small piece of chocolate.\" She gives me a look.",
+      "OK, OK.",
+      "I brush my teeth well, starting today."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "a terrible toothache",
+      "meaning": "a very strong pain in a tooth",
+      "ex": "I have a terrible toothache."
+    },
+    {
+      "phrase": "open wide",
+      "meaning": "to open your mouth a lot",
+      "ex": "Open wide, please."
+    },
+    {
+      "phrase": "a cavity",
+      "meaning": "a hole in a tooth",
+      "ex": "You have a cavity in this tooth."
+    },
+    {
+      "phrase": "take an X-ray",
+      "meaning": "to take a picture of the inside of your tooth or body",
+      "ex": "The dentist takes an X-ray."
+    },
+    {
+      "phrase": "numb the area",
+      "meaning": "to make a part of your body unable to feel pain",
+      "ex": "First I numb the area."
+    },
+    {
+      "phrase": "fill the hole",
+      "meaning": "to put material in the cavity",
+      "ex": "The dentist fills the hole with a white material."
+    },
+    {
+      "phrase": "brush your teeth",
+      "meaning": "to clean your teeth with a brush",
+      "ex": "Brush your teeth twice a day."
+    },
+    {
+      "phrase": "less sugar",
+      "meaning": "a smaller amount of sugar",
+      "ex": "And less sugar, please!"
+    }
+  ],
+  "choice": [
+    {
+      "q": "How long do I have the toothache?",
+      "options": [
+        "three days",
+        "three hours",
+        "three weeks"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does the dentist say first?",
+      "options": [
+        "Open wide, please.",
+        "Close the door.",
+        "Stand up."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What is the problem in my tooth?",
+      "options": [
+        "a cavity",
+        "a crack in the chair",
+        "a broken mirror"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does the dentist do before the drill?",
+      "options": [
+        "He numbs the area.",
+        "He takes my shoes.",
+        "He gives me a drink."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "When do I come back for a checkup?",
+      "options": [
+        "in six months",
+        "tomorrow",
+        "never"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why do I call the dental clinic?",
+      "a": "Because I have a terrible toothache and I can't sleep."
+    },
+    {
+      "q": "What does the dentist find?",
+      "a": "He finds a cavity in my tooth."
+    },
+    {
+      "q": "How do I feel after the injection?",
+      "a": "My mouth feels strange, and my lip is big and heavy."
+    },
+    {
+      "q": "What advice does the dentist give me?",
+      "a": "He says to brush my teeth twice a day, use floss and eat less sugar."
+    },
+    {
+      "q": "How often do you brush your teeth?",
+      "a": "I brush my teeth twice a day, in the morning and before bed."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about the dentist. Use these phrases: a terrible toothache, open wide, a cavity, less sugar.",
+    "use": [
+      "a terrible toothache",
+      "open wide",
+      "a cavity",
+      "less sugar"
+    ],
+    "example": "Last month I had a terrible toothache. The dentist said, \"Open wide.\" I had a cavity. Now I eat less sugar."
+  },
+  "notice": {
+    "title": "less + noun",
+    "rule": "Use less before a noun to say a smaller amount.",
+    "pairs": [
+      [
+        "sugar",
+        "{less} sugar"
+      ],
+      [
+        "salt",
+        "{less} salt"
+      ]
+    ],
+    "fromStory": [
+      "And {less} sugar, please!"
+    ]
+  }
+}

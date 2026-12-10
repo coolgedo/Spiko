@@ -1,0 +1,216 @@
+{
+  "id": "hospital-visiting-a-patient",
+  "type": "loop",
+  "number": 14,
+  "title": "Visiting a Friend",
+  "cover": "🌻",
+  "audio": null,
+  "paragraphs": [
+    [
+      "My friend Sami is in the hospital.",
+      "He has an operation on his knee, and he is staying there for three days.",
+      "After work, I decide to visit him.",
+      "I want to bring something nice, so I stop at a small shop near the hospital."
+    ],
+    [
+      "I buy a bunch of flowers, a basket of fruit and a funny card.",
+      "On the card, there is a drawing of a man with a big bandage, and it says: \"Get well soon!\" The shop owner smiles.",
+      "\"For a sick friend?\" \"Yes.\" \"Then take a little chocolate too,\" he says.",
+      "\"Chocolate always helps.\""
+    ],
+    [
+      "At the hospital entrance, I check the visiting hours: from four to eight.",
+      "It's half past four, so I'm on time.",
+      "At the information desk, I ask, \"Which room is Sami in?\" \"Room 214, on the second floor,\" the man says.",
+      "I take the elevator and walk along a long corridor."
+    ],
+    [
+      "In front of the door, I knock gently.",
+      "\"Come in!\" says a voice.",
+      "Sami is sitting up in bed with a big smile and a leg in a thick bandage.",
+      "\"You came!\" he says.",
+      "I put the flowers on the table and give him a hug.",
+      "\"How are you feeling?\" I ask.",
+      "\"Much better,\" he says.",
+      "\"I'm just bored.\""
+    ],
+    [
+      "We talk for a long time.",
+      "He tells me about the nurses, the food (\"terrible!\") and the neighbor in the next bed, who snores like a truck.",
+      "We laugh a lot.",
+      "A nurse comes in to check his drip, and she smiles at us.",
+      "\"He is a good patient,\" she says.",
+      "\"But he eats too fast.\""
+    ],
+    [
+      "I look at his face.",
+      "He looks tired, but he looks good: his eyes are bright, and he laughs easily.",
+      "He asks about work, about our friends, about the match last night.",
+      "I tell him everything.",
+      "I also tell him what the boss says: \"Take your time.",
+      "Your job is waiting.\" He says, \"That's the best medicine.\""
+    ],
+    [
+      "Then he gets serious.",
+      "\"Thank you for coming,\" he says.",
+      "\"Hospitals are lonely places.",
+      "A visit changes the whole day.\" I feel warm inside.",
+      "\"Of course I come,\" I say.",
+      "\"You are my friend.\" We eat the fruit together and share the chocolate."
+    ],
+    [
+      "A bell rings: visiting hours are over.",
+      "I stand up.",
+      "\"Take care,\" I say.",
+      "\"Do what the doctor says.",
+      "I'll come again on Friday.\" \"Bring more chocolate!\" he says.",
+      "At the door, I turn and wave.",
+      "He waves back and smiles."
+    ],
+    [
+      "In the elevator, I think about how small things matter.",
+      "A card, a flower, ten minutes of talking.",
+      "They cost almost nothing, but they give so much.",
+      "Tomorrow I call his mother and send her my regards."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "visiting hours",
+      "meaning": "the times when people can visit patients",
+      "ex": "Visiting hours are from four to eight."
+    },
+    {
+      "phrase": "get well soon",
+      "meaning": "words you say to someone who is sick",
+      "ex": "The card says, \"Get well soon!\""
+    },
+    {
+      "phrase": "how are you feeling",
+      "meaning": "a question about someone's health",
+      "ex": "How are you feeling today?"
+    },
+    {
+      "phrase": "a bunch of flowers",
+      "meaning": "many flowers tied together",
+      "ex": "I buy a bunch of flowers."
+    },
+    {
+      "phrase": "on time",
+      "meaning": "not late",
+      "ex": "I arrive on time."
+    },
+    {
+      "phrase": "take care",
+      "meaning": "words you say when you say goodbye",
+      "ex": "Take care, and see you on Friday."
+    },
+    {
+      "phrase": "I'll come again",
+      "meaning": "I will visit again",
+      "ex": "I'll come again on Friday."
+    },
+    {
+      "phrase": "my regards",
+      "meaning": "a polite way to say hello through another person",
+      "ex": "Give my regards to your mother."
+    }
+  ],
+  "choice": [
+    {
+      "q": "Who is in the hospital?",
+      "options": [
+        "my brother",
+        "my friend Sami",
+        "my teacher"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What do I buy at the shop?",
+      "options": [
+        "flowers, fruit and a card",
+        "a phone and a watch",
+        "shoes and a hat"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What time are the visiting hours?",
+      "options": [
+        "from four to eight",
+        "from six to ten",
+        "all day"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does Sami say about the hospital?",
+      "options": [
+        "The food is terrible.",
+        "The food is delicious.",
+        "There is no food."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "When do I say I'll come again?",
+      "options": [
+        "on Friday",
+        "on Monday",
+        "next year"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why do I stop at the shop?",
+      "a": "Because I want to bring something nice for my friend."
+    },
+    {
+      "q": "What does the shop owner say about chocolate?",
+      "a": "He says, \"Chocolate always helps.\""
+    },
+    {
+      "q": "What does Sami say is the best medicine?",
+      "a": "The message from the boss, that his job is waiting, is the best medicine."
+    },
+    {
+      "q": "Why does a visit change the day?",
+      "a": "Because hospitals are lonely places, and a visit makes people happy."
+    },
+    {
+      "q": "What do you bring when you visit a sick friend?",
+      "a": "I bring flowers or fruit, and I stay a short time. I try to make my friend laugh."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about visiting a sick friend. Use these phrases: visiting hours, get well soon, take care, give my regards.",
+    "use": [
+      "visiting hours",
+      "get well soon",
+      "take care",
+      "my regards"
+    ],
+    "example": "I check the visiting hours first. I bring a card, \"Get well soon!\" When I leave, I say, \"Take care. My regards to your family.\""
+  },
+  "notice": {
+    "title": "am / is / are + -ing",
+    "rule": "Use am, is or are + verb-ing for something that is happening now.",
+    "pairs": [
+      [
+        "He sits.",
+        "He {is sitting}."
+      ],
+      [
+        "I wait.",
+        "I {am waiting}."
+      ]
+    ],
+    "fromStory": [
+      "Sami {is sitting} up in bed.",
+      "He {is staying} there for three days."
+    ]
+  }
+}

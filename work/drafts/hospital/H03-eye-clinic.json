@@ -1,0 +1,223 @@
+{
+  "id": "hospital-eye-clinic",
+  "type": "loop",
+  "number": 3,
+  "title": "Tired Eyes",
+  "cover": "👓",
+  "audio": null,
+  "paragraphs": [
+    [
+      "I work at a computer ten hours a day.",
+      "Lately my eyes hurt.",
+      "They are red, dry and tired.",
+      "By the afternoon, the letters on my screen look blurry.",
+      "And every evening I have a headache.",
+      "I think, \"Maybe it's time to see an eye doctor.\""
+    ],
+    [
+      "At the eye clinic, the receptionist gives me a number.",
+      "The waiting room is quiet.",
+      "There is a poster on the wall: a big eye with all its parts.",
+      "I read the names: lens, pupil, eyelid.",
+      "Interesting!"
+    ],
+    [
+      "A nurse takes me to a dark room.",
+      "She asks me to sit in a special chair.",
+      "\"Look at the red light,\" she says.",
+      "A machine takes a picture of my eyes.",
+      "Then she puts drops in them.",
+      "\"They will feel strange for a few minutes,\" she says.",
+      "My eyes sting, and tears run down my face."
+    ],
+    [
+      "Then the doctor comes in.",
+      "\"Good morning.",
+      "What's the problem?\" I explain: my eyes hurt, I have blurry vision, and I have headaches.",
+      "She asks, \"How many hours do you look at a screen?\" \"About ten,\" I say.",
+      "She smiles and shakes her head."
+    ],
+    [
+      "Now comes the eye test.",
+      "I sit and cover one eye.",
+      "\"Read the chart,\" she says.",
+      "The big letters at the top are easy.",
+      "The letters at the bottom are tiny.",
+      "I can't read them!",
+      "\"Is this better or worse?\" she asks, and changes the lenses.",
+      "\"One or two?\" \"Two,\" I say.",
+      "\"Better.\" We do this again and again."
+    ],
+    [
+      "She checks the pressure of my eyes with a small puff of air.",
+      "It doesn't hurt, but I jump!",
+      "She looks at the back of my eye with a bright light.",
+      "\"Everything is healthy,\" she says.",
+      "\"Your eyes are fine, but you need glasses.\""
+    ],
+    [
+      "She writes the prescription for my glasses.",
+      "\"Wear them when you work,\" she says.",
+      "\"And remember the twenty rule.",
+      "Every twenty minutes, look at something far away for twenty seconds.",
+      "Blink more, too.",
+      "If your eyes feel dry, use eye drops.\" \"That's all?\" I ask.",
+      "\"That's all.\""
+    ],
+    [
+      "In the shop next to the clinic, I try on many frames.",
+      "Round, square, black, brown.",
+      "My friend says the round ones are best.",
+      "I look in the mirror.",
+      "I look like a professor!",
+      "I choose them.",
+      "In one week they will be ready."
+    ],
+    [
+      "Tonight I take a break from the screen.",
+      "My head doesn't hurt.",
+      "I look out of the window and rest my eyes.",
+      "Next week, I will see the world clearly."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "my eyes hurt",
+      "meaning": "I feel pain in my eyes",
+      "ex": "My eyes hurt after work."
+    },
+    {
+      "phrase": "blurry vision",
+      "meaning": "when you cannot see clearly",
+      "ex": "I have blurry vision in the afternoon."
+    },
+    {
+      "phrase": "read the chart",
+      "meaning": "to read the letters on the wall",
+      "ex": "Read the chart, please."
+    },
+    {
+      "phrase": "eye drops",
+      "meaning": "liquid medicine for your eyes",
+      "ex": "I use eye drops when my eyes are dry."
+    },
+    {
+      "phrase": "eye test",
+      "meaning": "a check of how well you see",
+      "ex": "The eye test takes twenty minutes."
+    },
+    {
+      "phrase": "need glasses",
+      "meaning": "to need something to help you see",
+      "ex": "I need glasses for reading."
+    },
+    {
+      "phrase": "try on",
+      "meaning": "to put on clothes or glasses to see if they fit",
+      "ex": "I try on many frames."
+    },
+    {
+      "phrase": "rest my eyes",
+      "meaning": "to stop looking at a screen for a while",
+      "ex": "I rest my eyes every hour."
+    }
+  ],
+  "choice": [
+    {
+      "q": "How many hours a day do I work at a computer?",
+      "options": [
+        "six",
+        "ten",
+        "two"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does the nurse put in my eyes?",
+      "options": [
+        "drops",
+        "a bandage",
+        "cream"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do I read in the eye test?",
+      "options": [
+        "a book",
+        "a chart with letters",
+        "a newspaper"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does the doctor say at the end?",
+      "options": [
+        "My eyes are sick.",
+        "I need an operation.",
+        "I need glasses."
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What do I look like with the round frames?",
+      "options": [
+        "a professor",
+        "a doctor",
+        "a pilot"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why do I go to the eye doctor?",
+      "a": "Because my eyes hurt and my vision is blurry."
+    },
+    {
+      "q": "What does the nurse do in the dark room?",
+      "a": "A machine takes a picture of my eyes, and she puts drops in them."
+    },
+    {
+      "q": "What is the twenty rule?",
+      "a": "Every twenty minutes, I look at something far away for twenty seconds."
+    },
+    {
+      "q": "What does the doctor say about my eyes?",
+      "a": "She says my eyes are healthy, but I need glasses."
+    },
+    {
+      "q": "How do you rest your eyes after a long day?",
+      "a": "I close my eyes for a few minutes and I look out of the window. Sometimes I take a short walk."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about your eyes after a long day. Use these phrases: my eyes hurt, blurry vision, rest my eyes, eye drops.",
+    "use": [
+      "my eyes hurt",
+      "blurry vision",
+      "rest my eyes",
+      "eye drops"
+    ],
+    "example": "After a long day at work, my eyes hurt. Sometimes I have blurry vision. I rest my eyes for ten minutes, and I use eye drops when they are dry."
+  },
+  "notice": {
+    "title": "Commands",
+    "rule": "To tell someone what to do, start with the verb.",
+    "pairs": [
+      [
+        "You read the chart.",
+        "{Read} the chart."
+      ],
+      [
+        "You look at the red light.",
+        "{Look} at the red light."
+      ]
+    ],
+    "fromStory": [
+      "{Look} at the red light.",
+      "{Read} the chart.",
+      "{Wear} them when you work."
+    ]
+  }
+}

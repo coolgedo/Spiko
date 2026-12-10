@@ -1,0 +1,218 @@
+{
+  "id": "hospital-reception",
+  "type": "loop",
+  "number": 1,
+  "title": "At the Reception",
+  "cover": "🏥",
+  "audio": null,
+  "paragraphs": [
+    [
+      "Today I have a problem with my back.",
+      "It hurts every morning.",
+      "My friend says, \"Go to the hospital!\" So here I am, at the front door.",
+      "The hospital is big and busy, and I'm a little nervous."
+    ],
+    [
+      "I walk to the reception desk.",
+      "There is a long line of people.",
+      "I wait for my turn.",
+      "A woman behind the desk smiles at me.",
+      "\"Good morning.",
+      "How can I help you?\" \"Good morning.",
+      "I want to see a doctor,\" I say."
+    ],
+    [
+      "She asks, \"Do you have an appointment?\" I don't.",
+      "\"No, I don't.",
+      "Can I make an appointment for today?\" She checks the computer.",
+      "\"Yes.",
+      "We have a time at ten thirty.",
+      "That's in one hour.\""
+    ],
+    [
+      "Then she asks, \"Is this your first visit?\" \"Yes, it is.\" \"OK.",
+      "Please fill in the form.\" The form asks for my name, my phone number and my address.",
+      "I write everything in capital letters.",
+      "It takes five minutes."
+    ],
+    [
+      "I give her the form, my ID card and my insurance card.",
+      "She makes a copy of both cards and gives them back.",
+      "\"Now I make your file,\" she says.",
+      "\"This is your file number.",
+      "Please remember it.\" I write the number on my phone."
+    ],
+    [
+      "She asks, \"Which department do you want?\" I don't know!",
+      "\"My back hurts,\" I say.",
+      "\"Which doctor is best for that?\" \"Orthopedics,\" she says.",
+      "\"Do you want a special doctor, or the doctor who is available?\" \"The available doctor, please.\" \"No problem.\""
+    ],
+    [
+      "I pay the small fee for the first visit.",
+      "She gives me a receipt and a ticket.",
+      "My number is forty-two.",
+      "\"Please take a seat in the waiting room,\" she says.",
+      "\"Your doctor is on the second floor.",
+      "Wait for your number on the screen.\""
+    ],
+    [
+      "The waiting room is full.",
+      "I find a chair next to an old man.",
+      "He is reading a newspaper.",
+      "A mother is holding her baby.",
+      "A boy is playing a game on his phone.",
+      "We all wait.",
+      "Some people look tired.",
+      "Some look worried.",
+      "I look at the screen again and again."
+    ],
+    [
+      "Twenty minutes later, the screen shows 41.",
+      "Then a voice says, \"Number forty-two, please.\" That's me!",
+      "My heart beats fast.",
+      "I stand up and walk to the room.",
+      "The door opens, and a nurse says, \"Come in.\" I take a deep breath and smile."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "make an appointment",
+      "meaning": "to ask for a time to see the doctor",
+      "ex": "I make an appointment for Monday."
+    },
+    {
+      "phrase": "first visit",
+      "meaning": "the first time you go to a place",
+      "ex": "This is my first visit to this hospital."
+    },
+    {
+      "phrase": "fill in the form",
+      "meaning": "to write your information on a paper",
+      "ex": "Please fill in the form."
+    },
+    {
+      "phrase": "insurance card",
+      "meaning": "a card that shows who pays for your doctor",
+      "ex": "I show my insurance card at the desk."
+    },
+    {
+      "phrase": "see a doctor",
+      "meaning": "to go and talk to a doctor",
+      "ex": "I want to see a doctor today."
+    },
+    {
+      "phrase": "take a seat",
+      "meaning": "to sit down",
+      "ex": "Please take a seat in the waiting room."
+    },
+    {
+      "phrase": "wait for my turn",
+      "meaning": "to wait until it is your time",
+      "ex": "I wait for my turn in the line."
+    },
+    {
+      "phrase": "take a deep breath",
+      "meaning": "to breathe in slowly and fully",
+      "ex": "I take a deep breath and smile."
+    }
+  ],
+  "choice": [
+    {
+      "q": "Why do I go to the hospital?",
+      "options": [
+        "My back hurts.",
+        "My eyes hurt.",
+        "My baby is sick."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Do I have an appointment at the start?",
+      "options": [
+        "Yes, I do.",
+        "I don't know.",
+        "No, I don't."
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What do I give the receptionist with the form?",
+      "options": [
+        "my phone and my key",
+        "my ID card and my insurance card",
+        "my ticket and my receipt"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Which doctor do I choose?",
+      "options": [
+        "the available doctor",
+        "a woman doctor",
+        "an old doctor"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What is my number?",
+      "options": [
+        "forty-one",
+        "fifty-two",
+        "forty-two"
+      ],
+      "answer": 2
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why do I go to the hospital?",
+      "a": "Because my back hurts every morning."
+    },
+    {
+      "q": "What does the receptionist ask first?",
+      "a": "She asks, \"Do you have an appointment?\""
+    },
+    {
+      "q": "What does the form ask for?",
+      "a": "It asks for my name, my phone number and my address."
+    },
+    {
+      "q": "Where do I wait for my number?",
+      "a": "I wait in the waiting room, and I look at the screen."
+    },
+    {
+      "q": "Tell me about a time you went to the doctor.",
+      "a": "The last time, I went with my son. We waited for one hour, but the doctor was very kind."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Imagine you are at the hospital reception. Tell the receptionist what you want. Use these phrases: make an appointment, first visit, fill in the form, take a seat.",
+    "use": [
+      "make an appointment",
+      "first visit",
+      "fill in the form",
+      "take a seat"
+    ],
+    "example": "Good morning. I want to make an appointment. It's my first visit. I fill in the form and give her my ID card. Then I take a seat and wait."
+  },
+  "notice": {
+    "title": "Questions with Do / Is",
+    "rule": "To ask a question, start with Do, Does or Is.",
+    "pairs": [
+      [
+        "You have an appointment.",
+        "{Do} you have an appointment?"
+      ],
+      [
+        "This is your first visit.",
+        "{Is} this your first visit?"
+      ]
+    ],
+    "fromStory": [
+      "{Do} you have an appointment?",
+      "{Is} this your first visit?",
+      "{Do} you want a special doctor?"
+    ]
+  }
+}

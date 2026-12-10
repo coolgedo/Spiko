@@ -1,0 +1,213 @@
+{
+  "id": "hospital-lab-and-xray",
+  "type": "loop",
+  "number": 10,
+  "title": "Tests and Pictures",
+  "cover": "🩸",
+  "audio": null,
+  "paragraphs": [
+    [
+      "My doctor wants more information about my health, so she gives me a list of tests: a blood test, a urine test and a chest X-ray.",
+      "The paper says, \"No food after midnight.\" So I fast.",
+      "This morning I'm very hungry, and my stomach talks to me all the way to the hospital."
+    ],
+    [
+      "At the laboratory, I give my paper to the receptionist and take a number.",
+      "Many people are waiting.",
+      "Some are looking at their phones, and some are holding small bottles.",
+      "A technician calls my name and says, \"Please sit here and roll up your sleeve.\" She asks, \"Are you afraid of needles?\" \"A little,\" I say."
+    ],
+    [
+      "She ties a band around my arm and cleans my skin with cotton.",
+      "\"Make a fist,\" she says.",
+      "\"A small scratch.\" I look at the wall and think about pizza.",
+      "Done!",
+      "The needle goes in and out so fast.",
+      "Three small tubes of dark red blood.",
+      "She puts a bandage on my arm.",
+      "\"Press here for a minute.\""
+    ],
+    [
+      "Then she gives me a small plastic bottle for the urine sample.",
+      "In the bathroom, I read the instructions on the bottle and follow them.",
+      "It's a little embarrassing, but the technician says, \"Everybody does this.",
+      "Don't worry.\""
+    ],
+    [
+      "Next, the radiology department on the second floor.",
+      "A woman in a white coat takes my paper.",
+      "\"Please take off your jewelry and your watch,\" she says.",
+      "\"Is there any metal on you?\" I remove my watch and my chain.",
+      "She gives me a gown and shows me to a room with a big machine."
+    ],
+    [
+      "\"Stand here, please.",
+      "Put your chin up.",
+      "Take a deep breath and hold it.\" I stand still.",
+      "The machine makes a short sound.",
+      "\"Breathe normally,\" she says.",
+      "That's all!",
+      "It takes less than a minute.",
+      "\"The doctor will have the pictures in an hour,\" she says."
+    ],
+    [
+      "Before I leave, I remember my doctor also wants an ultrasound of my stomach.",
+      "A second technician puts cold gel on my skin and moves a small tool over it.",
+      "On the screen, I see gray shapes moving.",
+      "I don't understand anything, but it doesn't hurt at all."
+    ],
+    [
+      "At the desk, the receptionist says, \"The results will be ready tomorrow afternoon.",
+      "You can pick them up here or see them online.\" \"Are the results normal?\" I ask.",
+      "\"I can't tell you,\" she says kindly.",
+      "\"Your doctor will explain them.\" I understand."
+    ],
+    [
+      "Finally, I can eat!",
+      "I go straight to the cafe and I order a big breakfast: eggs, bread and tea.",
+      "It tastes like the best food in the world.",
+      "The tests are over.",
+      "Now I just wait for the results, and I try not to worry."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "blood test",
+      "meaning": "a test of a small amount of your blood",
+      "ex": "I have a blood test this morning."
+    },
+    {
+      "phrase": "take a number",
+      "meaning": "to get a paper with your place in the line",
+      "ex": "I take a number at the lab."
+    },
+    {
+      "phrase": "roll up your sleeve",
+      "meaning": "to fold your sleeve up your arm",
+      "ex": "Please roll up your sleeve."
+    },
+    {
+      "phrase": "urine sample",
+      "meaning": "a small amount of urine for a test",
+      "ex": "She gives me a bottle for the urine sample."
+    },
+    {
+      "phrase": "take off",
+      "meaning": "to remove something you wear",
+      "ex": "Please take off your watch."
+    },
+    {
+      "phrase": "take a deep breath",
+      "meaning": "to breathe in slowly and fully",
+      "ex": "Take a deep breath and hold it."
+    },
+    {
+      "phrase": "stand still",
+      "meaning": "to stand and not move",
+      "ex": "I stand very still."
+    },
+    {
+      "phrase": "wait for the results",
+      "meaning": "to wait until the answers of the tests are ready",
+      "ex": "Now I wait for the results."
+    }
+  ],
+  "choice": [
+    {
+      "q": "Why can't I eat before the tests?",
+      "options": [
+        "I am fasting for the tests.",
+        "I am on a diet.",
+        "I don't like breakfast."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does the technician put on my arm after the needle?",
+      "options": [
+        "a bandage",
+        "a cast",
+        "a hat"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do I take off in the radiology department?",
+      "options": [
+        "my shoes",
+        "my watch and chain",
+        "my coat"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does the technician put on my skin for the ultrasound?",
+      "options": [
+        "cold gel",
+        "a warm towel",
+        "a sticker"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "When are the results ready?",
+      "options": [
+        "tomorrow afternoon",
+        "in one week",
+        "in ten minutes"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why do I fast?",
+      "a": "Because the paper says, \"No food after midnight,\" for the blood test."
+    },
+    {
+      "q": "What do I think about during the needle?",
+      "a": "I look at the wall and think about pizza."
+    },
+    {
+      "q": "What does the X-ray technician ask me to do?",
+      "a": "She asks me to take off my jewelry, stand still and hold my breath."
+    },
+    {
+      "q": "Who explains the results?",
+      "a": "My doctor explains them."
+    },
+    {
+      "q": "How do you feel before you wait for test results?",
+      "a": "I feel a little nervous. I try to stay busy with my work and talk to my family."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about a day with medical tests. Use these phrases: blood test, take a number, roll up your sleeve, wait for the results.",
+    "use": [
+      "blood test",
+      "take a number",
+      "roll up your sleeve",
+      "wait for the results"
+    ],
+    "example": "Today I have a blood test. I take a number and wait. The nurse says, \"Roll up your sleeve.\" Then I go home and wait for the results."
+  },
+  "notice": {
+    "title": "Please + command",
+    "rule": "Add please to make a command polite.",
+    "pairs": [
+      [
+        "Sit here.",
+        "{Please} sit here."
+      ],
+      [
+        "Take off your watch.",
+        "{Please} take off your watch."
+      ]
+    ],
+    "fromStory": [
+      "{Please} sit here and roll up your sleeve.",
+      "{Please} take off your jewelry and your watch.",
+      "Stand here, {please}."
+    ]
+  }
+}

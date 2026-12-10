@@ -1,0 +1,218 @@
+{
+  "id": "hospital-ent",
+  "type": "loop",
+  "number": 4,
+  "title": "A Bad Cold",
+  "cover": "🤧",
+  "audio": null,
+  "paragraphs": [
+    [
+      "I have a bad cold for two weeks now, and it isn't getting better.",
+      "I have a blocked nose and a sore throat, and I cough all night.",
+      "Yesterday I notice something new: I can't hear well in my left ear.",
+      "It's time to see a doctor."
+    ],
+    [
+      "The clinic is called ENT.",
+      "It means ear, nose and throat.",
+      "In the waiting room, a man next to me sneezes three times.",
+      "I move to another chair.",
+      "A woman gives me a tissue.",
+      "\"Thank you,\" I say.",
+      "I have a runny nose again."
+    ],
+    [
+      "The doctor calls my name.",
+      "His room has many strange tools: little lights, mirrors, a big lamp.",
+      "\"Sit here,\" he says.",
+      "\"What's the problem?\" I tell him everything: the cold, the cough, the sore throat, my ear.",
+      "\"Does it hurt?\" he asks.",
+      "\"A little.",
+      "It feels full, like water in my ear.\""
+    ],
+    [
+      "First he looks in my ear with a small light.",
+      "\"Hmm,\" he says.",
+      "I hold my breath.",
+      "\"There is some fluid, but there isn't a bad infection.\" Then he checks my nose.",
+      "\"It's very swollen inside,\" he says.",
+      "He uses a thin tool, and I try not to sneeze."
+    ],
+    [
+      "Next, my throat.",
+      "\"Open your mouth wide and say ah.\" I say, \"Ahhh.\" He presses my tongue with a wooden stick.",
+      "I almost cough.",
+      "\"Your throat is red,\" he says, \"and your tonsils are a bit swollen.",
+      "That's why it hurts when you swallow.\""
+    ],
+    [
+      "Then he does a hearing test.",
+      "He puts headphones on me.",
+      "When I hear a beep, I raise my hand.",
+      "Some beeps are loud, and some are very quiet.",
+      "In my left ear, I miss a few.",
+      "The doctor writes something in my file."
+    ],
+    [
+      "Finally, he explains.",
+      "\"You have a bad cold with congestion.",
+      "It blocks the small tube in your ear.",
+      "That's why you can't hear well.",
+      "It isn't serious.",
+      "I will give you a spray for your nose and tablets for the pain.",
+      "Drink warm water and rest.",
+      "Come back in one week.\""
+    ],
+    [
+      "I ask, \"Do I need antibiotics?\" \"No,\" he says.",
+      "\"Antibiotics don't help a cold.\" I'm happy.",
+      "I don't like taking too much medicine."
+    ],
+    [
+      "At the pharmacy, I buy the spray and the tablets.",
+      "At home, I make a cup of hot tea with honey.",
+      "I take a deep breath through my nose, and a little air comes in!",
+      "It's a small victory.",
+      "I go to bed early tonight."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "a blocked nose",
+      "meaning": "when air cannot go through your nose",
+      "ex": "I have a blocked nose and I can't smell."
+    },
+    {
+      "phrase": "a sore throat",
+      "meaning": "a throat that hurts",
+      "ex": "A sore throat hurts when I swallow."
+    },
+    {
+      "phrase": "a runny nose",
+      "meaning": "a nose with liquid coming out",
+      "ex": "My nose is running."
+    },
+    {
+      "phrase": "can't hear well",
+      "meaning": "to hear badly",
+      "ex": "I can't hear well in my left ear."
+    },
+    {
+      "phrase": "open your mouth wide",
+      "meaning": "to open your mouth a lot",
+      "ex": "Open your mouth wide and say ah."
+    },
+    {
+      "phrase": "a hearing test",
+      "meaning": "a test to check how well you hear",
+      "ex": "The doctor does a hearing test."
+    },
+    {
+      "phrase": "take a deep breath",
+      "meaning": "to breathe in slowly and fully",
+      "ex": "Take a deep breath, please."
+    },
+    {
+      "phrase": "drink warm water",
+      "meaning": "to drink water that is a little hot",
+      "ex": "Drink warm water and rest."
+    }
+  ],
+  "choice": [
+    {
+      "q": "How long do I have the cold?",
+      "options": [
+        "two days",
+        "two weeks",
+        "two months"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What can't I do well?",
+      "options": [
+        "see",
+        "walk",
+        "hear"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What does the doctor use to look in my ear?",
+      "options": [
+        "a small light",
+        "a long stick",
+        "a big lamp"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does the doctor say about antibiotics?",
+      "options": [
+        "I need them.",
+        "They don't help a cold.",
+        "I must take them twice a day."
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What do I drink at home?",
+      "options": [
+        "cold juice",
+        "tea with honey",
+        "coffee with milk"
+      ],
+      "answer": 1
+    }
+  ],
+  "questions": [
+    {
+      "q": "What does ENT mean?",
+      "a": "It means ear, nose and throat."
+    },
+    {
+      "q": "Why do I move to another chair?",
+      "a": "Because the man next to me sneezes three times."
+    },
+    {
+      "q": "What does the doctor check first?",
+      "a": "He looks in my ear with a small light."
+    },
+    {
+      "q": "Why can't I hear well?",
+      "a": "Because the cold blocks the small tube in my ear."
+    },
+    {
+      "q": "What do you do when you have a bad cold?",
+      "a": "I stay at home, drink warm tea and sleep a lot. I also wash my hands often."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about a bad cold. Use these phrases: a blocked nose, a sore throat, drink warm water, take a deep breath.",
+    "use": [
+      "a blocked nose",
+      "a sore throat",
+      "drink warm water",
+      "take a deep breath"
+    ],
+    "example": "Last week I had a bad cold. I had a blocked nose and a sore throat. I drank warm water, and I stayed in bed. In the evening I could take a deep breath again."
+  },
+  "notice": {
+    "title": "Can / Can't",
+    "rule": "Use can for something possible. Use can't for something not possible. The verb after them doesn't change.",
+    "pairs": [
+      [
+        "I can hear.",
+        "I {can't} hear well."
+      ],
+      [
+        "I can breathe.",
+        "I {can't} breathe through my nose."
+      ]
+    ],
+    "fromStory": [
+      "I {can't} hear well in my left ear.",
+      "That's why you {can't} hear well."
+    ]
+  }
+}

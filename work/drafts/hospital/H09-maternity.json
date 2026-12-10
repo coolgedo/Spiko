@@ -1,0 +1,221 @@
+{
+  "id": "hospital-maternity",
+  "type": "loop",
+  "number": 9,
+  "title": "Our Baby",
+  "cover": "👶",
+  "audio": null,
+  "paragraphs": [
+    [
+      "It's three in the morning when my wife touches my arm.",
+      "\"It's time,\" she says.",
+      "Her face is serious but calm.",
+      "I jump out of bed, and my heart is racing.",
+      "Our baby's due date is next week, but the baby has his own plan."
+    ],
+    [
+      "We take the hospital bag from the door.",
+      "In the car, I drive carefully, and my wife breathes slowly.",
+      "She holds my hand every time the pain comes.",
+      "I look at the road and I talk too much.",
+      "\"Everything is OK.",
+      "Everything is OK.\" She laughs and says, \"I know.",
+      "Keep driving.\""
+    ],
+    [
+      "At the maternity ward, a nurse takes us to a room.",
+      "A midwife checks my wife and asks questions.",
+      "How often are the contractions?",
+      "When do they start?",
+      "Is it your first baby?",
+      "\"Yes,\" we say together.",
+      "\"Don't worry,\" she smiles.",
+      "\"You are in good hands.\""
+    ],
+    [
+      "The obstetrician comes and listens to the baby's heartbeat on a small monitor.",
+      "Boom-boom-boom, very fast.",
+      "My wife and I look at each other, and we both smile.",
+      "\"Strong and healthy,\" the doctor says.",
+      "\"Now we wait.\""
+    ],
+    [
+      "The next hours are long.",
+      "The contractions are stronger and closer.",
+      "My wife walks in the room, sits, stands and breathes deeply.",
+      "I give her water and wipe her face.",
+      "I feel useless, but she says, \"Just stay with me.\" So I stay.",
+      "I hold her hand, and I tell her she is the bravest woman in the world."
+    ],
+    [
+      "Then the midwife says, \"It's time to push.\" Suddenly the room is full of nurses.",
+      "The lights are bright, and everyone is calm and fast.",
+      "My wife is tired, but she is strong.",
+      "I hear the doctor: \"One more time!",
+      "You're almost there!\""
+    ],
+    [
+      "And then I hear a new sound, a small angry cry.",
+      "The baby is born!",
+      "The doctor holds a tiny, wet, red baby.",
+      "He is crying very loud.",
+      "My wife laughs and cries at the same time.",
+      "\"It's a boy,\" the doctor says.",
+      "\"Congratulations!\""
+    ],
+    [
+      "A nurse cleans the baby and weighs him: three kilos and two hundred grams.",
+      "They put him on my wife's chest, and he becomes quiet.",
+      "His tiny fingers hold her finger.",
+      "I touch his small head.",
+      "My eyes are full of tears.",
+      "I'm a father."
+    ],
+    [
+      "Later, in the quiet room, the sun is coming through the window.",
+      "My wife is sleeping, and I'm holding our son.",
+      "He is tiny and warm.",
+      "I whisper, \"Welcome to the world.\" And I think: nothing in my life is more beautiful than this."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "it's time",
+      "meaning": "the moment has come",
+      "ex": "My wife says, \"It's time.\""
+    },
+    {
+      "phrase": "my heart is racing",
+      "meaning": "my heart is beating very fast",
+      "ex": "I'm so excited that my heart is racing."
+    },
+    {
+      "phrase": "contractions",
+      "meaning": "strong pains before a baby is born",
+      "ex": "The contractions are stronger now."
+    },
+    {
+      "phrase": "hold her hand",
+      "meaning": "to take her hand in your hand",
+      "ex": "I hold her hand all night."
+    },
+    {
+      "phrase": "strong and healthy",
+      "meaning": "not sick and with good strength",
+      "ex": "The baby is strong and healthy."
+    },
+    {
+      "phrase": "the baby is born",
+      "meaning": "the baby comes out into the world",
+      "ex": "The baby is born at six in the morning."
+    },
+    {
+      "phrase": "congratulations",
+      "meaning": "words you say for good news",
+      "ex": "Congratulations on your new baby!"
+    },
+    {
+      "phrase": "welcome to the world",
+      "meaning": "words you say to a new baby",
+      "ex": "I whisper, \"Welcome to the world.\""
+    }
+  ],
+  "choice": [
+    {
+      "q": "What time does my wife wake me?",
+      "options": [
+        "three in the morning",
+        "six in the evening",
+        "noon"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How do we go to the hospital?",
+      "options": [
+        "by car",
+        "by bus",
+        "on foot"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does the doctor listen to?",
+      "options": [
+        "the baby's heartbeat",
+        "the baby's cry",
+        "my wife's voice"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What is the baby?",
+      "options": [
+        "a girl",
+        "twins",
+        "a boy"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How much does the baby weigh?",
+      "options": [
+        "one kilo",
+        "three kilos and two hundred grams",
+        "six kilos"
+      ],
+      "answer": 1
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why do I jump out of bed?",
+      "a": "Because my wife says, \"It's time,\" and the baby is coming."
+    },
+    {
+      "q": "What do the midwife and the doctor say about the baby?",
+      "a": "They say the baby is strong and healthy."
+    },
+    {
+      "q": "What do I do during the long hours?",
+      "a": "I give her water, wipe her face and hold her hand."
+    },
+    {
+      "q": "What does my wife do when the baby is born?",
+      "a": "She laughs and cries at the same time."
+    },
+    {
+      "q": "Tell me about a happy day with your family.",
+      "a": "The happiest day was my brother's wedding. The whole family came, and we ate and laughed all night."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about a happy moment in your family. Use these phrases: my heart is racing, hold her hand, congratulations, welcome to the world.",
+    "use": [
+      "my heart is racing",
+      "hold her hand",
+      "congratulations",
+      "welcome to the world"
+    ],
+    "example": "When my niece is born, my heart is racing. I hold my sister's hand. Everybody says, \"Congratulations!\" Then I say, \"Welcome to the world!\""
+  },
+  "notice": {
+    "title": "in / at",
+    "rule": "Use in for a time of day or when you are inside a place. Use at for a place you go to.",
+    "pairs": [
+      [
+        "the morning",
+        "{in} the morning"
+      ],
+      [
+        "the hospital",
+        "{at} the hospital"
+      ]
+    ],
+    "fromStory": [
+      "It's three {in} the morning.",
+      "{In} the car, I drive carefully.",
+      "{At} the maternity ward, a nurse takes us to a room."
+    ]
+  }
+}

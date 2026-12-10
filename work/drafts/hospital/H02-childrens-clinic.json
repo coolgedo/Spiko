@@ -1,0 +1,230 @@
+{
+  "id": "hospital-childrens-clinic",
+  "type": "loop",
+  "number": 2,
+  "title": "A Long Night",
+  "cover": "🧸",
+  "audio": null,
+  "paragraphs": [
+    [
+      "It's two in the morning, and I can't sleep.",
+      "My little boy is four years old.",
+      "He is hot and he is crying.",
+      "I put my hand on his head.",
+      "He has a fever!",
+      "I take his temperature with the thermometer.",
+      "It's thirty-nine degrees.",
+      "I'm very worried."
+    ],
+    [
+      "All night he coughs and says, \"Mommy, my throat hurts.\" He doesn't want to eat.",
+      "He has no appetite.",
+      "He doesn't want his milk.",
+      "He only wants to sleep in my arms.",
+      "I give him water in small sips.",
+      "In the morning, I call the clinic.",
+      "We have an appointment at nine."
+    ],
+    [
+      "At the children's clinic, the walls are yellow and blue.",
+      "There are toys, books and a big fish tank.",
+      "My son looks at the fish, and for one minute he forgets his pain.",
+      "A nurse measures his height and weight.",
+      "He stands very straight.",
+      "\"You're a big boy!\" she says."
+    ],
+    [
+      "Then the pediatrician says hello.",
+      "She sits next to my son and smiles.",
+      "\"What's your name?",
+      "How old are you?\" He holds up four fingers.",
+      "She asks me, \"How long does he have the fever?\" \"Since last night,\" I say.",
+      "\"And he has a cough and a sore throat.\""
+    ],
+    [
+      "The doctor looks in his ears.",
+      "She looks in his throat with a small light.",
+      "\"Open your mouth wide,\" she says.",
+      "\"Say ah!\" My son says, \"Ahhh!\" She listens to his chest with a stethoscope.",
+      "It's cold!",
+      "He laughs.",
+      "Then he is scared again."
+    ],
+    [
+      "She asks me many questions.",
+      "Is he eating?",
+      "Is he sleeping?",
+      "Does he have a rash or an allergy?",
+      "Is he playing as usual?",
+      "I answer each question.",
+      "She says, \"It's an infection, but it isn't serious.",
+      "He needs rest and medicine.\""
+    ],
+    [
+      "I ask about his vaccines.",
+      "She checks his file.",
+      "\"Everything is fine,\" she says.",
+      "Then she looks at my son.",
+      "\"You are very brave today.",
+      "Here is a sticker!\" He smiles for the first time in two days.",
+      "My heart is lighter."
+    ],
+    [
+      "She writes a prescription.",
+      "\"Give him this syrup three times a day.",
+      "He must drink a lot of water.",
+      "If the fever doesn't go down in two days, come back.\" I thank her and take my son's small hand."
+    ],
+    [
+      "At the pharmacy, the pharmacist gives me the medicine and tells me how to take it.",
+      "My son makes a face.",
+      "\"It isn't tasty,\" he says.",
+      "\"But it makes you better,\" I say."
+    ],
+    [
+      "That night he sleeps well.",
+      "I look at his sleeping face and I relax.",
+      "Tomorrow he will feel better, I hope."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "have a fever",
+      "meaning": "to have a very high body temperature",
+      "ex": "My son has a fever."
+    },
+    {
+      "phrase": "a sore throat",
+      "meaning": "a throat that hurts",
+      "ex": "I have a sore throat and a cough."
+    },
+    {
+      "phrase": "take his temperature",
+      "meaning": "to check how hot someone is",
+      "ex": "I take his temperature with a thermometer."
+    },
+    {
+      "phrase": "no appetite",
+      "meaning": "not wanting to eat",
+      "ex": "He is sick and has no appetite."
+    },
+    {
+      "phrase": "open your mouth wide",
+      "meaning": "to open your mouth a lot",
+      "ex": "Open your mouth wide, please."
+    },
+    {
+      "phrase": "very brave",
+      "meaning": "not afraid, even when something is scary",
+      "ex": "You are very brave today."
+    },
+    {
+      "phrase": "three times a day",
+      "meaning": "at morning, afternoon and night",
+      "ex": "Take the syrup three times a day."
+    },
+    {
+      "phrase": "feel better",
+      "meaning": "to be less sick",
+      "ex": "Tomorrow he will feel better."
+    }
+  ],
+  "choice": [
+    {
+      "q": "What time is it when I can't sleep?",
+      "options": [
+        "two in the morning",
+        "six in the evening",
+        "nine at night"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How hot is my son?",
+      "options": [
+        "thirty-seven degrees",
+        "thirty-nine degrees",
+        "forty-two degrees"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does my son look at in the waiting room?",
+      "options": [
+        "a television",
+        "a fish tank",
+        "a big clock"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does the doctor give my son?",
+      "options": [
+        "a toy",
+        "a sticker",
+        "a cake"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "How often does he take the syrup?",
+      "options": [
+        "once a day",
+        "three times a day",
+        "every hour"
+      ],
+      "answer": 1
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why can't I sleep?",
+      "a": "Because my little boy has a fever and he is crying."
+    },
+    {
+      "q": "What does my son forget for one minute?",
+      "a": "He forgets his pain when he looks at the fish."
+    },
+    {
+      "q": "What does the doctor look at with a small light?",
+      "a": "She looks in his ears and in his throat."
+    },
+    {
+      "q": "What does the doctor say about his illness?",
+      "a": "She says it is an infection, but it isn't serious."
+    },
+    {
+      "q": "Tell me about a time someone you love was sick.",
+      "a": "My mother was sick last year. I stayed with her and gave her warm soup. After three days, she felt better."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "You are at the children's clinic. Tell the doctor about your child. Use these phrases: have a fever, a sore throat, no appetite, since last night.",
+    "use": [
+      "have a fever",
+      "a sore throat",
+      "no appetite",
+      "since last night"
+    ],
+    "example": "Good morning, doctor. My daughter has a fever and a sore throat. She has no appetite. It started since last night, and she didn't sleep well."
+  },
+  "notice": {
+    "title": "He / she + doesn't",
+    "rule": "With he / she / it, use doesn't + verb. Do not add -s to the verb.",
+    "pairs": [
+      [
+        "I don't want milk.",
+        "He {doesn't} want milk."
+      ],
+      [
+        "I don't sleep.",
+        "She {doesn't} sleep."
+      ]
+    ],
+    "fromStory": [
+      "He {doesn't} want to eat.",
+      "He {doesn't} want his milk.",
+      "It {isn't} serious."
+    ]
+  }
+}

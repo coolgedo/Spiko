@@ -1,0 +1,218 @@
+{
+  "id": "hospital-pharmacy",
+  "type": "loop",
+  "number": 12,
+  "title": "At the Pharmacy",
+  "cover": "💊",
+  "audio": null,
+  "paragraphs": [
+    [
+      "I have a prescription from my doctor.",
+      "It is a small white paper with some words I can't read.",
+      "The doctor says, \"Take it to the pharmacy.\" So after the clinic, I walk down the street to the pharmacy.",
+      "There is a green cross over the door."
+    ],
+    [
+      "Inside, the pharmacy is bright and clean.",
+      "There are shelves with boxes, bottles, creams and vitamins.",
+      "A pharmacist in a white coat stands behind the counter.",
+      "\"Good afternoon,\" she says.",
+      "\"How can I help you?\" \"Good afternoon.",
+      "I have a prescription,\" I say, and I give her the paper."
+    ],
+    [
+      "She reads it carefully.",
+      "\"Please wait a few minutes,\" she says.",
+      "She goes to the shelf and comes back with a box of tablets, a bottle of syrup and a small tube of cream.",
+      "She puts them on the counter.",
+      "\"Do you have any allergies?\" she asks.",
+      "\"No,\" I say.",
+      "\"Do you take any other medicine?\" \"No, only these.\" \"Good.\""
+    ],
+    [
+      "Now she explains how to take them.",
+      "\"The tablets: one tablet, twice a day, after meals, with a glass of water.",
+      "The syrup: one spoon, three times a day.",
+      "Shake the bottle first.",
+      "The cream: once a day, in the evening.\" She writes it on the box with a pen.",
+      "\"Do you understand?\" \"Yes, thank you.\""
+    ],
+    [
+      "\"Can I ask a question?\" I say.",
+      "\"Of course.\" \"What are the side effects?\" \"Some people feel a little sleepy,\" she says.",
+      "\"So don't drive after the syrup.",
+      "If you feel anything strange, stop and call your doctor.\" I nod.",
+      "It's good to know."
+    ],
+    [
+      "I look at the shelf with vitamins.",
+      "\"Do you have something for a headache?\" I ask.",
+      "\"Yes, we have a painkiller, but please ask your doctor first,\" she says.",
+      "I like honest pharmacists."
+    ],
+    [
+      "She looks at the screen.",
+      "\"The total is four dinars.",
+      "Do you have insurance?\" \"Yes, here is my card.\" \"Then you pay only a small part: two dinars.\" I pay, and she gives me a receipt.",
+      "\"Keep the syrup in the fridge,\" she says, \"and check the expiry date on the box.\""
+    ],
+    [
+      "She puts everything in a paper bag and says, \"Take care, and get well soon.\" \"Thank you very much,\" I say.",
+      "At the door, I see an old man.",
+      "He says, \"Do you have something for my cough?\" She answers, \"Of course.",
+      "Please come here.\""
+    ],
+    [
+      "At home, I put the syrup in the fridge and the tablets on the kitchen table.",
+      "I read the label again.",
+      "Twice a day, after meals.",
+      "Simple.",
+      "Tomorrow morning, I take my first tablet.",
+      "I'm ready to feel better."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "I have a prescription",
+      "meaning": "I have a paper from the doctor for medicine",
+      "ex": "I have a prescription for you."
+    },
+    {
+      "phrase": "twice a day",
+      "meaning": "two times in one day",
+      "ex": "Take one tablet twice a day."
+    },
+    {
+      "phrase": "after meals",
+      "meaning": "after you eat",
+      "ex": "Take the tablets after meals."
+    },
+    {
+      "phrase": "a glass of water",
+      "meaning": "water in a glass",
+      "ex": "Take it with a glass of water."
+    },
+    {
+      "phrase": "side effects",
+      "meaning": "other things a medicine can do to your body",
+      "ex": "What are the side effects?"
+    },
+    {
+      "phrase": "in the fridge",
+      "meaning": "in the cold box in the kitchen",
+      "ex": "Keep the syrup in the fridge."
+    },
+    {
+      "phrase": "the expiry date",
+      "meaning": "the last day you can use something",
+      "ex": "Check the expiry date on the box."
+    },
+    {
+      "phrase": "get well soon",
+      "meaning": "words you say to someone who is sick",
+      "ex": "Take care, and get well soon."
+    }
+  ],
+  "choice": [
+    {
+      "q": "What does the doctor give me?",
+      "options": [
+        "a prescription",
+        "a ticket",
+        "a receipt"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How often do I take the tablets?",
+      "options": [
+        "twice a day",
+        "once a week",
+        "three times an hour"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do I do with the syrup bottle first?",
+      "options": [
+        "shake it",
+        "freeze it",
+        "open it with a knife"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Why does the pharmacist say not to drive after the syrup?",
+      "options": [
+        "Some people feel sleepy.",
+        "The syrup is hot.",
+        "The syrup is sweet."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where do I keep the syrup?",
+      "options": [
+        "in the fridge",
+        "in the car",
+        "on the roof"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Where do I take my prescription?",
+      "a": "I take it to the pharmacy."
+    },
+    {
+      "q": "What three things does the pharmacist bring?",
+      "a": "She brings a box of tablets, a bottle of syrup and a small tube of cream."
+    },
+    {
+      "q": "What does the pharmacist ask me about first?",
+      "a": "She asks if I have any allergies and if I take any other medicine."
+    },
+    {
+      "q": "How much do I pay at the end?",
+      "a": "I pay two dinars, because I have insurance."
+    },
+    {
+      "q": "What do you ask the pharmacist when you buy medicine?",
+      "a": "I ask how to take it, and if there are side effects. I also ask about the price."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "You are at the pharmacy. Talk to the pharmacist. Use these phrases: I have a prescription, side effects, twice a day, in the fridge.",
+    "use": [
+      "I have a prescription",
+      "side effects",
+      "twice a day",
+      "in the fridge"
+    ],
+    "example": "Hello. I have a prescription. How do I take this medicine? Twice a day? Are there any side effects? Do I keep it in the fridge?"
+  },
+  "notice": {
+    "title": "once / twice / three times",
+    "rule": "Say once, twice or three times to tell how often.",
+    "pairs": [
+      [
+        "1 time a day",
+        "{once} a day"
+      ],
+      [
+        "2 times a day",
+        "{twice} a day"
+      ],
+      [
+        "3 times a day",
+        "{three times} a day"
+      ]
+    ],
+    "fromStory": [
+      "One tablet, {twice} a day",
+      "One spoon, {three times} a day",
+      "The cream: {once} a day, in the evening."
+    ]
+  }
+}

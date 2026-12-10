@@ -2,16 +2,15 @@
 
 Read `work/RULES.md` first.
 
-## Current task: Hospital section — Stage 1 (waiting for Maged's approval of the outline)
-Status: outline and word bank are ready in `work/drafts/hospital/` (outline.md, wordbank.csv).
+## Current task: Hospital section — Stage 1 DONE (drafts H01–H17 written, waiting for Maged's review)
+Status: drafts are in `work/drafts/hospital/`, review page in `work/review/hospital.html`. Maged reviews and sends changes.
 
-### Next run should do (only after Maged writes "APPROVED" here):
-1. Write draft stories for episodes H01, H02, H03 as `work/drafts/hospital/H01-reception.md` etc., following RULES.md and the outline.
-2. For each draft: list the words of the episode's word bank that were covered and the ones that were not.
-3. List new dictionary entries needed (word, def, ex, emoji or none) in a table at the end of each draft.
-4. Update `work/LOG.md`.
+### Next run should do (only for episodes Maged marks as approved or asks to change):
+1. Apply Maged's change requests to the drafts (edit the JSON in `work/drafts/hospital/`), keep RULES.md.
+2. For approved episodes: fill `missing-words.csv` (def, ex, emoji only if one clear meaning), then convert to `data/stories/*.json`, add to `data/sections.json` and the dictionary, run `node tools/check_dictionary.js`, test on a phone-size screen. Mention the gown note in LOG.md.
+3. Update `work/LOG.md` after every run.
 
-APPROVED: no
+APPROVED: stage 1 outline approved on 2026-12-11 (drafts written). Individual episodes are approved only when Maged says so.
 
 ## Later tasks (do not start without instructions)
 - Episodes H04-H17.

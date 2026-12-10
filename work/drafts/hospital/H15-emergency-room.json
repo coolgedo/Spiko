@@ -1,0 +1,215 @@
+{
+  "id": "hospital-emergency-room",
+  "type": "loop",
+  "number": 15,
+  "title": "The Emergency",
+  "cover": "🚑",
+  "audio": null,
+  "paragraphs": [
+    [
+      "It's nine at night when my phone rings.",
+      "It's my father, and his voice is shaking.",
+      "\"Your brother has an accident.",
+      "He is in the ambulance.",
+      "Come to the hospital now!\" I don't remember how I leave the house.",
+      "I run to my car with my keys in my hand and my heart in my throat."
+    ],
+    [
+      "I drive fast, and I try to stay calm.",
+      "I keep telling myself, \"Stay calm.",
+      "Stay calm.\" At the hospital, I follow the red signs to the emergency room.",
+      "Ambulances stand outside with their lights on.",
+      "Inside, it's busy and loud: phones ring, people shout, and nurses run from bed to bed."
+    ],
+    [
+      "At the front desk, a nurse asks, \"Who are you looking for?\" \"My brother.",
+      "He is in a car accident.",
+      "He came in an ambulance.\" \"What is his name?\" I tell her.",
+      "She checks the list.",
+      "\"He is in the trauma room.",
+      "The doctors are with him now.",
+      "Please wait here.\" I can't sit.",
+      "I walk up and down the corridor."
+    ],
+    [
+      "My father and mother arrive.",
+      "My mother is crying quietly, and my father holds her.",
+      "We don't say a word.",
+      "A boy in the waiting area has a broken arm, and a woman holds a baby with a fever.",
+      "Everyone here has a story.",
+      "Everyone is afraid for someone."
+    ],
+    [
+      "After thirty minutes that feel like three hours, a doctor comes out.",
+      "He asks, \"Are you the family of the patient?\" \"Yes!\" we say together.",
+      "\"Your son is conscious, and he is talking.",
+      "He has a cut on his head and a broken arm.",
+      "He lost blood, but he is stable.",
+      "We are doing an X-ray and some tests.\""
+    ],
+    [
+      "My mother covers her face and cries louder, but this time with relief.",
+      "My father sits down for the first time.",
+      "\"Can we see him?\" I ask.",
+      "\"In a few minutes,\" the doctor says.",
+      "\"A nurse is stitching his head.\" In that moment, I breathe for the first time in an hour."
+    ],
+    [
+      "When we go in, my brother is lying on a bed with a bandage on his head and his arm in a sling.",
+      "His face is pale, but he smiles when he sees us.",
+      "\"Sorry I scared you,\" he says.",
+      "\"Don't be silly,\" my mother says, and she kisses his hand again and again."
+    ],
+    [
+      "The doctor tells us the plan: the arm needs a cast, and my brother stays here tonight for observation.",
+      "\"He was lucky,\" he says.",
+      "\"He wore his seat belt, and it saved him.\" I look at my brother, and I decide: from tonight, I always wear my seat belt, and I make everyone in my car do the same."
+    ],
+    [
+      "I stay at his bed until midnight.",
+      "The nurse tells me, \"Go home and sleep.",
+      "He is in good hands.\" I look at my brother.",
+      "He is asleep, his chest moving slowly up and down.",
+      "I kiss his forehead and whisper, \"See you in the morning.\""
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "a car accident",
+      "meaning": "when cars hit something",
+      "ex": "My brother is in a car accident."
+    },
+    {
+      "phrase": "in the ambulance",
+      "meaning": "in the car that takes sick people to the hospital",
+      "ex": "He is in the ambulance."
+    },
+    {
+      "phrase": "wait here",
+      "meaning": "to stay in this place until someone comes",
+      "ex": "Please wait here."
+    },
+    {
+      "phrase": "conscious",
+      "meaning": "awake and knowing what is happening",
+      "ex": "The doctor says he is conscious."
+    },
+    {
+      "phrase": "a broken arm",
+      "meaning": "an arm with a broken bone",
+      "ex": "The boy has a broken arm."
+    },
+    {
+      "phrase": "lost blood",
+      "meaning": "had blood come out of the body",
+      "ex": "He lost blood in the accident."
+    },
+    {
+      "phrase": "he is stable",
+      "meaning": "he is not getting worse",
+      "ex": "The doctor says he is stable."
+    },
+    {
+      "phrase": "seat belt",
+      "meaning": "the belt that keeps you safe in a car",
+      "ex": "I always wear my seat belt."
+    }
+  ],
+  "choice": [
+    {
+      "q": "Who calls me on the phone?",
+      "options": [
+        "my father",
+        "my boss",
+        "my doctor"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where is my brother when I arrive?",
+      "options": [
+        "in the trauma room",
+        "at home",
+        "in the pharmacy"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does the doctor say about my brother?",
+      "options": [
+        "He is conscious and stable.",
+        "He is asleep and can't talk.",
+        "He is going home now."
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does my brother have on his head?",
+      "options": [
+        "a bandage",
+        "a hat",
+        "a mask"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What saves my brother?",
+      "options": [
+        "his seat belt",
+        "his phone",
+        "his shoes"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why do I run to my car?",
+      "a": "Because my brother has an accident, and my father calls me."
+    },
+    {
+      "q": "What does the emergency room look like?",
+      "a": "It is busy and loud. Phones ring, people shout and nurses run."
+    },
+    {
+      "q": "What does the doctor tell the family?",
+      "a": "He says my brother is conscious and stable."
+    },
+    {
+      "q": "What do I decide at the end?",
+      "a": "I decide to always wear my seat belt and to make everyone in my car do the same."
+    },
+    {
+      "q": "What do you do in an emergency?",
+      "a": "I try to stay calm and call for help. Then I wait for the doctors and stay with my family."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about an emergency. Use these phrases: a car accident, in the ambulance, wait here, he is stable.",
+    "use": [
+      "a car accident",
+      "in the ambulance",
+      "wait here",
+      "he is stable"
+    ],
+    "example": "My friend is in a car accident. He is in the ambulance. At the hospital, a nurse says, \"Wait here.\" Later, the doctor says, \"He is stable.\""
+  },
+  "notice": {
+    "title": "Who / what",
+    "rule": "Start a question with who or what to ask for information.",
+    "pairs": [
+      [
+        "You look for someone.",
+        "{Who} are you looking for?"
+      ],
+      [
+        "His name is Adam.",
+        "{What} is his name?"
+      ]
+    ],
+    "fromStory": [
+      "{Who} are you looking for?",
+      "{What} is his name?"
+    ]
+  }
+}

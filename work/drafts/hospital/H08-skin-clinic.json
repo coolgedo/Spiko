@@ -1,0 +1,218 @@
+{
+  "id": "hospital-skin-clinic",
+  "type": "loop",
+  "number": 8,
+  "title": "The Rash",
+  "cover": "🧴",
+  "audio": null,
+  "paragraphs": [
+    [
+      "For three weeks, I have red spots on my arms and my neck.",
+      "They are itchy, especially at night.",
+      "I scratch and scratch, and sometimes I can't sleep.",
+      "I try different creams from the pharmacy, but nothing works.",
+      "I feel embarrassed, so I wear long sleeves, even in warm weather.",
+      "Today I decide: enough.",
+      "I go to see a skin doctor."
+    ],
+    [
+      "The dermatology clinic is bright and modern.",
+      "On the wall, there are photos of healthy skin and a big sign: \"Sun protection every day.\" The receptionist gives me a number.",
+      "A girl next to me has acne, and she smiles at me kindly.",
+      "I realize I'm not alone."
+    ],
+    [
+      "The doctor is a young woman with a gentle voice.",
+      "\"Show me,\" she says.",
+      "I roll up my sleeves.",
+      "My face turns red, but she doesn't look surprised.",
+      "She looks at my skin with a small light and a magnifying glass.",
+      "\"How long do you have this?\" \"Three weeks.\" \"Does it itch?\" \"Mostly at night.\""
+    ],
+    [
+      "She asks me many questions.",
+      "Do I have allergies?",
+      "Do I use a new soap or perfume?",
+      "Do I eat something different?",
+      "Is my work stressful?",
+      "Yes, I answer, my work is very stressful.",
+      "And yes, my soap is new.",
+      "She writes everything down."
+    ],
+    [
+      "\"I think you have eczema,\" she says.",
+      "\"It's very common.",
+      "You have sensitive skin, and some things make it worse: new soaps, hot water, stress and dry air.",
+      "It isn't dangerous, and other people can't catch it.",
+      "But it needs care.\" I feel relief.",
+      "The word \"common\" is the best word of the day."
+    ],
+    [
+      "She gives me a plan.",
+      "\"First, use this cream twice a day.",
+      "Put a thin layer on the red areas.",
+      "Second, take short, warm showers, not hot ones.",
+      "Third, use a soft soap without perfume.",
+      "And please don't scratch.\" \"That's hard,\" I say.",
+      "\"I know,\" she smiles.",
+      "\"Try to keep your nails short.\""
+    ],
+    [
+      "She also says, \"Always wear sunscreen when you go out, and avoid the sun at noon.\" At the pharmacy, I get the cream, the soap and a moisturizer.",
+      "The pharmacist shows me how to apply the cream, and tells me to wash my hands first."
+    ],
+    [
+      "After two weeks, the spots get smaller.",
+      "After a month, my skin is almost clear.",
+      "It doesn't happen in a day, and sometimes it itches again, but now I know what to do.",
+      "I don't hide in long sleeves anymore."
+    ],
+    [
+      "One sunny afternoon, I wear a short-sleeved shirt and walk along the street.",
+      "The sun is on my arms.",
+      "I put on sunscreen first, of course.",
+      "I smile.",
+      "It takes time, but it works."
+    ]
+  ],
+  "phrases": [
+    {
+      "phrase": "red spots",
+      "meaning": "small red marks on the skin",
+      "ex": "I have red spots on my arms."
+    },
+    {
+      "phrase": "itchy",
+      "meaning": "making you want to scratch",
+      "ex": "My skin is itchy at night."
+    },
+    {
+      "phrase": "sensitive skin",
+      "meaning": "skin that gets red or sore easily",
+      "ex": "I have sensitive skin."
+    },
+    {
+      "phrase": "twice a day",
+      "meaning": "two times in one day",
+      "ex": "Use the cream twice a day."
+    },
+    {
+      "phrase": "a thin layer",
+      "meaning": "a very small amount spread on a surface",
+      "ex": "Put a thin layer on the red areas."
+    },
+    {
+      "phrase": "wear sunscreen",
+      "meaning": "to put cream on your skin to protect it from the sun",
+      "ex": "Always wear sunscreen at the beach."
+    },
+    {
+      "phrase": "avoid the sun",
+      "meaning": "to stay away from the sun",
+      "ex": "Avoid the sun at noon."
+    },
+    {
+      "phrase": "it takes time",
+      "meaning": "it is slow; you need to wait",
+      "ex": "It takes time, but it works."
+    }
+  ],
+  "choice": [
+    {
+      "q": "How long do I have the spots?",
+      "options": [
+        "three days",
+        "three weeks",
+        "three months"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "When do the spots itch the most?",
+      "options": [
+        "at night",
+        "at noon",
+        "in the morning"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does the doctor think I have?",
+      "options": [
+        "an allergy to food",
+        "a burn",
+        "eczema"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How often do I use the cream?",
+      "options": [
+        "twice a day",
+        "once a week",
+        "every hour"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What do I wear at the end?",
+      "options": [
+        "a short-sleeved shirt",
+        "a long coat",
+        "a winter hat"
+      ],
+      "answer": 0
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why do I wear long sleeves?",
+      "a": "Because I feel embarrassed about the red spots."
+    },
+    {
+      "q": "What does the doctor ask me about?",
+      "a": "She asks about allergies, soap, food and stress."
+    },
+    {
+      "q": "What is the doctor's plan?",
+      "a": "Use cream twice a day, take warm showers, use a soft soap and don't scratch."
+    },
+    {
+      "q": "What do I get at the pharmacy?",
+      "a": "I get the cream, a soft soap and a moisturizer."
+    },
+    {
+      "q": "Do you use sunscreen? Why or why not?",
+      "a": "Yes, I do. I use it every day when I go out, because the sun is very strong here."
+    }
+  ],
+  "yourTurn": {
+    "prompt": "Tell me about your skin or the sun. Use these phrases: sensitive skin, wear sunscreen, avoid the sun, twice a day.",
+    "use": [
+      "sensitive skin",
+      "wear sunscreen",
+      "avoid the sun",
+      "twice a day"
+    ],
+    "example": "I have sensitive skin. I wear sunscreen every day, and I avoid the sun at noon. I put cream on my hands twice a day."
+  },
+  "notice": {
+    "title": "Always / sometimes",
+    "rule": "Put always, sometimes or never before the verb.",
+    "pairs": [
+      [
+        "I wear sunscreen.",
+        "I {always} wear sunscreen."
+      ],
+      [
+        "It itches.",
+        "It {sometimes} itches."
+      ]
+    ],
+    "fromStory": [
+      "{Always} wear sunscreen when you go out.",
+      "And {sometimes} I can't sleep.",
+      "{Sometimes} it itches again."
+    ]
+  }
+}
