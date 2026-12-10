@@ -530,7 +530,7 @@
   "sleepless": {"def":"without any sleep","emoji":"🥱"},
   "awake": {"def":"not sleeping"},
   "cap": {"def":"a flat hat that students wear at graduation","emoji":"🎓"},
-  "gown": {"def":"a long loose robe that students wear at graduation"},
+  "gown": {"def":"a long loose robe that students wear at graduation","img":"img/words/gown.jpg"},
   "chair": {"def":"a seat for one person","emoji":"🪑"},
   "try": {"def":"to do something to see if you can, or if you like it"},
   "accounting": {"def":"the job of recording and checking money","emoji":"🧮"},

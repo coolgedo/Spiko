@@ -390,7 +390,7 @@ function lookupWord(word) {
   const has = (k) => Object.prototype.hasOwnProperty.call(DICT, k) && k[0] !== "_";
   const pack = (k) => {
     const e = DICT[k];
-    return typeof e === "string" ? { base: k, meaning: e } : { base: k, meaning: e.def, ex: e.ex, emoji: e.emoji };
+    return typeof e === "string" ? { base: k, meaning: e } : { base: k, meaning: e.def, ex: e.ex, emoji: e.emoji, img: e.img };
   };
   const lower = word.toLowerCase().replace(/[’]/g, "'");
   if (has(lower)) return pack(lower);                    // also "it's", "can't", "a.m." as entries

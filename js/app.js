@@ -485,7 +485,10 @@ async function openWord(raw, story) {
   let meaning = "";
 
   $("#sheet-word").textContent = word;
-  $("#sheet-emoji").textContent = (key && key.emoji) || "";
+  $("#sheet-emoji").textContent = (key && !key.img && key.emoji) || "";
+  const imgEl = $("#sheet-img");                       // a real picture (data/dictionary.json "img") replaces the emoji
+  imgEl.hidden = !(key && key.img);
+  if (key && key.img) { imgEl.src = key.img; imgEl.alt = word; }
   const exEl = $("#sheet-ex");
   exEl.hidden = !(key && key.ex);
   exEl.innerHTML = key && key.ex ? `<small>Example</small>${esc(key.ex)}` : "";

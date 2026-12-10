@@ -597,6 +597,7 @@ button.story-row { width: 100%; font: inherit; text-align: left; cursor: pointer
 .story-body.locked .line.say.me .bubble::after { color: #fff; }
 .sheet-emoji { font-size: 2.8rem; line-height: 1; width: 64px; height: 64px; flex: none; display: grid; place-items: center; border-radius: 18px; background: var(--light); }
 .sheet-emoji:empty { display: none; }
+.sheet-img { display: block; width: 100%; max-height: 210px; object-fit: contain; margin: 4px 0 12px; border-radius: 16px; background: #fff; border: 1px solid var(--light); }
 .sheet-ex { margin: -8px 0 16px; padding: 10px 12px; border-radius: 14px; background: var(--light); font-size: 1.05rem; }
 .sheet-ex small { display: block; color: var(--muted); font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; }
 
